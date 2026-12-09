@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "gerado_em": "2026-11-04T01:01:39+00:00",
+  "gerado_em": "2026-12-09T23:19:21+00:00",
   "fonte": {
     "repositorio": "ctresb/leis",
-    "commit": "c9f21b4ab11aa0d7ca6fe861d75028e94219c2d6",
+    "commit": "fffa1c0ef82f709c83c0bf8e10c1854fb73f73a9",
     "escopo": [
       "constituicao.md",
       "federal/emendas-constitucionais",
