@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1991/lei-8212-1991-07-24",
 "urn": "urn:lex:br:federal:lei:1991-07-24;8212",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550088",
 "nome": "Lei nº 8.212 de 24/07/1991",
 "apelidos": [
@@ -9,9 +9,10 @@
 "Lei do Custeio da Previdência Social (1991)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1991-07-25", "descricao": "Publicação Original [Diário Oficial da União de 25/07/1991] (p. 14801, col. 1)"},
+{"tipo": "REP", "data": "1998-08-14", "descricao": "Republicação Integral (Seq. 2) [Diário Oficial da União de 14/08/1998] (p. 1, col. 1)"},
 {"tipo": "REP", "data": "1996-04-11", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 11/04/1996] (p. 5921, col. 1)"},
-{"tipo": "REP", "data": "1998-08-14", "descricao": "Republicação Integral (Seq. 2) [Diário Oficial da União de 14/08/1998] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "1991-07-25", "descricao": "Publicação Original [Diário Oficial da União de 25/07/1991] (p. 14801, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1991-08-29", "nome": "Lei nº 8.218 de 29/08/1991", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 36", "art": "36", "acao": "revogou"}], "id": "federal/leis-ordinarias/1991/lei-8218-1991-08-29"},

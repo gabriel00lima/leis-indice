@@ -1,11 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4494-1964-11-25",
 "urn": "urn:lex:br:federal:lei:1964-11-25;4494",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546345",
 "nome": "Lei nº 4.494 de 25/11/1964",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1964-12-16", "descricao": "Retificação [Diário Oficial da União de 16/12/1964] (p. 11510, col. 1)"},
+{"tipo": "RET", "data": "1965-01-05", "descricao": "Retificação [Diário Oficial da União de 05/01/1965] (p. 36, col. 1)"},
 {"tipo": "PUB", "data": "1964-11-30", "descricao": "Publicação Original [Diário Oficial da União de 30/11/1964] (p. 10874, col. 1)"}
 ],
 "alteracoes": [

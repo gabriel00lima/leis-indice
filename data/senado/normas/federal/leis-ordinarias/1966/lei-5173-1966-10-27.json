@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1966/lei-5173-1966-10-27",
 "urn": "urn:lex:br:federal:lei:1966-10-27;5173",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547035",
 "nome": "Lei nº 5.173 de 27/10/1966",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1966-12-09", "descricao": "Retificação [Diário Oficial da União de 09/12/1966] (p. 14284, col. 4)"},
 {"tipo": "PUB", "data": "1966-10-31", "descricao": "Publicação Original [Diário Oficial da União de 31/10/1966] (p. 12563, col. 1)"}
 ],
 "alteracoes": [

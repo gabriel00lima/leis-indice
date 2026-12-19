@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1951/lei-1521-1951-12-26",
 "urn": "urn:lex:br:federal:lei:1951-12-26;1521",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "543213",
 "nome": "Lei nº 1.521 de 26/12/1951",
 "apelidos": [
 "Lei dos Crimes Contra a Economia Popular (1951)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1951-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1951] (p. 18802, col. 1)"}
+{"tipo": "PUB", "data": "1951-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1951] (p. 18802, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1957-10-23", "nome": "Lei nº 3.290 de 23/10/1957", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1957/lei-3290-1957-10-23"},

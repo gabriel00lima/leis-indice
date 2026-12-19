@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2005/lei-11107-2005-04-06",
 "urn": "urn:lex:br:federal:lei:2005-04-06;11107",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "570556",
 "nome": "Lei nº 11.107 de 06/04/2005",
 "apelidos": [
 "Lei de Consórcios Públicos (2005)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2005-04-07", "descricao": "Publicação Original [Diário Oficial da União de 07/04/2005] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2005-04-07", "descricao": "Publicação Original [Diário Oficial da União de 07/04/2005] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2007-01-17", "nome": "Decreto nº 6.017 de 17/01/2007", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

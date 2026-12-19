@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1952/lei-1711-1952-10-28",
 "urn": "urn:lex:br:federal:lei:1952-10-28;1711",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "543432",
 "nome": "Lei nº 1.711 de 28/10/1952",
 "apelidos": [
@@ -10,6 +10,8 @@
 "Estatuto do Funcionário Público (1952)"
 ],
 "publicacoes": [
+{"tipo": "RET", "data": "1952-12-26", "descricao": "Retificação [Diário Oficial da União de 26/12/1952] (p. 19649, col. 3)"},
+{"tipo": "RET", "data": "1952-11-04", "descricao": "Retificação [Diário Oficial da União de 04/11/1952] (p. 16961, col. 1)"},
 {"tipo": "PUB", "data": "1952-11-01", "descricao": "Publicação Original [Diário Oficial da União de 01/11/1952] (p. 16865, col. 1)"}
 ],
 "alteracoes": [

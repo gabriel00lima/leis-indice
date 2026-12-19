@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1988/lei-7713-1988-12-22",
 "urn": "urn:lex:br:federal:lei:1988-12-22;7713",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549589",
 "nome": "Lei nº 7.713 de 22/12/1988",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1988-12-23", "descricao": "Publicação Original [Diário Oficial da União de 23/12/1988] (p. 25283, col. 1)"}
+{"tipo": "PUB", "data": "1988-12-23", "descricao": "Publicação Original [Diário Oficial da União de 23/12/1988] (p. 25283, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1989-01-15", "nome": "Medida Provisória nº 32 de 15/01/1989", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 35, § 5", "art": "35", "acao": "alterou"}, {"dispositivo": "Art. 40, § 2", "art": "40", "acao": "alterou"}, {"dispositivo": "Art. 40, § 3", "art": "40", "acao": "alterou"}, {"dispositivo": "Art. 43, § 3", "art": "43", "acao": "alterou"}, {"dispositivo": "Art. 43, § 4", "art": "43", "acao": "alterou"}, {"dispositivo": "Art. 43, § 5", "art": "43", "acao": "alterou"}, {"dispositivo": "Art. 43, § 6", "art": "43", "acao": "alterou"}, {"dispositivo": "Art. 45, § 10", "art": "45", "acao": "alterou"}, {"dispositivo": "Art. 46", "art": "46", "acao": "alterou"}, {"dispositivo": "Art. 46, Parágrafo Único", "art": "46", "acao": "alterou"}]},

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2004/lei-11033-2004-12-21",
 "urn": "urn:lex:br:federal:lei:2004-12-21;11033",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "570482",
 "nome": "Lei nº 11.033 de 21/12/2004",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2004-12-22", "descricao": "Publicação Original [Diário Oficial da União de 22/12/2004] (p. 1, col. 2)"}
+{"tipo": "PUB", "data": "2004-12-22", "descricao": "Publicação Original [Diário Oficial da União de 22/12/2004] (p. 1, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2005-11-21", "nome": "Lei nº 11.196 de 21/11/2005", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}], "id": "federal/leis-ordinarias/2005/lei-11196-2005-11-21"},
@@ -28,8 +29,8 @@
 {"data": "2014-07-09", "nome": "Medida Provisória nº 651 de 09/07/2014", "tipo": "Legislação Correlata", "dispositivos": []},
 {"data": "2014-11-13", "nome": "Lei nº 13.043 de 13/11/2014", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 3, caput, Inciso 1", "art": "3", "acao": "correlato"}], "id": "federal/leis-ordinarias/2014/lei-13043-2014-11-13"},
 {"data": "2015-10-06", "nome": "Lei nº 13.169 de 06/10/2015", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 16", "art": "16", "acao": "alterou"}], "id": "federal/leis-ordinarias/2015/lei-13169-2015-10-06"},
-{"data": "2021-03-29", "nome": "Lei nº 14.130 de 29/03/2021", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 3, caput, Inciso 3", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 3, caput, Inciso 3", "art": "3", "acao": "vetado"}, {"dispositivo": "Art. 3, Parágrafo Único, Inciso 1", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 3, Parágrafo Único, Inciso 1", "art": "3", "acao": "vetado"}, {"dispositivo": "Art. 3, Parágrafo Único, Inciso 2", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 3, Parágrafo Único, Inciso 2", "art": "3", "acao": "vetado"}], "id": "federal/leis-ordinarias/2021/lei-14130-2021-03-29"},
-{"data": "2022-01-07", "nome": "Lei nº 14.301 de 07/01/2022", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 16, caput", "art": "16", "acao": "alterou"}, {"dispositivo": "Art. 16, caput", "art": "16", "acao": "vetado"}], "id": "federal/leis-ordinarias/2022/lei-14301-2022-01-07"},
+{"data": "2021-03-29", "nome": "Lei nº 14.130 de 29/03/2021", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 3, caput, Inciso 3", "art": "3", "acao": "vetado"}, {"dispositivo": "Art. 3, caput, Inciso 3", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 3, Parágrafo Único, Inciso 1", "art": "3", "acao": "vetado"}, {"dispositivo": "Art. 3, Parágrafo Único, Inciso 1", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 3, Parágrafo Único, Inciso 2", "art": "3", "acao": "vetado"}, {"dispositivo": "Art. 3, Parágrafo Único, Inciso 2", "art": "3", "acao": "alterou"}], "id": "federal/leis-ordinarias/2021/lei-14130-2021-03-29"},
+{"data": "2022-01-07", "nome": "Lei nº 14.301 de 07/01/2022", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 16, caput", "art": "16", "acao": "vetado"}, {"dispositivo": "Art. 16, caput", "art": "16", "acao": "alterou"}], "id": "federal/leis-ordinarias/2022/lei-14301-2022-01-07"},
 {"data": "2022-12-20", "nome": "Medida Provisória nº 1.147 de 20/12/2022", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 17, caput", "art": "17", "acao": "ressalvou"}]},
 {"data": "2023-02-28", "nome": "Medida Provisória nº 1.163 de 28/02/2023", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 17, caput", "art": "17", "acao": "correlato"}]},
 {"data": "2023-05-30", "nome": "Lei nº 14.592 de 30/05/2023", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 17, caput", "art": "17", "acao": "ressalvou"}], "id": "federal/leis-ordinarias/2023/lei-14592-2023-05-30"},

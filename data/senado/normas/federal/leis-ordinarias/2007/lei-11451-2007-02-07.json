@@ -1,15 +1,16 @@
 {
 "id": "federal/leis-ordinarias/2007/lei-11451-2007-02-07",
 "urn": "urn:lex:br:federal:lei:2007-02-07;11451",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "572603",
 "nome": "Lei nº 11.451 de 07/02/2007",
 "apelidos": [
 "Lei Orçamentária Anual (LOA) (2007)"
 ],
 "publicacoes": [
+{"tipo": "RAN", "data": "2007-04-30", "descricao": "Republicação de Anexo (Seq. 1)(001 - Anexo I) [Diário Oficial da União de 30/04/2007] (p. 1, col. 2)"},
 {"tipo": "PUB", "data": "2007-02-08", "descricao": "Publicação Original [Diário Oficial da União de 08/02/2007] (p. 306, col. 1)"},
-{"tipo": "RAN", "data": "2007-04-30", "descricao": "Republicação de Anexo (Seq. 1)(001 - Anexo I) [Diário Oficial da União de 30/04/2007] (p. 1, col. 2)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2007-08-28", "nome": "Decreto Legislativo nº 164 de 28/08/2007", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Anexo 6", "art": null, "acao": "alterou"}]},

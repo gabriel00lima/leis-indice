@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4320-1964-03-17",
 "urn": "urn:lex:br:federal:lei:1964-03-17;4320",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546169",
 "nome": "Lei nº 4.320 de 17/03/1964",
 "apelidos": [
@@ -9,7 +9,11 @@
 "Lei do Direito Financeiro (1964)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1964-03-23", "descricao": "Publicação Original [Diário Oficial da União de 23/03/1964] (p. 2745, col. 1)"}
+{"tipo": "RET", "data": "1964-04-09", "descricao": "Retificação [Diário Oficial da União de 09/04/1964] (p. 3195, col. 1)"},
+{"tipo": "RET", "data": "1964-06-03", "descricao": "Retificação [Diário Oficial da União de 03/06/1964] (p. 4715, col. 1)"},
+{"tipo": "VET", "data": "1964-05-05", "descricao": "Publicação de Veto Rejeitado [Diário Oficial da União de 05/05/1964] (p. 3921, col. 1)"},
+{"tipo": "PUB", "data": "1964-03-23", "descricao": "Publicação Original [Diário Oficial da União de 23/03/1964] (p. 2745, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1964-08-28", "nome": "Decreto nº 54.220 de 28/08/1964", "tipo": "Legislação Correlata", "dispositivos": []},

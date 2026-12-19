@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2008/lei-11892-2008-12-29",
 "urn": "urn:lex:br:federal:lei:2008-12-29;11892",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "583517",
 "nome": "Lei nº 11.892 de 29/12/2008",
 "apelidos": [
 "Lei da Rede Federal de Educação Profissional, Científica e Tecnológica (2008)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2008-12-30", "descricao": "Publicação Original [Diário Oficial da União de 30/12/2008] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2008-12-30", "descricao": "Publicação Original [Diário Oficial da União de 30/12/2008] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2009-10-20", "nome": "Decreto nº 6.986 de 20/10/2009", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 11", "art": "11", "acao": "regulamentou"}, {"dispositivo": "Art. 12", "art": "12", "acao": "regulamentou"}, {"dispositivo": "Art. 13", "art": "13", "acao": "regulamentou"}]},

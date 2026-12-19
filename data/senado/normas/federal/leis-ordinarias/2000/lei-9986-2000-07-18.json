@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2000/lei-9986-2000-07-18",
 "urn": "urn:lex:br:federal:lei:2000-07-18;9986",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551862",
 "nome": "Lei nº 9.986 de 18/07/2000",
 "apelidos": [
 "Lei de Gestão de Recursos Humanos das Agências Reguladoras (2000)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2000-07-19", "descricao": "Publicação Original [Diário Oficial da União de 19/07/2000] (p. 6, col. 1)"}
+{"tipo": "PUB", "data": "2000-07-19", "descricao": "Publicação Original [Diário Oficial da União de 19/07/2000] (p. 6, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2000-08-28", "nome": "Medida Provisória nº 2.048-28 de 28/08/2000", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 22", "art": "22", "acao": "alterou"}]},

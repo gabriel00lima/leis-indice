@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/2012/lei-12711-2012-08-29",
 "urn": "urn:lex:br:federal:lei:2012-08-29;12711",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "588087",
 "nome": "Lei nº 12.711 de 29/08/2012",
 "apelidos": [
@@ -9,7 +9,8 @@
 "Lei de Cotas Sociais (2012)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2012-08-30", "descricao": "Publicação Original [Diário Oficial da União de 30/08/2012] (p. 1, col. 3)"}
+{"tipo": "PUB", "data": "2012-08-30", "descricao": "Publicação Original [Diário Oficial da União de 30/08/2012] (p. 1, col. 3)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2012-10-11", "nome": "Decreto nº 7.824 de 11/10/2012", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

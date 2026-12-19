@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2013/lei-12780-2013-01-09",
 "urn": "urn:lex:br:federal:lei:2013-01-09;12780",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "588156",
 "nome": "Lei nº 12.780 de 09/01/2013",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2013-01-10", "descricao": "Publicação Original [Diário Oficial da União de 10/01/2013] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2013-01-10", "descricao": "Publicação Original [Diário Oficial da União de 10/01/2013] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2015-02-26", "nome": "Medida Provisória nº 669 de 26/02/2015", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 4", "art": "4", "acao": "alterou"}, {"dispositivo": "Art. 5", "art": "5", "acao": "alterou"}, {"dispositivo": "Art. 15", "art": "15", "acao": "alterou"}, {"dispositivo": "Art. 18", "art": "18", "acao": "alterou"}]},

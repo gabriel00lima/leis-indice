@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1996/lei-9289-1996-07-04",
 "urn": "urn:lex:br:federal:lei:1996-07-04;9289",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551165",
 "nome": "Lei nº 9.289 de 04/07/1996",
 "apelidos": [
@@ -9,8 +9,9 @@
 "Regimento de Custas da Justiça Federal (1996)"
 ],
 "publicacoes": [
+{"tipo": "REP", "data": "1996-07-08", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 08/07/1996] (p. 12485, col. 1)"},
 {"tipo": "PUB", "data": "1996-07-05", "descricao": "Publicação Original [Diário Oficial da União de 05/07/1996] (p. 12333, col. 1)"},
-{"tipo": "REP", "data": "1996-07-08", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 08/07/1996] (p. 12485, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2015-03-16", "nome": "Lei nº 13.105 de 16/03/2015", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 14, caput, Inciso 2", "art": "14", "acao": "alterou"}], "id": "federal/leis-ordinarias/2015/lei-13105-2015-03-16"},

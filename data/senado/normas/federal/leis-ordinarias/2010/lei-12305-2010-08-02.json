@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2010/lei-12305-2010-08-02",
 "urn": "urn:lex:br:federal:lei:2010-08-02;12305",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "575947",
 "nome": "Lei nº 12.305 de 02/08/2010",
 "apelidos": [
 "Lei de Resíduos Sólidos (2010)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2010-08-03", "descricao": "Publicação Original [Diário Oficial da União de 03/08/2010] (p. 3, col. 1)"}
+{"tipo": "PUB", "data": "2010-08-03", "descricao": "Publicação Original [Diário Oficial da União de 03/08/2010] (p. 3, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2010-12-23", "nome": "Decreto nº 7.404 de 23/12/2010", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

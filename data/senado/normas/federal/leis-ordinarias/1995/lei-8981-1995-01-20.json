@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1995/lei-8981-1995-01-20",
 "urn": "urn:lex:br:federal:lei:1995-01-20;8981",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550857",
 "nome": "Lei nº 8.981 de 20/01/1995",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1995-01-23", "descricao": "Publicação Original [Diário Oficial da União de 23/01/1995] (p. 957, col. 1)"}
+{"tipo": "PUB", "data": "1995-01-23", "descricao": "Publicação Original [Diário Oficial da União de 23/01/1995] (p. 957, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1995-03-22", "nome": "Medida Provisória nº 947 de 22/03/1995", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 18", "art": "18", "acao": "revogou"}, {"dispositivo": "Art. 18, caput, Inciso 3", "art": "18", "acao": "revogou"}, {"dispositivo": "Art. 28", "art": "28", "acao": "revogou"}, {"dispositivo": "Art. 30, Parágrafo Único", "art": "30", "acao": "revogou"}, {"dispositivo": "Art. 33", "art": "33", "acao": "revogou"}, {"dispositivo": "Art. 34", "art": "34", "acao": "revogou"}, {"dispositivo": "Art. 35, § 2", "art": "35", "acao": "revogou"}, {"dispositivo": "Art. 35, § 3", "art": "35", "acao": "revogou"}, {"dispositivo": "Art. 35, § 4", "art": "35", "acao": "revogou"}, {"dispositivo": "Art. 36", "art": "36", "acao": "revogou"}, {"dispositivo": "Art. 37, § 5", "art": "37", "acao": "revogou"}, {"dispositivo": "Art. 40", "art": "40", "acao": "revogou"}, {"dispositivo": "Art. 42", "art": "42", "acao": "revogou"}, {"dispositivo": "Art. 43, § 3, Alínea b", "art": "43", "acao": "revogou"}, {"dispositivo": "Art. 43, § 8", "art": "43", "acao": "revogou"}, {"dispositivo": "Art. 43, § 9", "art": "43", "acao": "revogou"}, {"dispositivo": "Art. 43, § 11", "art": "43", "acao": "revogou"}, {"dispositivo": "Art. 44, § 3", "art": "44", "acao": "revogou"}, {"dispositivo": "Art. 53, § 1", "art": "53", "acao": "revogou"}, {"dispositivo": "Art. 53, § 2", "art": "53", "acao": "revogou"}, {"dispositivo": "Art. 56", "art": "56", "acao": "revogou"}, {"dispositivo": "Art. 57, § 2", "art": "57", "acao": "revogou"}, {"dispositivo": "Art. 58", "art": "58", "acao": "revogou"}, {"dispositivo": "Art. 71", "art": "71", "acao": "revogou"}, {"dispositivo": "Art. 76", "art": "76", "acao": "revogou"}, {"dispositivo": "Art. 76, § 5", "art": "76", "acao": "revogou"}, {"dispositivo": "Art. 76, § 8", "art": "76", "acao": "revogou"}, {"dispositivo": "Art. 84", "art": "84", "acao": "revogou"}, {"dispositivo": "Art. 88, § 4", "art": "88", "acao": "revogou"}, {"dispositivo": "Art. 89", "art": "89", "acao": "revogou"}, {"dispositivo": "Art. 89, § 1", "art": "89", "acao": "revogou"}, {"dispositivo": "Art. 89, § 2", "art": "89", "acao": "revogou"}, {"dispositivo": "Art. 90", "art": "90", "acao": "revogou"}, {"dispositivo": "Art. 91", "art": "91", "acao": "revogou"}, {"dispositivo": "Art. 95", "art": "95", "acao": "revogou"}, {"dispositivo": "Art. 104", "art": "104", "acao": "revogou"}, {"dispositivo": "Art. 105", "art": "105", "acao": "revogou"}, {"dispositivo": "Art. 113", "art": "113", "acao": "revogou"}]},

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2007/lei-11526-2007-10-04",
 "urn": "urn:lex:br:federal:lei:2007-10-04;11526",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "572678",
 "nome": "Lei nº 11.526 de 04/10/2007",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2007-10-05", "descricao": "Publicação Original [Diário Oficial da União de 05/10/2007] (p. 1, col. 2)"}
+{"tipo": "PUB", "data": "2007-10-05", "descricao": "Publicação Original [Diário Oficial da União de 05/10/2007] (p. 1, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2008-08-29", "nome": "Medida Provisória nº 441 de 29/08/2008", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 4", "art": "4", "acao": "alterou"}, {"dispositivo": "Anexo 1", "art": null, "acao": "alterou"}, {"dispositivo": "Anexo 2", "art": null, "acao": "alterou"}, {"dispositivo": "Anexo 3", "art": null, "acao": "alterou"}]},

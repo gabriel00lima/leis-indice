@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1965/lei-4769-1965-09-09",
 "urn": "urn:lex:br:federal:lei:1965-09-09;4769",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546622",
 "nome": "Lei nº 4.769 de 09/09/1965",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1965-09-13", "descricao": "Publicação Original [Diário Oficial da União de 13/09/1965] (p. 9337, col. 1)"}
+{"tipo": "RET", "data": "1965-09-16", "descricao": "Retificação [Diário Oficial da União de 16/09/1965] (p. 9531, col. 4)"},
+{"tipo": "PUB", "data": "1965-09-13", "descricao": "Publicação Original [Diário Oficial da União de 13/09/1965] (p. 9337, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1966-06-20", "nome": "Decreto nº 58.670 de 20/06/1966", "tipo": "Legislação Correlata", "dispositivos": []},

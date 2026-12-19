@@ -1,15 +1,16 @@
 {
 "id": "federal/leis-ordinarias/1989/lei-7990-1989-12-28",
 "urn": "urn:lex:br:federal:lei:1989-12-28;7990",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549866",
 "nome": "Lei nº 7.990 de 28/12/1989",
 "apelidos": [
 "Lei da Compensação Financeira pelos Recursos Minerais (1989)"
 ],
 "publicacoes": [
+{"tipo": "REP", "data": "1990-01-18", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 18/01/1990] (p. 1273, col. 2)"},
 {"tipo": "PUB", "data": "1989-12-29", "descricao": "Publicação Original [Diário Oficial da União de 29/12/1989] (p. 24782, col. 1)"},
-{"tipo": "REP", "data": "1990-01-18", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 18/01/1990] (p. 1273, col. 2)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1990-02-09", "nome": "Medida Provisória nº 130 de 09/02/1990", "tipo": "Regulamentação Provisória de Norma", "dispositivos": []},

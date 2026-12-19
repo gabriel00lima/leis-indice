@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1957/lei-3115-1957-03-16",
 "urn": "urn:lex:br:federal:lei:1957-03-16;3115",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "573339",
 "nome": "Lei nº 3.115 de 16/03/1957",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1957-03-20", "descricao": "Publicação Original [Diário Oficial da União de 20/03/1957] (p. 6489, col. 1)"}
+{"tipo": "PUB", "data": "1957-03-20", "descricao": "Publicação Original [Diário Oficial da União de 20/03/1957] (p. 6489, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1957-11-14", "nome": "Decreto nº 42.636 de 14/11/1957", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1979/lei-6708-1979-10-30",
 "urn": "urn:lex:br:federal:lei:1979-10-30;6708",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "548584",
 "nome": "Lei nº 6.708 de 30/10/1979",
 "apelidos": [
 "Lei da Correção Semestral (1979)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1979-10-30", "descricao": "Publicação Original [Diário Oficial da União de 30/10/1979] (p. 15953, col. 2)"}
+{"tipo": "PUB", "data": "1979-10-30", "descricao": "Publicação Original [Diário Oficial da União de 30/10/1979] (p. 15953, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1980-03-14", "nome": "Decreto nº 84.560 de 14/03/1980", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

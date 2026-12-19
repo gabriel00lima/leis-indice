@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1985/lei-7450-1985-12-23",
 "urn": "urn:lex:br:federal:lei:1985-12-23;7450",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549326",
 "nome": "Lei nº 7.450 de 23/12/1985",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1985-12-24", "descricao": "Publicação Original [Diário Oficial da União de 24/12/1985] (p. 18937, col. 1)"}
+{"tipo": "PUB", "data": "1985-12-24", "descricao": "Publicação Original [Diário Oficial da União de 24/12/1985] (p. 18937, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1986-02-27", "nome": "Decreto-Lei nº 2.283 de 27/02/1986", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 47", "art": "47", "acao": "revogou"}], "id": "federal/decretos-lei/1986/del-2283-1986-02-27"},

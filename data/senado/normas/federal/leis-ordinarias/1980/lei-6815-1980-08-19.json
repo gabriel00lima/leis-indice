@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1980/lei-6815-1980-08-19",
 "urn": "urn:lex:br:federal:lei:1980-08-19;6815",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "548691",
 "nome": "Lei nº 6.815 de 19/08/1980",
 "apelidos": [
@@ -9,9 +9,10 @@
 "Lei dos Estrangeiros (1980)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1980-08-21", "descricao": "Publicação Original [Diário Oficial da União de 21/08/1980] (p. 16533, col. 1)"},
 {"tipo": "RET", "data": "1980-08-22", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 22/08/1980] (p. 16629, col. 1)"},
-{"tipo": "REP", "data": "1981-12-10", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 10/12/1981] (p. 23323, col. 1)"}
+{"tipo": "REP", "data": "1981-12-10", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 10/12/1981] (p. 23323, col. 1)"},
+{"tipo": "PUB", "data": "1980-08-21", "descricao": "Publicação Original [Diário Oficial da União de 21/08/1980] (p. 16533, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1981-12-09", "nome": "Lei nº 6.964 de 09/12/1981", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1981/lei-6964-1981-12-09"},

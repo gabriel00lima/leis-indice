@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1996/lei-9424-1996-12-24",
 "urn": "urn:lex:br:federal:lei:1996-12-24;9424",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551300",
 "nome": "Lei nº 9.424 de 24/12/1996",
 "apelidos": [
 "Lei do Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério (FUNDEF) (1996)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1996-12-26", "descricao": "Publicação Original [Diário Oficial da União de 26/12/1996] (p. 28442, col. 1)"}
+{"tipo": "PUB", "data": "1996-12-26", "descricao": "Publicação Original [Diário Oficial da União de 26/12/1996] (p. 28442, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1997-01-09", "nome": "Medida Provisória nº 1.565 de 09/01/1997", "tipo": "Regulamentação Provisória de Norma", "dispositivos": [{"dispositivo": "Art. 15", "art": "15", "acao": "regulamentou"}]},

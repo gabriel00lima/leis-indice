@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1992/lei-8397-1992-01-06",
 "urn": "urn:lex:br:federal:lei:1992-01-06;8397",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550273",
 "nome": "Lei nº 8.397 de 06/01/1992",
 "apelidos": [
 "Lei da Medida Cautelar Fiscal (1992)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1992-01-07", "descricao": "Publicação Original [Diário Oficial da União de 07/01/1992] (p. 181, col. 1)"}
+{"tipo": "PUB", "data": "1992-01-07", "descricao": "Publicação Original [Diário Oficial da União de 07/01/1992] (p. 181, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1993-11-12", "nome": "Decreto nº 982 de 12/11/1993", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 2", "art": "2", "acao": "correlato"}]},

@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1999/lei-9782-1999-01-26",
 "urn": "urn:lex:br:federal:lei:1999-01-26;9782",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551658",
 "nome": "Lei nº 9.782 de 26/01/1999",
 "apelidos": [
 "Lei do Sistema Nacional de Vigilância Sanitária (SNVS) (1999)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1999-01-27", "descricao": "Publicação Original [Diário Oficial da União de 27/01/1999] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "1999-01-27", "descricao": "Publicação Original [Diário Oficial da União de 27/01/1999] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1999-02-26", "nome": "Medida Provisória nº 1.814 de 26/02/1999", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 5, Parágrafo Único", "art": "5", "acao": "alterou"}, {"dispositivo": "Art. 7", "art": "7", "acao": "alterou"}, {"dispositivo": "Art. 8", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 9", "art": "9", "acao": "alterou"}, {"dispositivo": "Art. 15", "art": "15", "acao": "alterou"}, {"dispositivo": "Art. 24", "art": "24", "acao": "alterou"}, {"dispositivo": "Art. 30", "art": "30", "acao": "alterou"}, {"dispositivo": "Art. 32", "art": "32", "acao": "alterou"}, {"dispositivo": "Art. 39", "art": "39", "acao": "alterou"}, {"dispositivo": "Art. 41", "art": "41", "acao": "alterou"}, {"dispositivo": "Anexo 2", "art": null, "acao": "alterou"}]},

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1953/lei-1815-1953-02-18",
 "urn": "urn:lex:br:federal:lei:1953-02-18;1815",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "543567",
 "nome": "Lei nº 1.815 de 18/02/1953",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1953-02-25", "descricao": "Publicação Original [Diário Oficial da União de 25/02/1953] (p. 3177, col. 1)"}
+{"tipo": "PUB", "data": "1953-02-25", "descricao": "Publicação Original [Diário Oficial da União de 25/02/1953] (p. 3177, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1954-03-05", "nome": "Lei nº 2.190 de 05/03/1954", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 7", "art": "7", "acao": "alterou"}], "id": "federal/leis-ordinarias/1954/lei-2190-1954-03-05"},

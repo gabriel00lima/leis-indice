@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2004/lei-10891-2004-07-09",
 "urn": "urn:lex:br:federal:lei:2004-07-09;10891",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552767",
 "nome": "Lei nº 10.891 de 09/07/2004",
 "apelidos": [
 "Lei da Bolsa-Atleta (2004)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2004-07-12", "descricao": "Publicação Original [Diário Oficial da União de 12/07/2004] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2004-07-12", "descricao": "Publicação Original [Diário Oficial da União de 12/07/2004] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2004-12-17", "nome": "Medida Provisória nº 229 de 17/12/2004", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3, caput, Inciso 1", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 3, caput, Inciso 2", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 3, caput, Inciso 7", "art": "3", "acao": "alterou"}, {"dispositivo": "Anexo 1", "art": null, "acao": "alterou"}]},

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1948/lei-488-1948-11-15",
 "urn": "urn:lex:br:federal:lei:1948-11-15;488",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "541888",
 "nome": "Lei nº 488 de 15/11/1948",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1948-11-18", "descricao": "Publicação Original [Diário Oficial da União de 18/11/1948] (p. 16449, col. 1)"}
+{"tipo": "PUB", "data": "1948-11-18", "descricao": "Publicação Original [Diário Oficial da União de 18/11/1948] (p. 16449, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1948-12-15", "nome": "Lei nº 542 de 15/12/1948", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1948/lei-542-1948-12-15"},

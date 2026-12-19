@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2004/lei-10925-2004-07-23",
 "urn": "urn:lex:br:federal:lei:2004-07-23;10925",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552801",
 "nome": "Lei nº 10.925 de 23/07/2004",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2004-07-26", "descricao": "Publicação Original [Diário Oficial da União de 26/07/2004] (p. 1, col. 2)"}
+{"tipo": "PUB", "data": "2004-07-26", "descricao": "Publicação Original [Diário Oficial da União de 26/07/2004] (p. 1, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2004-08-06", "nome": "Medida Provisória nº 206 de 06/08/2004", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 10, § 2", "art": "10", "acao": "revogou"}]},
@@ -29,8 +30,8 @@
 {"data": "2012-05-30", "nome": "Lei nº 12.655 de 30/05/2012", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, caput, Inciso 12", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, caput, Inciso 18", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 3", "art": "1", "acao": "alterou"}], "id": "federal/leis-ordinarias/2012/lei-12655-2012-05-30"},
 {"data": "2012-06-28", "nome": "Medida Provisória nº 574 de 28/06/2012", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1, § 3", "art": "1", "acao": "alterou"}]},
 {"data": "2012-07-02", "nome": "Decreto Legislativo nº 247 de 02/07/2012", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 8, § 8", "art": "8", "acao": "correlato"}]},
-{"data": "2012-09-20", "nome": "Medida Provisória nº 582 de 20/09/2012", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 8", "art": "8", "acao": "correlato"}, {"dispositivo": "Art. 9", "art": "9", "acao": "correlato"}]},
 {"data": "2012-09-20", "nome": "Medida Provisória nº 582 de 20/09/2012", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1, § 3", "art": "1", "acao": "alterou"}]},
+{"data": "2012-09-20", "nome": "Medida Provisória nº 582 de 20/09/2012", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 8", "art": "8", "acao": "correlato"}, {"dispositivo": "Art. 9", "art": "9", "acao": "correlato"}]},
 {"data": "2012-12-27", "nome": "Lei nº 12.766 de 27/12/2012", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, § 1", "art": "1", "acao": "alterou"}], "id": "federal/leis-ordinarias/2012/lei-12766-2012-12-27"},
 {"data": "2013-03-08", "nome": "Medida Provisória nº 609 de 08/03/2013", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 3", "art": "1", "acao": "revogou"}]},
 {"data": "2013-04-02", "nome": "Lei nº 12.794 de 02/04/2013", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, § 3", "art": "1", "acao": "alterou"}], "id": "federal/leis-ordinarias/2013/lei-12794-2013-04-02"},

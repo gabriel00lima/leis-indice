@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1994/lei-8844-1994-01-20",
 "urn": "urn:lex:br:federal:lei:1994-01-20;8844",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550720",
 "nome": "Lei nº 8.844 de 20/01/1994",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1994-01-21", "descricao": "Publicação Original [Diário Oficial da União de 21/01/1994] (p. 1013, col. 1)"}
+{"tipo": "PUB", "data": "1994-01-21", "descricao": "Publicação Original [Diário Oficial da União de 21/01/1994] (p. 1013, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1995-07-28", "nome": "Medida Provisória nº 1.065 de 28/07/1995", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 2", "art": "2", "acao": "alterou"}]},

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1989/lei-7923-1989-12-12",
 "urn": "urn:lex:br:federal:lei:1989-12-12;7923",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549799",
 "nome": "Lei nº 7.923 de 12/12/1989",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1989-12-13", "descricao": "Publicação Original [Diário Oficial da União de 13/12/1989] (p. 22962, col. 1)"}
+{"tipo": "PUB", "data": "1989-12-13", "descricao": "Publicação Original [Diário Oficial da União de 13/12/1989] (p. 22962, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1989-12-21", "nome": "Lei nº 7.961 de 21/12/1989", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1989/lei-7961-1989-12-21"},

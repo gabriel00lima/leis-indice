@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1974/lei-6185-1974-12-11",
 "urn": "urn:lex:br:federal:lei:1974-12-11;6185",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "548061",
 "nome": "Lei nº 6.185 de 11/12/1974",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1974-12-13", "descricao": "Publicação Original [Diário Oficial da União de 13/12/1974] (p. 14304, col. 4)"}
+{"tipo": "REP", "data": "1975-01-10", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 10/01/1975] (p. 2, col. 7)"},
+{"tipo": "PUB", "data": "1974-12-13", "descricao": "Publicação Original [Diário Oficial da União de 13/12/1974] (p. 14304, col. 4)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1975-01-16", "nome": "Decreto nº 75.239 de 16/01/1975", "tipo": "Legislação Correlata", "dispositivos": []},

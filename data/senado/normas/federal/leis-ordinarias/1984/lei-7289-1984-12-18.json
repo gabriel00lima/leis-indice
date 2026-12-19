@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1984/lei-7289-1984-12-18",
 "urn": "urn:lex:br:federal:lei:1984-12-18;7289",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549165",
 "nome": "Lei nº 7.289 de 18/12/1984",
 "apelidos": [
@@ -10,7 +10,8 @@
 "Estatuto dos Policiais Militares do DF (1984)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1984-12-19", "descricao": "Publicação Original [Diário Oficial da União de 19/12/1984] (p. 19036, col. 1)"}
+{"tipo": "PUB", "data": "1984-12-19", "descricao": "Publicação Original [Diário Oficial da União de 19/12/1984] (p. 19036, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1986-05-13", "nome": "Lei nº 7.475 de 13/05/1986", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1986/lei-7475-1986-05-13"},

@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1950/lei-1046-1950-01-02",
 "urn": "urn:lex:br:federal:lei:1950-01-02;1046",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "542652",
 "nome": "Lei nº 1.046 de 02/01/1950",
 "apelidos": [
 "Lei da Consignação em Folha de Pagamento (1950)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1950-01-03", "descricao": "Publicação Original [Diário Oficial da União de 03/01/1950] (p. 82, col. 3)"}
+{"tipo": "PUB", "data": "1950-01-03", "descricao": "Publicação Original [Diário Oficial da União de 03/01/1950] (p. 82, col. 3)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1956-08-28", "nome": "Lei nº 2.853 de 28/08/1956", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1956/lei-2853-1956-08-28"},

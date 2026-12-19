@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1999/lei-9933-1999-12-20",
 "urn": "urn:lex:br:federal:lei:1999-12-20;9933",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551809",
 "nome": "Lei nº 9.933 de 20/12/1999",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1999-12-21", "descricao": "Publicação Original [Diário Oficial da União de 21/12/1999] (p. 2, col. 2)"}
+{"tipo": "PUB", "data": "1999-12-21", "descricao": "Publicação Original [Diário Oficial da União de 21/12/1999] (p. 2, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2003-12-23", "nome": "Lei nº 10.829 de 23/12/2003", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Anexo 1", "art": null, "acao": "revogou"}], "id": "federal/leis-ordinarias/2003/lei-10829-2003-12-23"},

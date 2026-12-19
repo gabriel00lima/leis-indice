@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1971/lei-5662-1971-06-21",
 "urn": "urn:lex:br:federal:lei:1971-06-21;5662",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547535",
 "nome": "Lei nº 5.662 de 21/06/1971",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1971-06-21", "descricao": "Publicação Original [Diário Oficial da União de 21/06/1971] (p. 4697, col. 1)"}
+{"tipo": "PUB", "data": "1971-06-21", "descricao": "Publicação Original [Diário Oficial da União de 21/06/1971] (p. 4697, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1971-06-21", "nome": "Decreto nº 68.786 de 21/06/1971", "tipo": "Alteração Permanente", "dispositivos": []},

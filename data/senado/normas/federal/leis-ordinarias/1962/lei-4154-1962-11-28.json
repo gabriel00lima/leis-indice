@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1962/lei-4154-1962-11-28",
 "urn": "urn:lex:br:federal:lei:1962-11-28;4154",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "545996",
 "nome": "Lei nº 4.154 de 28/11/1962",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1962-11-30", "descricao": "Publicação Original [Diário Oficial da União de 30/11/1962] (p. 12337, col. 1)"}
+{"tipo": "PUB", "data": "1962-11-30", "descricao": "Publicação Original [Diário Oficial da União de 30/11/1962] (p. 12337, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1963-10-22", "nome": "Lei nº 4.269 de 22/10/1963", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1963/lei-4269-1963-10-22"},

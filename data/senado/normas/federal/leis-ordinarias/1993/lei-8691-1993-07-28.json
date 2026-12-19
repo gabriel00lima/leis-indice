@@ -1,13 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1993/lei-8691-1993-07-28",
 "urn": "urn:lex:br:federal:lei:1993-07-28;8691",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550567",
 "nome": "Lei nº 8.691 de 28/07/1993",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1993-08-11", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 11/08/1993] (p. 11469, col. 1)"},
 {"tipo": "PUB", "data": "1993-07-29", "descricao": "Publicação Original [Diário Oficial da União de 29/07/1993] (p. 10709, col. 1)"},
-{"tipo": "RET", "data": "1993-08-11", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 11/08/1993] (p. 11469, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1994-03-14", "nome": "Decreto nº 1.085 de 14/03/1994", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 28", "art": "28", "acao": "regulamentou"}]},
@@ -46,7 +47,7 @@
 {"data": "2012-08-07", "nome": "Lei nº 12.702 de 07/08/2012", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, § 1, Inciso 31", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 1, Inciso 32", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 3", "art": "1", "acao": "alterou"}], "id": "federal/leis-ordinarias/2012/lei-12702-2012-08-07"},
 {"data": "2012-12-28", "nome": "Lei nº 12.778 de 28/12/2012", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 21-A", "art": "21-a", "acao": "revogou"}], "id": "federal/leis-ordinarias/2012/lei-12778-2012-12-28"},
 {"data": "2013-06-05", "nome": "Lei nº 12.823 de 05/06/2013", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}], "id": "federal/leis-ordinarias/2013/lei-12823-2013-06-05"},
-{"data": "2016-07-29", "nome": "Lei nº 13.328 de 29/07/2016", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, § 1, Inciso 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 1, Inciso 6", "art": "1", "acao": "revogou"}, {"dispositivo": "Art. 1, § 1, Inciso 15", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 1, Inciso 16", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 1, Inciso 17", "art": "1", "acao": "alterou"}], "id": "federal/leis-ordinarias/2016/lei-13328-2016-07-29"},
+{"data": "2016-07-29", "nome": "Lei nº 13.328 de 29/07/2016", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, § 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 1, Inciso 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 1, Inciso 6", "art": "1", "acao": "revogou"}, {"dispositivo": "Art. 1, § 1, Inciso 15", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 1, Inciso 16", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 1, Inciso 17", "art": "1", "acao": "alterou"}], "id": "federal/leis-ordinarias/2016/lei-13328-2016-07-29"},
 {"data": "2021-05-14", "nome": "Medida Provisória nº 1.049 de 14/05/2021", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1, § 1, Inciso 37", "art": "1", "acao": "acrescentou"}, {"dispositivo": "Art. 3, caput", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 6, caput", "art": "6", "acao": "alterou"}, {"dispositivo": "Art. 23, caput", "art": "23", "acao": "revogou"}, {"dispositivo": "Art. 23, § 1", "art": "23", "acao": "revogou"}, {"dispositivo": "Art. 23, § 2", "art": "23", "acao": "revogou"}]},
 {"data": "2021-10-15", "nome": "Lei nº 14.222 de 15/10/2021", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, § 1, Inciso 37", "art": "1", "acao": "acrescentou"}, {"dispositivo": "Art. 3, caput", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 6, caput", "art": "6", "acao": "alterou"}, {"dispositivo": "Art. 23, caput", "art": "23", "acao": "revogou"}, {"dispositivo": "Art. 23, § 1", "art": "23", "acao": "revogou"}, {"dispositivo": "Art. 23, § 2", "art": "23", "acao": "revogou"}], "id": "federal/leis-ordinarias/2021/lei-14222-2021-10-15"},
 {"data": "2021-10-15", "nome": "Lei nº 14.222 de 15/10/2021", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2021/lei-14222-2021-10-15"},

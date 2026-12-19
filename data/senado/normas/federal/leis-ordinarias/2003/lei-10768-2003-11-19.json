@@ -1,13 +1,14 @@
 {
 "id": "federal/leis-ordinarias/2003/lei-10768-2003-11-19",
 "urn": "urn:lex:br:federal:lei:2003-11-19;10768",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552644",
 "nome": "Lei nº 10.768 de 19/11/2003",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "2003-11-21", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 21/11/2003] (p. 1, col. 2)"},
 {"tipo": "PUB", "data": "2003-11-20", "descricao": "Publicação Original [Diário Oficial da União de 20/11/2003] (p. 1, col. 1)"},
-{"tipo": "RET", "data": "2003-11-21", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 21/11/2003] (p. 1, col. 2)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2004-05-20", "nome": "Lei nº 10.871 de 20/05/2004", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 9", "art": "9", "acao": "alterou"}], "id": "federal/leis-ordinarias/2004/lei-10871-2004-05-20"},

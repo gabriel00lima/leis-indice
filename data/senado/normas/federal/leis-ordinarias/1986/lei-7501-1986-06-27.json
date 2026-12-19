@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1986/lei-7501-1986-06-27",
 "urn": "urn:lex:br:federal:lei:1986-06-27;7501",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549377",
 "nome": "Lei nº 7.501 de 27/06/1986",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "2000-01-14", "descricao": "Republicação Integral [Diário Oficial da União de 14/01/2000] (p. 1, col. 1)"},
 {"tipo": "PUB", "data": "1986-06-30", "descricao": "Publicação Original [Diário Oficial da União de 30/06/1986] (p. 9473, col. 1)"}
 ],
 "alteracoes": [

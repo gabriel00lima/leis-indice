@@ -1,14 +1,16 @@
 {
 "id": "federal/leis-ordinarias/1975/lei-6259-1975-10-30",
 "urn": "urn:lex:br:federal:lei:1975-10-30;6259",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "548135",
 "nome": "Lei nº 6.259 de 30/10/1975",
 "apelidos": [
 "Lei de Vigilância Epidemiológica (1975)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1975-10-31", "descricao": "Publicação Original [Diário Oficial da União de 31/10/1975] (p. 14433, col. 1)"}
+{"tipo": "RET", "data": "1975-11-07", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 07/11/1975] (p. 14785, col. 4)"},
+{"tipo": "PUB", "data": "1975-10-31", "descricao": "Publicação Original [Diário Oficial da União de 31/10/1975] (p. 14433, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1976-08-12", "nome": "Decreto nº 78.231 de 12/08/1976", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

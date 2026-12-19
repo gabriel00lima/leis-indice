@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1971/lei-5655-1971-05-20",
 "urn": "urn:lex:br:federal:lei:1971-05-20;5655",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547528",
 "nome": "Lei nº 5.655 de 20/05/1971",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1971-05-21", "descricao": "Publicação Original [Diário Oficial da União de 21/05/1971] (p. 3841, col. 1)"}
+{"tipo": "PUB", "data": "1971-05-21", "descricao": "Publicação Original [Diário Oficial da União de 21/05/1971] (p. 3841, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1971-12-09", "nome": "Decreto nº 69.721 de 09/12/1971", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

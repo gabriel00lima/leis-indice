@@ -1,13 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1972/lei-5851-1972-12-07",
 "urn": "urn:lex:br:federal:lei:1972-12-07;5851",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547727",
 "nome": "Lei nº 5.851 de 07/12/1972",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1972-12-15", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 15/12/1972] (p. 11257, col. 3)"},
 {"tipo": "PUB", "data": "1972-12-07", "descricao": "Publicação Original [Diário Oficial da União de 07/12/1972] (p. 10949, col. 1)"},
-{"tipo": "RET", "data": "1972-12-15", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 15/12/1972] (p. 11257, col. 3)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1973-03-28", "nome": "Decreto nº 72.020 de 28/03/1973", "tipo": "Aprovação de Estatuto", "dispositivos": []},

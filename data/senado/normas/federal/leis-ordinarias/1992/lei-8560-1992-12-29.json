@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1992/lei-8560-1992-12-29",
 "urn": "urn:lex:br:federal:lei:1992-12-29;8560",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550436",
 "nome": "Lei nº 8.560 de 29/12/1992",
 "apelidos": [
 "Lei de Investigação de Paternidade (1992)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1992-12-30", "descricao": "Publicação Original [Diário Oficial da União de 30/12/1992] (p. 18417, col. 1)"}
+{"tipo": "PUB", "data": "1992-12-30", "descricao": "Publicação Original [Diário Oficial da União de 30/12/1992] (p. 18417, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2009-07-29", "nome": "Lei nº 12.004 de 29/07/2009", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 2-A", "art": "2-a", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2009/lei-12004-2009-07-29"},

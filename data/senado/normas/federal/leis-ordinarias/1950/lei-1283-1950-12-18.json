@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1950/lei-1283-1950-12-18",
 "urn": "urn:lex:br:federal:lei:1950-12-18;1283",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "542930",
 "nome": "Lei nº 1.283 de 18/12/1950",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1950-12-19", "descricao": "Publicação Original [Diário Oficial da União de 19/12/1950] (p. 18161, col. 1)"}
+{"tipo": "PUB", "data": "1950-12-19", "descricao": "Publicação Original [Diário Oficial da União de 19/12/1950] (p. 18161, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1952-03-29", "nome": "Decreto nº 30.691 de 29/03/1952", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 4", "art": "4", "acao": "alterou"}, {"dispositivo": "Art. 7", "art": "7", "acao": "alterou"}]},

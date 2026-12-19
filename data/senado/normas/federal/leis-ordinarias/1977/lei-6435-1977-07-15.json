@@ -1,13 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1977/lei-6435-1977-07-15",
 "urn": "urn:lex:br:federal:lei:1977-07-15;6435",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "548311",
 "nome": "Lei nº 6.435 de 15/07/1977",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1977-07-20", "descricao": "Publicação Original [Diário Oficial da União de 20/07/1977] (p. 9193, col. 1)"},
-{"tipo": "RET", "data": "1977-07-25", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 25/07/1977] (p. 9449, col. 1)"}
+{"tipo": "RET", "data": "1977-07-25", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 25/07/1977] (p. 9449, col. 1)"},
+{"tipo": "PUB", "data": "1977-07-20", "descricao": "Publicação Original [Diário Oficial da União de 20/07/1977] (p. 9193, col. 1)"}
 ],
 "alteracoes": [
 {"data": "1977-11-09", "nome": "Lei nº 6.462 de 09/11/1977", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1977/lei-6462-1977-11-09"},

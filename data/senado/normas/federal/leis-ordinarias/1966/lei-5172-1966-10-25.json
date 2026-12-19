@@ -1,14 +1,16 @@
 {
 "id": "federal/leis-ordinarias/1966/lei-5172-1966-10-25",
 "urn": "urn:lex:br:federal:lei:1966-10-25;5172",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547034",
 "nome": "Lei nº 5.172 de 25/10/1966",
 "apelidos": [
 "Código Tributário Nacional (1966) (CTN)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1966-10-27", "descricao": "Publicação Original [Diário Oficial da União de 27/10/1966] (p. 12451, col. 1)"}
+{"tipo": "RET", "data": "1966-10-31", "descricao": "Retificação [Diário Oficial da União de 31/10/1966] (p. 12567, col. 4)"},
+{"tipo": "PUB", "data": "1966-10-27", "descricao": "Publicação Original [Diário Oficial da União de 27/10/1966] (p. 12451, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1966-11-14", "nome": "Decreto-Lei nº 27 de 14/11/1966", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/decretos-lei/1966/del-27-1966-11-14"},

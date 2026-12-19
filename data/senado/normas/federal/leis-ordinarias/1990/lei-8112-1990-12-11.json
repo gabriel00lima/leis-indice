@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1990/lei-8112-1990-12-11",
 "urn": "urn:lex:br:federal:lei:1990-12-11;8112",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549988",
 "nome": "Lei nº 8.112 de 11/12/1990",
 "apelidos": [
@@ -10,9 +10,10 @@
 "Lei dos Servidores Públicos (1990)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1990-12-12", "descricao": "Publicação Original [Diário Oficial da União de 12/12/1990] (p. 23935, col. 1)"},
+{"tipo": "REP", "data": "1998-03-18", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 18/03/1998] (p. 1, col. 1)"},
 {"tipo": "VET", "data": "1991-04-19", "descricao": "Publicação de Veto Rejeitado [Diário Oficial da União de 19/04/1991] (p. 7293, col. 1)"},
-{"tipo": "REP", "data": "1998-03-18", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 18/03/1998] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "1990-12-12", "descricao": "Publicação Original [Diário Oficial da União de 12/12/1990] (p. 23935, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1990-12-14", "nome": "Medida Provisória nº 286 de 14/12/1990", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 247", "art": "247", "acao": "alterou"}]},

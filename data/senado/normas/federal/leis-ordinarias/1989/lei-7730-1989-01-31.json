@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1989/lei-7730-1989-01-31",
 "urn": "urn:lex:br:federal:lei:1989-01-31;7730",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549606",
 "nome": "Lei nº 7.730 de 31/01/1989",
 "apelidos": [
 "Lei do Plano Verão (1989)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1989-02-01", "descricao": "Publicação Original [Diário Oficial da União de 01/02/1989] (p. 1745, col. 1)"}
+{"tipo": "PUB", "data": "1989-02-01", "descricao": "Publicação Original [Diário Oficial da União de 01/02/1989] (p. 1745, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1989-02-15", "nome": "Medida Provisória nº 39 de 15/02/1989", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 30, § 2", "art": "30", "acao": "revogou"}, {"dispositivo": "Art. 30, § 3", "art": "30", "acao": "revogou"}]},

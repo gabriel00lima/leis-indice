@@ -1,14 +1,16 @@
 {
 "id": "federal/leis-ordinarias/1980/lei-6880-1980-12-09",
 "urn": "urn:lex:br:federal:lei:1980-12-09;6880",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "548756",
 "nome": "Lei nº 6.880 de 09/12/1980",
 "apelidos": [
 "Estatuto dos Militares (1980)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1980-12-11", "descricao": "Publicação Original [Diário Oficial da União de 11/12/1980] (p. 24777, col. 2)"}
+{"tipo": "REP", "data": "1981-01-09", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 09/01/1981] (p. 2, col. 3)"},
+{"tipo": "PUB", "data": "1980-12-11", "descricao": "Publicação Original [Diário Oficial da União de 11/12/1980] (p. 24777, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1983-01-13", "nome": "Decreto nº 88.037 de 13/01/1983", "tipo": "Legislação Correlata", "dispositivos": []},

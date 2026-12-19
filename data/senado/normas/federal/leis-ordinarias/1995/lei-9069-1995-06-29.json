@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1995/lei-9069-1995-06-29",
 "urn": "urn:lex:br:federal:lei:1995-06-29;9069",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550945",
 "nome": "Lei nº 9.069 de 29/06/1995",
 "apelidos": [
 "Lei do Plano Real (1995)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1995-06-30", "descricao": "Publicação Original [Diário Oficial da União de 30/06/1995] (p. 9621, col. 1)"}
+{"tipo": "PUB", "data": "1995-06-30", "descricao": "Publicação Original [Diário Oficial da União de 30/06/1995] (p. 9621, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1994-11-18", "nome": "Decreto nº 1.312 de 18/11/1994", "tipo": "Legislação Correlata", "dispositivos": []},
@@ -113,7 +114,7 @@
 {"data": "2017-11-13", "nome": "Lei nº 13.506 de 13/11/2017", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 66, caput", "art": "66", "acao": "alterou"}, {"dispositivo": "Art. 67, caput", "art": "67", "acao": "revogou"}, {"dispositivo": "Art. 67, § 1", "art": "67", "acao": "revogou"}, {"dispositivo": "Art. 67, § 2", "art": "67", "acao": "revogou"}], "id": "federal/leis-ordinarias/2017/lei-13506-2017-11-13"},
 {"data": "2019-01-01", "nome": "Medida Provisória nº 870 de 01/01/2019", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 8, caput, Inciso 1", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 8, caput, Inciso 2", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 8, caput, Inciso 3", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 9, caput, Inciso 3", "art": "9", "acao": "alterou"}, {"dispositivo": "Art. 9, caput, Inciso 4", "art": "9", "acao": "revogou"}]},
 {"data": "2019-05-02", "nome": "Lei nº 13.820 de 02/05/2019", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "revogou"}, {"dispositivo": "Art. 4", "art": "4", "acao": "revogou"}, {"dispositivo": "Art. 6", "art": "6", "acao": "revogou"}, {"dispositivo": "Art. 7", "art": "7", "acao": "revogou"}], "id": "federal/leis-ordinarias/2019/lei-13820-2019-05-02"},
-{"data": "2019-06-18", "nome": "Lei nº 13.844 de 18/06/2019", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 8, caput, Inciso 1", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 8, caput, Inciso 2", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 8, caput, Inciso 3", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 9, caput, Inciso 3", "art": "9", "acao": "alterou"}, {"dispositivo": "Art. 9, caput, Inciso 4", "art": "9", "acao": "revogou"}], "id": "federal/leis-ordinarias/2019/lei-13844-2019-06-18"},
+{"data": "2019-06-18", "nome": "Lei nº 13.844 de 18/06/2019", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 8, caput, Inciso 1", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 8, caput, Inciso 2", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 8, caput, Inciso 3", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 9, caput, Inciso 4", "art": "9", "acao": "revogou"}, {"dispositivo": "Art. 9, caput, Inciso 3", "art": "9", "acao": "alterou"}], "id": "federal/leis-ordinarias/2019/lei-13844-2019-06-18"},
 {"data": "2021-02-24", "nome": "Lei Complementar nº 179 de 24/02/2021", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 11", "art": "11", "acao": "revogou"}], "id": "federal/leis-complementares/2021/lcp-179-2021-02-24"},
 {"data": "2021-12-29", "nome": "Lei nº 14.286 de 29/12/2021", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 65", "art": "65", "acao": "revogou"}, {"dispositivo": "Art. 72", "art": "72", "acao": "revogou"}], "id": "federal/leis-ordinarias/2021/lei-14286-2021-12-29"},
 {"data": "2023-01-12", "nome": "Medida Provisória nº 1.158 de 12/01/2023", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 8, caput, Inciso 1", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 8, caput, Inciso 2", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 8, caput, Inciso 3", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 9, caput, Inciso 3", "art": "9", "acao": "alterou"}, {"dispositivo": "Art. 9, caput, Inciso 5", "art": "9", "acao": "acrescentou"}]},

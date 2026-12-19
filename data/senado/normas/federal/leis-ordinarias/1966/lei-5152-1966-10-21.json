@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1966/lei-5152-1966-10-21",
 "urn": "urn:lex:br:federal:lei:1966-10-21;5152",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547011",
 "nome": "Lei nº 5.152 de 21/10/1966",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1966-10-24", "descricao": "Publicação Original [Diário Oficial da União de 24/10/1966] (p. 12206, col. 1)"}
+{"tipo": "RET", "data": "1966-10-27", "descricao": "Retificação [Diário Oficial da União de 27/10/1966] (p. 12460, col. 2)"},
+{"tipo": "PUB", "data": "1966-10-24", "descricao": "Publicação Original [Diário Oficial da União de 24/10/1966] (p. 12206, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1969-10-10", "nome": "Decreto-Lei nº 921 de 10/10/1969", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/decretos-lei/1969/del-921-1969-10-10"},

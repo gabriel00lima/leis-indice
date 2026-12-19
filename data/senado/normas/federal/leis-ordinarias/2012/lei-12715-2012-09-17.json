@@ -1,13 +1,14 @@
 {
 "id": "federal/leis-ordinarias/2012/lei-12715-2012-09-17",
 "urn": "urn:lex:br:federal:lei:2012-09-17;12715",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "588091",
 "nome": "Lei nº 12.715 de 17/09/2012",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "2012-09-19", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 19/09/2012] (p. 1, col. 1)"},
 {"tipo": "PUB", "data": "2012-09-18", "descricao": "Publicação Original [Diário Oficial da União de 18/09/2012] (p. 1, col. 1)"},
-{"tipo": "RET", "data": "2012-09-19", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 19/09/2012] (p. 1, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2012-09-20", "nome": "Medida Provisória nº 582 de 20/09/2012", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 4, § 6, Inciso 1, Alínea d", "art": "4", "acao": "alterou"}, {"dispositivo": "Art. 4, § 6, Inciso 2, Alínea c", "art": "4", "acao": "alterou"}]},

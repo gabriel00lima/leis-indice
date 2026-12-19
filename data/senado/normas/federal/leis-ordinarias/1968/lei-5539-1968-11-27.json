@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1968/lei-5539-1968-11-27",
 "urn": "urn:lex:br:federal:lei:1968-11-27;5539",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547408",
 "nome": "Lei nº 5.539 de 27/11/1968",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1968-11-29", "descricao": "Publicação Original [Diário Oficial da União de 29/11/1968] (p. 10369, col. 1)"}
+{"tipo": "RET", "data": "1968-12-03", "descricao": "Retificação [Diário Oficial da União de 03/12/1968] (p. 10433, col. 2)"},
+{"tipo": "PUB", "data": "1968-11-29", "descricao": "Publicação Original [Diário Oficial da União de 29/11/1968] (p. 10369, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1969-02-11", "nome": "Decreto-Lei nº 465 de 11/02/1969", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/decretos-lei/1969/del-465-1969-02-11"},

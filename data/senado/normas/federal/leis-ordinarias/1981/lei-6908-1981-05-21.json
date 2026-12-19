@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1981/lei-6908-1981-05-21",
 "urn": "urn:lex:br:federal:lei:1981-05-21;6908",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "548784",
 "nome": "Lei nº 6.908 de 21/05/1981",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1981-05-22", "descricao": "Publicação Original [Diário Oficial da União de 22/05/1981] (p. 9368, col. 1)"}
+{"tipo": "PUB", "data": "1981-05-22", "descricao": "Publicação Original [Diário Oficial da União de 22/05/1981] (p. 9368, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1982-05-25", "nome": "Lei nº 6.991 de 25/05/1982", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1982/lei-6991-1982-05-25"},

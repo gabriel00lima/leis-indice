@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2014/lei-13019-2014-07-31",
 "urn": "urn:lex:br:federal:lei:2014-07-31;13019",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "584830",
 "nome": "Lei nº 13.019 de 31/07/2014",
 "apelidos": [
 "Marco Regulatório das Organizações da Sociedade Civil (2014)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2014-08-01", "descricao": "Publicação Original [Diário Oficial da União de 01/08/2014] (p. 1, col. 3)"}
+{"tipo": "PUB", "data": "2014-08-01", "descricao": "Publicação Original [Diário Oficial da União de 01/08/2014] (p. 1, col. 3)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2014-10-29", "nome": "Medida Provisória nº 658 de 29/10/2014", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 83, § 1", "art": "83", "acao": "alterou"}, {"dispositivo": "Art. 88", "art": "88", "acao": "alterou"}]},

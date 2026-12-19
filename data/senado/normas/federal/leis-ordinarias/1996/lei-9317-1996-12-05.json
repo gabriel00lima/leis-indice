@@ -1,15 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1996/lei-9317-1996-12-05",
 "urn": "urn:lex:br:federal:lei:1996-12-05;9317",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551193",
 "nome": "Lei nº 9.317 de 05/12/1996",
 "apelidos": [
 "Lei do Simples Federal (1996)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1996-12-06", "descricao": "Publicação Original [Diário Oficial da União de 06/12/1996] (p. 25973, col. 1)"},
-{"tipo": "RET", "data": "1996-12-30", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 30/12/1996] (p. 28814, col. 2)"}
+{"tipo": "RET", "data": "1996-12-30", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 30/12/1996] (p. 28814, col. 2)"},
+{"tipo": "PUB", "data": "1996-12-06", "descricao": "Publicação Original [Diário Oficial da União de 06/12/1996] (p. 25973, col. 1)"}
 ],
 "alteracoes": [
 {"data": "1997-04-30", "nome": "Medida Provisória nº 1.523-7 de 30/04/1997", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 9", "art": "9", "acao": "alterou"}]},

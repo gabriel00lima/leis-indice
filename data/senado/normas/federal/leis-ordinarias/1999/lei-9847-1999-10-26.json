@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1999/lei-9847-1999-10-26",
 "urn": "urn:lex:br:federal:lei:1999-10-26;9847",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551723",
 "nome": "Lei nº 9.847 de 26/10/1999",
 "apelidos": [
 "Lei do Abastecimento Nacional de Combustíveis (1999)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1999-10-27", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 27/10/1999] (p. 1, col. 2)"}
+{"tipo": "PUB", "data": "1999-10-27", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 27/10/1999] (p. 1, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2000-08-11", "nome": "Medida Provisória nº 2.056 de 11/08/2000", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 10, caput, Inciso 5", "art": "10", "acao": "alterou"}, {"dispositivo": "Art. 10, § 2", "art": "10", "acao": "alterou"}]},

@@ -1,13 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1973/lei-5964-1973-12-10",
 "urn": "urn:lex:br:federal:lei:1973-12-10;5964",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547840",
 "nome": "Lei nº 5.964 de 10/12/1973",
 "apelidos": [
 "Lei Orçamentária Anual (LOA) (1974)"
 ],
 "publicacoes": [
+{"tipo": "REP", "data": "1974-01-04", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 04/01/1974] (p. 1, col. 4)"},
 {"tipo": "PUB", "data": "1973-12-12", "descricao": "Publicação Original [Diário Oficial da União de 12/12/1973] (p. 12714, col. 1)"}
 ],
 "alteracoes": [

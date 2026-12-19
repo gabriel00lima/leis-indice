@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2002/lei-10480-2002-07-02",
 "urn": "urn:lex:br:federal:lei:2002-07-02;10480",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552356",
 "nome": "Lei nº 10.480 de 02/07/2002",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2002-07-03", "descricao": "Publicação Original [Diário Oficial da União de 03/07/2002] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2002-07-03", "descricao": "Publicação Original [Diário Oficial da União de 03/07/2002] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2002-08-22", "nome": "Decreto nº 4.341 de 22/08/2002", "tipo": "Legislação Correlata", "dispositivos": []},
@@ -31,8 +32,8 @@
 {"data": "2012-12-28", "nome": "Lei nº 12.778 de 28/12/2012", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Anexo 1", "art": null, "acao": "alterou"}], "id": "federal/leis-ordinarias/2012/lei-12778-2012-12-28"},
 {"data": "2013-05-15", "nome": "Lei nº 12.809 de 15/05/2013", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 7", "art": "7", "acao": "alterou"}], "id": "federal/leis-ordinarias/2013/lei-12809-2013-05-15"},
 {"data": "2015-01-19", "nome": "Lei nº 13.097 de 19/01/2015", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 7", "art": "7", "acao": "alterou"}], "id": "federal/leis-ordinarias/2015/lei-13097-2015-01-19"},
-{"data": "2016-07-29", "nome": "Lei nº 13.326 de 29/07/2016", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Anexo 1", "art": null, "acao": "alterou"}], "id": "federal/leis-ordinarias/2016/lei-13326-2016-07-29"},
 {"data": "2016-07-29", "nome": "Lei nº 13.326 de 29/07/2016", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "correlato"}], "id": "federal/leis-ordinarias/2016/lei-13326-2016-07-29"},
+{"data": "2016-07-29", "nome": "Lei nº 13.326 de 29/07/2016", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Anexo 1", "art": null, "acao": "alterou"}], "id": "federal/leis-ordinarias/2016/lei-13326-2016-07-29"},
 {"data": "2016-07-29", "nome": "Lei nº 13.328 de 29/07/2016", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 2, § 7, Inciso 2", "art": "2", "acao": "alterou"}, {"dispositivo": "Art. 2, § 7-A", "art": "2", "acao": "acrescentou"}, {"dispositivo": "Art. 2, § 7-B", "art": "2", "acao": "acrescentou"}, {"dispositivo": "Art. 2, § 17", "art": "2", "acao": "vetado"}, {"dispositivo": "Art. 2, § 18", "art": "2", "acao": "vetado"}], "id": "federal/leis-ordinarias/2016/lei-13328-2016-07-29"},
 {"data": "2016-12-29", "nome": "Medida Provisória nº 765 de 29/12/2016", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 7, caput", "art": "7", "acao": "alterou"}]},
 {"data": "2017-07-10", "nome": "Lei nº 13.464 de 10/07/2017", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 7, caput", "art": "7", "acao": "alterou"}], "id": "federal/leis-ordinarias/2017/lei-13464-2017-07-10"},

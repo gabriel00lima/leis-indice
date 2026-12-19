@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2006/lei-11340-2006-08-07",
 "urn": "urn:lex:br:federal:lei:2006-08-07;11340",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "572125",
 "nome": "Lei nº 11.340 de 07/08/2006",
 "apelidos": [
 "Lei Maria da Penha (2006)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2006-08-08", "descricao": "Publicação Original [Diário Oficial da União de 08/08/2006] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2006-08-08", "descricao": "Publicação Original [Diário Oficial da União de 08/08/2006] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2009-08-05", "nome": "Decreto nº 6.924 de 05/08/2009", "tipo": "Legislação Correlata", "dispositivos": []},
@@ -25,8 +26,8 @@
 {"data": "2020-04-03", "nome": "Lei nº 13.984 de 03/04/2020", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 22, caput, Inciso 6", "art": "22", "acao": "acrescentou"}, {"dispositivo": "Art. 22, caput, Inciso 7", "art": "22", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2020/lei-13984-2020-04-03"},
 {"data": "2020-07-07", "nome": "Lei nº 14.022 de 07/07/2020", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2020/lei-14022-2020-07-07"},
 {"data": "2021-05-05", "nome": "Lei nº 14.149 de 05/05/2021", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2021/lei-14149-2021-05-05"},
-{"data": "2021-07-28", "nome": "Lei nº 14.188 de 28/07/2021", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 8", "art": "8", "acao": "correlato"}], "id": "federal/leis-ordinarias/2021/lei-14188-2021-07-28"},
 {"data": "2021-07-28", "nome": "Lei nº 14.188 de 28/07/2021", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 12-C, caput", "art": "12-c", "acao": "alterou"}], "id": "federal/leis-ordinarias/2021/lei-14188-2021-07-28"},
+{"data": "2021-07-28", "nome": "Lei nº 14.188 de 28/07/2021", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 8", "art": "8", "acao": "correlato"}], "id": "federal/leis-ordinarias/2021/lei-14188-2021-07-28"},
 {"data": "2021-10-28", "nome": "Lei nº 14.232 de 28/10/2021", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 8, caput, Inciso 2", "art": "8", "acao": "correlato"}, {"dispositivo": "Art. 38, caput", "art": "38", "acao": "correlato"}], "id": "federal/leis-ordinarias/2021/lei-14232-2021-10-28"},
 {"data": "2021-12-20", "nome": "Decreto nº 10.906 de 20/12/2021", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 8", "art": "8", "acao": "correlato"}]},
 {"data": "2022-03-08", "nome": "Lei nº 14.310 de 08/03/2022", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 38-A, Parágrafo Único", "art": "38-a", "acao": "alterou"}], "id": "federal/leis-ordinarias/2022/lei-14310-2022-03-08"},

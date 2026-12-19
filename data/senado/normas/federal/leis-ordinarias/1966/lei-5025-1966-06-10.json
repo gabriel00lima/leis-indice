@@ -1,12 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1966/lei-5025-1966-06-10",
 "urn": "urn:lex:br:federal:lei:1966-06-10;5025",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546883",
 "nome": "Lei nº 5.025 de 10/06/1966",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1966-06-15", "descricao": "Publicação Original [Diário Oficial da União de 15/06/1966] (p. 6395, col. 1)"}
+{"tipo": "RET", "data": "1966-06-22", "descricao": "Retificação [Diário Oficial da União de 22/06/1966] (p. 6731, col. 3)"},
+{"tipo": "VET", "data": "1966-08-25", "descricao": "Publicação de Veto Rejeitado [Diário Oficial da União de 25/08/1966] (p. 9779, col. 1)"},
+{"tipo": "PUB", "data": "1966-06-15", "descricao": "Publicação Original [Diário Oficial da União de 15/06/1966] (p. 6395, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1966-07-11", "nome": "Decreto nº 58.789 de 11/07/1966", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

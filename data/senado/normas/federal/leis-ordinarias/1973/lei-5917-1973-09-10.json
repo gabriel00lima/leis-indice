@@ -1,14 +1,17 @@
 {
 "id": "federal/leis-ordinarias/1973/lei-5917-1973-09-10",
 "urn": "urn:lex:br:federal:lei:1973-09-10;5917",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547793",
 "nome": "Lei nº 5.917 de 10/09/1973",
 "apelidos": [
 "Lei do Plano Nacional de Viação (PNV) (1973)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1973-09-12", "descricao": "Publicação Original [Diário Oficial da União - Suplemento de 12/09/1973] (p. 1, col. 1)"}
+{"tipo": "RET", "data": "1973-12-11", "descricao": "Retificação [Diário Oficial da União de 11/12/1973] (p. 12649, col. 4)"},
+{"tipo": "REP", "data": "1973-10-05", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 05/10/1973] (p. 0, col. 8)"},
+{"tipo": "PUB", "data": "1973-09-12", "descricao": "Publicação Original [Diário Oficial da União - Suplemento de 12/09/1973] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1975-03-26", "nome": "Decreto nº 75.539 de 26/03/1975", "tipo": "Legislação Correlata", "dispositivos": []},

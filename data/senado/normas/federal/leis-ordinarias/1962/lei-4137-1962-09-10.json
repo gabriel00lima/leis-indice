@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1962/lei-4137-1962-09-10",
 "urn": "urn:lex:br:federal:lei:1962-09-10;4137",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "545979",
 "nome": "Lei nº 4.137 de 10/09/1962",
 "apelidos": [
@@ -10,6 +10,10 @@
 "Lei Antitruste (1962)"
 ],
 "publicacoes": [
+{"tipo": "RET", "data": "1962-11-30", "descricao": "Retificação [Diário Oficial da União de 30/11/1962] (p. 12340, col. 3)"},
+{"tipo": "RET", "data": "1963-03-20", "descricao": "Retificação [Diário Oficial da União de 20/03/1963] (p. 2961, col. 1)"},
+{"tipo": "RET", "data": "1962-12-06", "descricao": "Retificação [Diário Oficial da União de 06/12/1962] (p. 12518, col. 2)"},
+{"tipo": "VET", "data": "1962-11-27", "descricao": "Publicação de Veto Rejeitado [Diário Oficial da União de 27/11/1962] (p. 12197, col. 1)"},
 {"tipo": "PUB", "data": "1962-11-12", "descricao": "Publicação Original [Diário Oficial da União de 12/11/1962] (p. 11717, col. 1)"}
 ],
 "alteracoes": [

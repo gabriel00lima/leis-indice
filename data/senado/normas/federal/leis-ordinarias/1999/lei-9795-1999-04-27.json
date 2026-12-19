@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1999/lei-9795-1999-04-27",
 "urn": "urn:lex:br:federal:lei:1999-04-27;9795",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551671",
 "nome": "Lei nº 9.795 de 27/04/1999",
 "apelidos": [
 "Lei da Política Nacional de Educação Ambiental (1999)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1999-04-28", "descricao": "Publicação Original [Diário Oficial da União de 28/04/1999] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "1999-04-28", "descricao": "Publicação Original [Diário Oficial da União de 28/04/1999] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2002-06-25", "nome": "Decreto nº 4.281 de 25/06/2002", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1965/lei-4898-1965-12-09",
 "urn": "urn:lex:br:federal:lei:1965-12-09;4898",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546754",
 "nome": "Lei nº 4.898 de 09/12/1965",
 "apelidos": [
 "Lei de Abuso de Autoridade (1965)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1965-12-13", "descricao": "Publicação Original [Diário Oficial da União de 13/12/1965] (p. 12755, col. 1)"}
+{"tipo": "PUB", "data": "1965-12-13", "descricao": "Publicação Original [Diário Oficial da União de 13/12/1965] (p. 12755, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1967-02-09", "nome": "Lei nº 5.249 de 09/02/1967", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1967/lei-5249-1967-02-09"},

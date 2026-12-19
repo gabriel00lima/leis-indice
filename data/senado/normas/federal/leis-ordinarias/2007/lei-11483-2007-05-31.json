@@ -1,17 +1,18 @@
 {
 "id": "federal/leis-ordinarias/2007/lei-11483-2007-05-31",
 "urn": "urn:lex:br:federal:lei:2007-05-31;11483",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "572635",
 "nome": "Lei nº 11.483 de 31/05/2007",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2007-05-31", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 31/05/2007] (p. 7, col. 1)"}
+{"tipo": "PUB", "data": "2007-05-31", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 31/05/2007] (p. 7, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2008-09-17", "nome": "Lei nº 11.772 de 17/09/2008", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 2", "art": "2", "acao": "alterou"}, {"dispositivo": "Art. 8", "art": "8", "acao": "alterou"}], "id": "federal/leis-ordinarias/2008/lei-11772-2008-09-17"},
 {"data": "2009-02-10", "nome": "Decreto nº 6.769 de 10/02/2009", "tipo": "Legislação Correlata", "dispositivos": []},
-{"data": "2010-07-19", "nome": "Medida Provisória nº 496 de 19/07/2010", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 10", "art": "10", "acao": "alterou"}, {"dispositivo": "Art. 11", "art": "11", "acao": "alterou"}, {"dispositivo": "Art. 12", "art": "12", "acao": "alterou"}, {"dispositivo": "Art. 16", "art": "16", "acao": "alterou"}, {"dispositivo": "Art. 28", "art": "28", "acao": "alterou"}, {"dispositivo": "Art. 28", "art": "28", "acao": "acrescentou"}, {"dispositivo": "Art. 28-A", "art": "28-a", "acao": "acrescentou"}, {"dispositivo": "Art. 28-B", "art": "28-b", "acao": "acrescentou"}]},
+{"data": "2010-07-19", "nome": "Medida Provisória nº 496 de 19/07/2010", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 10", "art": "10", "acao": "alterou"}, {"dispositivo": "Art. 11", "art": "11", "acao": "alterou"}, {"dispositivo": "Art. 12", "art": "12", "acao": "alterou"}, {"dispositivo": "Art. 16", "art": "16", "acao": "alterou"}, {"dispositivo": "Art. 28", "art": "28", "acao": "acrescentou"}, {"dispositivo": "Art. 28", "art": "28", "acao": "alterou"}, {"dispositivo": "Art. 28-A", "art": "28-a", "acao": "acrescentou"}, {"dispositivo": "Art. 28-B", "art": "28-b", "acao": "acrescentou"}]},
 {"data": "2010-12-15", "nome": "Lei nº 12.348 de 15/12/2010", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 10", "art": "10", "acao": "alterou"}, {"dispositivo": "Art. 11", "art": "11", "acao": "alterou"}, {"dispositivo": "Art. 12, § 1", "art": "12", "acao": "alterou"}, {"dispositivo": "Art. 16", "art": "16", "acao": "alterou"}, {"dispositivo": "Art. 28", "art": "28", "acao": "alterou"}, {"dispositivo": "Art. 28-A", "art": "28-a", "acao": "acrescentou"}, {"dispositivo": "Art. 28-B", "art": "28-b", "acao": "acrescentou"}, {"dispositivo": "Art. 28-C", "art": "28-c", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2010/lei-12348-2010-12-15"},
 {"data": "2013-02-18", "nome": "Decreto nº 7.929 de 18/02/2013", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 8, caput, Inciso 4", "art": "8", "acao": "regulamentou"}]},
 {"data": "2017-07-11", "nome": "Lei nº 13.465 de 11/07/2017", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 28, caput", "art": "28", "acao": "alterou"}, {"dispositivo": "Art. 28, § 2", "art": "28", "acao": "alterou"}], "id": "federal/leis-ordinarias/2017/lei-13465-2017-07-11"},

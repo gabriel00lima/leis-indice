@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1950/lei-1060-1950-02-05",
 "urn": "urn:lex:br:federal:lei:1950-02-05;1060",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "542667",
 "nome": "Lei nº 1.060 de 05/02/1950",
 "apelidos": [
@@ -9,7 +9,10 @@
 "Lei da Justiça Gratuita (1950)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1950-02-13", "descricao": "Publicação Original [Diário Oficial da União de 13/02/1950] (p. 2161, col. 1)"}
+{"tipo": "REP", "data": "1974-04-08", "descricao": "Republicação Integral [Diário Oficial da União - Suplemento de 08/04/1974] (p. 1, col. 1)"},
+{"tipo": "REP", "data": "1974-05-03", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 03/05/1974] (p. 8, col. 4)"},
+{"tipo": "PUB", "data": "1950-02-13", "descricao": "Publicação Original [Diário Oficial da União de 13/02/1950] (p. 2161, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1959-11-17", "nome": "Decreto nº 47.261 de 17/11/1959", "tipo": "Legislação Correlata", "dispositivos": []},

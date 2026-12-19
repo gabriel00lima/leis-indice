@@ -1,15 +1,16 @@
 {
 "id": "federal/leis-ordinarias/1990/lei-8069-1990-07-13",
 "urn": "urn:lex:br:federal:lei:1990-07-13;8069",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549945",
 "nome": "Lei nº 8.069 de 13/07/1990",
 "apelidos": [
 "Estatuto da Criança e do Adolescente (1990) (ECA)"
 ],
 "publicacoes": [
+{"tipo": "RET", "data": "1990-09-27", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 27/09/1990] (p. 18551, col. 1)"},
 {"tipo": "PUB", "data": "1990-07-16", "descricao": "Publicação Original [Diário Oficial da União de 16/07/1990] (p. 13563, col. 2)"},
-{"tipo": "RET", "data": "1990-09-27", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 27/09/1990] (p. 18551, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1990-12-27", "nome": "Lei nº 8.134 de 27/12/1990", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1990/lei-8134-1990-12-27"},
@@ -78,7 +79,8 @@
 {"data": "2026-05-21", "nome": "Lei nº 15.413 de 21/05/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 11-A, caput", "art": "11-a", "acao": "acrescentou"}, {"dispositivo": "Art. 11-A, § 1", "art": "11-a", "acao": "acrescentou"}, {"dispositivo": "Art. 11-A, § 2", "art": "11-a", "acao": "acrescentou"}, {"dispositivo": "Art. 11-A, § 3", "art": "11-a", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2026/lei-15413-2026-05-21"},
 {"data": "2026-06-03", "nome": "Lei nº 15.426 de 03/06/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 89, caput", "art": "89", "acao": "alterou"}, {"dispositivo": "Art. 89, Parágrafo Único", "art": "89", "acao": "acrescentou"}, {"dispositivo": "Art. 89-A", "art": "89-a", "acao": "acrescentou"}, {"dispositivo": "Art. 89-A, caput, Inciso 9", "art": "89-a", "acao": "vetado"}, {"dispositivo": "Art. 89-A, Parágrafo Único", "art": "89-a", "acao": "vetado"}, {"dispositivo": "Art. 260-I, caput", "art": "260-i", "acao": "alterou"}, {"dispositivo": "Art. 260-I, Parágrafo Único", "art": "260-i", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2026/lei-15426-2026-06-03"},
 {"data": "2026-08-06", "nome": "Lei nº 15.487 de 06/08/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 190-A, caput", "art": "190-a", "acao": "alterou"}, {"dispositivo": "Art. 190-C, caput", "art": "190-c", "acao": "alterou"}, {"dispositivo": "Art. 190-F", "art": "190-f", "acao": "acrescentou"}, {"dispositivo": "Art. 226-A, caput", "art": "226-a", "acao": "acrescentou"}, {"dispositivo": "Art. 226-A, Parágrafo Único", "art": "226-a", "acao": "acrescentou"}, {"dispositivo": "Art. 227-B, caput", "art": "227-b", "acao": "acrescentou"}, {"dispositivo": "Art. 227-B, § 1", "art": "227-b", "acao": "acrescentou"}, {"dispositivo": "Art. 227-B, § 2", "art": "227-b", "acao": "acrescentou"}, {"dispositivo": "Art. 227-C, caput", "art": "227-c", "acao": "acrescentou"}, {"dispositivo": "Art. 240", "art": "240", "acao": "alterou"}, {"dispositivo": "Art. 241, caput", "art": "241", "acao": "alterou"}, {"dispositivo": "Art. 241, Pena/Penalidade", "art": "241", "acao": "alterou"}, {"dispositivo": "Art. 241, Parágrafo Único", "art": "241", "acao": "acrescentou"}, {"dispositivo": "Art. 241-A, caput", "art": "241-a", "acao": "alterou"}, {"dispositivo": "Art. 241-A, Pena/Penalidade", "art": "241-a", "acao": "alterou"}, {"dispositivo": "Art. 241-A, § 1, Inciso 3", "art": "241-a", "acao": "acrescentou"}, {"dispositivo": "Art. 241-A, § 3", "art": "241-a", "acao": "acrescentou"}, {"dispositivo": "Art. 241-B, caput", "art": "241-b", "acao": "alterou"}, {"dispositivo": "Art. 241-B, Pena/Penalidade", "art": "241-b", "acao": "alterou"}, {"dispositivo": "Art. 241-B, § 1", "art": "241-b", "acao": "alterou"}, {"dispositivo": "Art. 241-B, § 4", "art": "241-b", "acao": "acrescentou"}, {"dispositivo": "Art. 241-C, caput", "art": "241-c", "acao": "alterou"}, {"dispositivo": "Art. 241-C, Pena/Penalidade", "art": "241-c", "acao": "alterou"}, {"dispositivo": "Art. 241-D", "art": "241-d", "acao": "alterou"}, {"dispositivo": "Art. 241-E", "art": "241-e", "acao": "alterou"}, {"dispositivo": "Art. 244-A, caput", "art": "244-a", "acao": "alterou"}], "id": "federal/leis-ordinarias/2026/lei-15487-2026-08-06"},
-{"data": "2026-09-22", "nome": "Lei nº 15.512 de 22/09/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 4, caput", "art": "4", "acao": "alterou"}], "id": "federal/leis-ordinarias/2026/lei-15512-2026-09-22"}
+{"data": "2026-09-22", "nome": "Lei nº 15.512 de 22/09/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 4, caput", "art": "4", "acao": "alterou"}], "id": "federal/leis-ordinarias/2026/lei-15512-2026-09-22"},
+{"data": "2026-11-26", "nome": "Lei nº 15.555 de 26/11/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 54, caput, Inciso 1", "art": "54", "acao": "alterou"}, {"dispositivo": "Art. 54, caput, Inciso 2", "art": "54", "acao": "revogou"}, {"dispositivo": "Art. 54, caput, Inciso 7", "art": "54", "acao": "alterou"}, {"dispositivo": "Art. 54, § 3", "art": "54", "acao": "alterou"}, {"dispositivo": "Art. 56, caput", "art": "56", "acao": "alterou"}, {"dispositivo": "Art. 57, caput", "art": "57", "acao": "alterou"}]}
 ],
 "controle": [
 {"data": "2016-08-31", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 2.404 de 31/08/2016", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 254, caput", "art": "254", "efeito": "inconstitucional", "texto": "Declaração de Inconstitucionalidade de Parte do Texto"}], "decisao": {"classe": "ADI", "numero": "2404"}},

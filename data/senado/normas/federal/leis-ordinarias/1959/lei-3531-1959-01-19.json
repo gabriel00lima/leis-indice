@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1959/lei-3531-1959-01-19",
 "urn": "urn:lex:br:federal:lei:1959-01-19;3531",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "545347",
 "nome": "Lei nº 3.531 de 19/01/1959",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1959-01-19", "descricao": "Publicação Original [Diário Oficial da União de 19/01/1959] (p. 993, col. 1)"}
+{"tipo": "RET", "data": "1959-01-20", "descricao": "Retificação [Diário Oficial da União de 20/01/1959] (p. 1089, col. 1)"},
+{"tipo": "PUB", "data": "1959-01-19", "descricao": "Publicação Original [Diário Oficial da União de 19/01/1959] (p. 993, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1959-01-28", "nome": "Decreto nº 45.359 de 28/01/1959", "tipo": "Alteração Permanente", "dispositivos": []},

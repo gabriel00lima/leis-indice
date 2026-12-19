@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1970/lei-5619-1970-11-03",
 "urn": "urn:lex:br:federal:lei:1970-11-03;5619",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547491",
 "nome": "Lei nº 5.619 de 03/11/1970",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1970-11-12", "descricao": "Retificação [Diário Oficial da União de 12/11/1970] (p. 9617, col. 1)"},
 {"tipo": "PUB", "data": "1970-11-04", "descricao": "Publicação Original [Diário Oficial da União de 04/11/1970] (p. 9353, col. 1)"}
 ],
 "alteracoes": [

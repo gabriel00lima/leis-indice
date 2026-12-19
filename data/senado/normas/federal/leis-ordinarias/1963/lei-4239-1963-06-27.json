@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1963/lei-4239-1963-06-27",
 "urn": "urn:lex:br:federal:lei:1963-06-27;4239",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546084",
 "nome": "Lei nº 4.239 de 27/06/1963",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1963-07-12", "descricao": "Publicação Original [Diário Oficial da União de 12/07/1963] (p. 6041, col. 1)"}
+{"tipo": "PUB", "data": "1963-07-12", "descricao": "Publicação Original [Diário Oficial da União de 12/07/1963] (p. 6041, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1963-08-07", "nome": "Decreto nº 52.325 de 07/08/1963", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

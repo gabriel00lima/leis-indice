@@ -1,7 +1,7 @@
 {
 "id": "federal/emendas-constitucionais/2005/emc-47-2005-07-05",
 "urn": "urn:lex:br:federal:emenda.constitucional:2005-07-05;47",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "540650",
 "nome": "Emenda Constitucional nº 47 de 05/07/2005",
 "apelidos": [
@@ -19,7 +19,6 @@
 {"data": "2019-11-12", "nome": "Emenda Constitucional nº 103 de 12/11/2019", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "revogou"}], "id": "federal/emendas-constitucionais/2019/emc-103-2019-11-12"}
 ],
 "controle": [
-{"data": "2020-11-10", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 4.887 de 10/11/2020", "tipo": "Constitucionalidade", "dispositivos": [], "decisao": {"classe": "ADI", "numero": "4887"}},
 {"data": "2022-02-11", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 6.391 de 11/02/2022", "tipo": "Constitucionalidade", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "efeito": "constitucional", "texto": "Dispositivo com Parte de Texto Declarado Constitucional"}], "decisao": {"classe": "ADI", "numero": "6391"}}
 ]
 }

@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2015/lei-13089-2015-01-12",
 "urn": "urn:lex:br:federal:lei:2015-01-12;13089",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "584901",
 "nome": "Lei nº 13.089 de 12/01/2015",
 "apelidos": [
 "Estatuto da Metrópole (2015)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2015-01-13", "descricao": "Publicação Original [Diário Oficial da União de 13/01/2015] (p. 2, col. 1)"}
+{"tipo": "PUB", "data": "2015-01-13", "descricao": "Publicação Original [Diário Oficial da União de 13/01/2015] (p. 2, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2018-01-11", "nome": "Medida Provisória nº 818 de 11/01/2018", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 12, § 2, Inciso 1", "art": "12", "acao": "alterou"}, {"dispositivo": "Art. 12, § 3", "art": "12", "acao": "acrescentou"}, {"dispositivo": "Art. 12, § 4", "art": "12", "acao": "acrescentou"}, {"dispositivo": "Art. 21, caput, Inciso 1, Alínea a", "art": "21", "acao": "alterou"}, {"dispositivo": "Art. 21, caput, Inciso 1, Alínea b", "art": "21", "acao": "alterou"}]},

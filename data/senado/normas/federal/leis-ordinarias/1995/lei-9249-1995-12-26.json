@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1995/lei-9249-1995-12-26",
 "urn": "urn:lex:br:federal:lei:1995-12-26;9249",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551125",
 "nome": "Lei nº 9.249 de 26/12/1995",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1995-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1995] (p. 22301, col. 2)"}
+{"tipo": "PUB", "data": "1995-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1995] (p. 22301, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1996-12-27", "nome": "Lei nº 9.430 de 27/12/1996", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 3, § 1", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 3, § 2", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 9, § 4", "art": "9", "acao": "alterou"}, {"dispositivo": "Art. 9, § 9", "art": "9", "acao": "alterou"}, {"dispositivo": "Art. 9, § 10", "art": "9", "acao": "alterou"}, {"dispositivo": "Art. 11, § 2", "art": "11", "acao": "alterou"}, {"dispositivo": "Art. 24, § 3", "art": "24", "acao": "alterou"}, {"dispositivo": "Art. 26, § 2", "art": "26", "acao": "alterou"}], "id": "federal/leis-ordinarias/1996/lei-9430-1996-12-27"},

@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1996/lei-9430-1996-12-27",
 "urn": "urn:lex:br:federal:lei:1996-12-27;9430",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551306",
 "nome": "Lei nº 9.430 de 27/12/1996",
 "apelidos": [
 "Lei do Ajuste Tributário (1996)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1996-12-30", "descricao": "Publicação Original [Diário Oficial da União de 30/12/1996] (p. 28805, col. 1)"}
+{"tipo": "PUB", "data": "1996-12-30", "descricao": "Publicação Original [Diário Oficial da União de 30/12/1996] (p. 28805, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1997-01-30", "nome": "Medida Provisória nº 1.563-1 de 30/01/1997", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 42, § 3, Inciso 2", "art": "42", "acao": "alterou"}]},

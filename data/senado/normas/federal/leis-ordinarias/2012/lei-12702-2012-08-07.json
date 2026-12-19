@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2012/lei-12702-2012-08-07",
 "urn": "urn:lex:br:federal:lei:2012-08-07;12702",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "588078",
 "nome": "Lei nº 12.702 de 07/08/2012",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2012-08-08", "descricao": "Publicação Original [Diário Oficial da União de 08/08/2012] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2012-08-08", "descricao": "Publicação Original [Diário Oficial da União de 08/08/2012] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2012-12-28", "nome": "Lei nº 12.772 de 28/12/2012", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Anexo 45", "art": null, "acao": "alterou"}, {"dispositivo": "Anexo 46", "art": null, "acao": "alterou"}, {"dispositivo": "Anexo 47", "art": null, "acao": "alterou"}, {"dispositivo": "Anexo 48", "art": null, "acao": "alterou"}], "id": "federal/leis-ordinarias/2012/lei-12772-2012-12-28"},

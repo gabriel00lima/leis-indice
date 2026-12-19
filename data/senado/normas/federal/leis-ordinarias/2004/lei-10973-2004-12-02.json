@@ -1,15 +1,16 @@
 {
 "id": "federal/leis-ordinarias/2004/lei-10973-2004-12-02",
 "urn": "urn:lex:br:federal:lei:2004-12-02;10973",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552849",
 "nome": "Lei nº 10.973 de 02/12/2004",
 "apelidos": [
 "Lei de Inovação Tecnológica (2004)"
 ],
 "publicacoes": [
+{"tipo": "RET", "data": "2005-03-16", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 16/03/2005] (p. 1, col. 1)"},
 {"tipo": "PUB", "data": "2004-12-03", "descricao": "Publicação Original [Diário Oficial da União de 03/12/2004] (p. 2, col. 3)"},
-{"tipo": "RET", "data": "2005-03-16", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 16/03/2005] (p. 1, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2005-10-11", "nome": "Decreto nº 5.563 de 11/10/2005", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

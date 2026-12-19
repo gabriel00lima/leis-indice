@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1998/lei-9625-1998-04-07",
 "urn": "urn:lex:br:federal:lei:1998-04-07;9625",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551501",
 "nome": "Lei nº 9.625 de 07/04/1998",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1998-04-08", "descricao": "Publicação Original [Diário Oficial da União de 08/04/1998] (p. 2, col. 2)"}
+{"tipo": "RET", "data": "1998-04-09", "descricao": "Retificação [Diário Oficial da União de 09/04/1998] (p. 1, col. 2)"},
+{"tipo": "PUB", "data": "1998-04-08", "descricao": "Publicação Original [Diário Oficial da União de 08/04/1998] (p. 2, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1999-06-29", "nome": "Medida Provisória nº 1.893-67 de 29/06/1999", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1, caput, Inciso 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, caput, Inciso 2", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, caput, Inciso 4", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, caput, Inciso 5", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, caput, Inciso 6", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 30, caput, Inciso 1", "art": "30", "acao": "alterou"}]},

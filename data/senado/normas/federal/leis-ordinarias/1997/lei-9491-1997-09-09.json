@@ -1,15 +1,16 @@
 {
 "id": "federal/leis-ordinarias/1997/lei-9491-1997-09-09",
 "urn": "urn:lex:br:federal:lei:1997-09-09;9491",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551367",
 "nome": "Lei nº 9.491 de 09/09/1997",
 "apelidos": [
 "Lei da Desestatização (1997)"
 ],
 "publicacoes": [
+{"tipo": "REP", "data": "1997-09-11", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 11/09/1997] (p. 20149, col. 1)"},
 {"tipo": "PUB", "data": "1997-09-10", "descricao": "Publicação Original [Diário Oficial da União de 10/09/1997] (p. 19941, col. 1)"},
-{"tipo": "REP", "data": "1997-09-11", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 11/09/1997] (p. 20149, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1997-10-21", "nome": "Medida Provisória nº 1.594 de 21/10/1997", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 18, Parágrafo Único", "art": "18", "acao": "alterou"}]},

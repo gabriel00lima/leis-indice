@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1977/lei-6448-1977-10-11",
 "urn": "urn:lex:br:federal:lei:1977-10-11;6448",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "548324",
 "nome": "Lei nº 6.448 de 11/10/1977",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1977-10-13", "descricao": "Publicação Original [Diário Oficial da União de 13/10/1977] (p. 13753, col. 1)"}
+{"tipo": "RET", "data": "1977-10-17", "descricao": "Retificação [Diário Oficial da União de 17/10/1977] (p. 13865, col. 1)"},
+{"tipo": "PUB", "data": "1977-10-13", "descricao": "Publicação Original [Diário Oficial da União de 13/10/1977] (p. 13753, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1978-01-30", "nome": "Decreto nº 81.272 de 30/01/1978", "tipo": "Legislação Correlata", "dispositivos": []},

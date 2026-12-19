@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1993/lei-8620-1993-01-05",
 "urn": "urn:lex:br:federal:lei:1993-01-05;8620",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550496",
 "nome": "Lei nº 8.620 de 05/01/1993",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1993-01-06", "descricao": "Publicação Original [Diário Oficial da União de 06/01/1993] (p. 105, col. 2)"},
+{"tipo": "RET", "data": "1993-08-02", "descricao": "Retificação (Seq. 2) [Diário Oficial da União de 02/08/1993] (p. 10929, col. 1)"},
 {"tipo": "RET", "data": "1993-07-12", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 12/07/1993] (p. 9549, col. 1)"},
-{"tipo": "RET", "data": "1993-08-02", "descricao": "Retificação (Seq. 2) [Diário Oficial da União de 02/08/1993] (p. 10929, col. 1)"}
+{"tipo": "PUB", "data": "1993-01-06", "descricao": "Publicação Original [Diário Oficial da União de 06/01/1993] (p. 105, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1993-05-26", "nome": "Medida Provisória nº 322 de 26/05/1993", "tipo": "Legislação Correlata", "dispositivos": []},

@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2002/lei-10637-2002-12-30",
 "urn": "urn:lex:br:federal:lei:2002-12-30;10637",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552513",
 "nome": "Lei nº 10.637 de 30/12/2002",
 "apelidos": [
 "Legislação Tributária Federa"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2002-12-31", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 31/12/2002] (p. 2, col. 1)"}
+{"tipo": "PUB", "data": "2002-12-31", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 31/12/2002] (p. 2, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2003-02-10", "nome": "Medida Provisória nº 107 de 10/02/2003", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 8", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 11", "art": "11", "acao": "alterou"}]},

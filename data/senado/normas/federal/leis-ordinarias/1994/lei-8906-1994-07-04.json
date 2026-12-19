@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1994/lei-8906-1994-07-04",
 "urn": "urn:lex:br:federal:lei:1994-07-04;8906",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550782",
 "nome": "Lei nº 8.906 de 04/07/1994",
 "apelidos": [
 "Estatuto da Advocacia e da Ordem dos Advogados do Brasil (OAB) (1994)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1994-07-05", "descricao": "Publicação Original [Diário Oficial da União de 05/07/1994] (p. 10093, col. 1)"}
+{"tipo": "PUB", "data": "1994-07-05", "descricao": "Publicação Original [Diário Oficial da União de 05/07/1994] (p. 10093, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1996-10-11", "nome": "Medida Provisória nº 1.522 de 11/10/1996", "tipo": "Ressalva Provisória da Norma no Todo", "dispositivos": []},

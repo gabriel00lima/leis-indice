@@ -1,13 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4539-1964-12-10",
 "urn": "urn:lex:br:federal:lei:1964-12-10;4539",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546392",
 "nome": "Lei nº 4.539 de 10/12/1964",
 "apelidos": [
 "Lei Orçamentária Anual (LOA) (1965)"
 ],
 "publicacoes": [
+{"tipo": "RET", "data": "1965-01-07", "descricao": "Retificação [Diário Oficial da União de 07/01/1965] (p. 137, col. 4)"},
+{"tipo": "RET", "data": "1965-04-01", "descricao": "Retificação [Diário Oficial da União de 01/04/1965] (p. 3323, col. 2)"},
 {"tipo": "PUB", "data": "1964-12-16", "descricao": "Publicação Original [Diário Oficial da União de 16/12/1964] (p. 11505, col. 1)"}
 ],
 "alteracoes": [

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2004/lei-10883-2004-06-16",
 "urn": "urn:lex:br:federal:lei:2004-06-16;10883",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552759",
 "nome": "Lei nº 10.883 de 16/06/2004",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2004-06-17", "descricao": "Publicação Original [Diário Oficial da União de 17/06/2004] (p. 2, col. 1)"}
+{"tipo": "PUB", "data": "2004-06-17", "descricao": "Publicação Original [Diário Oficial da União de 17/06/2004] (p. 2, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2006-05-29", "nome": "Medida Provisória nº 295 de 29/05/2006", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 4", "art": "4", "acao": "alterou"}, {"dispositivo": "Anexo 3", "art": null, "acao": "alterou"}]},

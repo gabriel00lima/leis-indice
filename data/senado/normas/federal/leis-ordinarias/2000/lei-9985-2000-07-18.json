@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2000/lei-9985-2000-07-18",
 "urn": "urn:lex:br:federal:lei:2000-07-18;9985",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551861",
 "nome": "Lei nº 9.985 de 18/07/2000",
 "apelidos": [
 "Lei do Sistema Nacional de Unidades de Conservação da Natureza (Snuc) (2000)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2000-07-19", "descricao": "Publicação Original [Diário Oficial da União de 19/07/2000] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2000-07-19", "descricao": "Publicação Original [Diário Oficial da União de 19/07/2000] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2001-06-05", "nome": "Decreto nº 3.834 de 05/06/2001", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 55", "art": "55", "acao": "regulamentou"}]},

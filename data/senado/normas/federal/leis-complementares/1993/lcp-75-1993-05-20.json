@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-complementares/1993/lcp-75-1993-05-20",
 "urn": "urn:lex:br:federal:lei.complementar:1993-05-20;75",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "572830",
 "nome": "Lei Complementar nº 75 de 20/05/1993",
 "apelidos": [
 "Lei Orgânica do Ministério Público da União (MPU) (1993)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1993-05-21", "descricao": "Publicação Original [Diário Oficial da União de 21/05/1993] (p. 6845, col. 1)"}
+{"tipo": "PUB", "data": "1993-05-21", "descricao": "Publicação Original [Diário Oficial da União de 21/05/1993] (p. 6845, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [],
 "controle": [

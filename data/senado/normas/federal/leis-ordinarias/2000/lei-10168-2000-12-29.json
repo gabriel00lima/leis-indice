@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2000/lei-10168-2000-12-29",
 "urn": "urn:lex:br:federal:lei:2000-12-29;10168",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552044",
 "nome": "Lei nº 10.168 de 29/12/2000",
 "apelidos": [
 "Lei da Contribuição de Intervenção no Domínio Econômico (CIDE) - Tecnologia (2000)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2000-12-30", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 30/12/2000] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2000-12-30", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 30/12/2000] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2001-10-03", "nome": "Decreto nº 3.949 de 03/10/2001", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

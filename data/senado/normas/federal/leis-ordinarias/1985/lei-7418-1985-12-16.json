@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1985/lei-7418-1985-12-16",
 "urn": "urn:lex:br:federal:lei:1985-12-16;7418",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549294",
 "nome": "Lei nº 7.418 de 16/12/1985",
 "apelidos": [
 "Lei do Vale-Transporte (1985)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1985-12-17", "descricao": "Publicação Original [Diário Oficial da União de 17/12/1985] (p. 18449, col. 1)"}
+{"tipo": "PUB", "data": "1985-12-17", "descricao": "Publicação Original [Diário Oficial da União de 17/12/1985] (p. 18449, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1985-12-19", "nome": "Decreto nº 92.180 de 19/12/1985", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

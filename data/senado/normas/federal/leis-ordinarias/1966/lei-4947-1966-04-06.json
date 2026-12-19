@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1966/lei-4947-1966-04-06",
 "urn": "urn:lex:br:federal:lei:1966-04-06;4947",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546804",
 "nome": "Lei nº 4.947 de 06/04/1966",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1966-04-11", "descricao": "Publicação Original [Diário Oficial da União de 11/04/1966] (p. 3717, col. 4)"}
+{"tipo": "RET", "data": "1966-04-27", "descricao": "Retificação [Diário Oficial da União de 27/04/1966] (p. 4419, col. 4)"},
+{"tipo": "PUB", "data": "1966-04-11", "descricao": "Publicação Original [Diário Oficial da União de 11/04/1966] (p. 3717, col. 4)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1966-10-27", "nome": "Decreto nº 59.428 de 27/10/1966", "tipo": "Legislação Correlata", "dispositivos": []},

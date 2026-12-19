@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2009/lei-12154-2009-12-23",
 "urn": "urn:lex:br:federal:lei:2009-12-23;12154",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "580846",
 "nome": "Lei nº 12.154 de 23/12/2009",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2009-12-23", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 23/12/2009] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2009-12-23", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 23/12/2009] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2010-03-03", "nome": "Decreto nº 7.123 de 03/03/2010", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

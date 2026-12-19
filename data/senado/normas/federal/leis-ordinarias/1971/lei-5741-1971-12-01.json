@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1971/lei-5741-1971-12-01",
 "urn": "urn:lex:br:federal:lei:1971-12-01;5741",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547614",
 "nome": "Lei nº 5.741 de 01/12/1971",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1971-12-02", "descricao": "Publicação Original [Diário Oficial da União de 02/12/1971] (p. 9826, col. 1)"}
+{"tipo": "PUB", "data": "1971-12-02", "descricao": "Publicação Original [Diário Oficial da União de 02/12/1971] (p. 9826, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1973-12-27", "nome": "Lei nº 6.014 de 27/12/1973", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1973/lei-6014-1973-12-27"},

@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1996/lei-9296-1996-07-24",
 "urn": "urn:lex:br:federal:lei:1996-07-24;9296",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551172",
 "nome": "Lei nº 9.296 de 24/07/1996",
 "apelidos": [
 "Lei da Escuta Telefônica (1996)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1996-07-25", "descricao": "Publicação Original [Diário Oficial da União de 25/07/1996] (p. 13757, col. 1)"}
+{"tipo": "PUB", "data": "1996-07-25", "descricao": "Publicação Original [Diário Oficial da União de 25/07/1996] (p. 13757, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2001-04-11", "nome": "Lei nº 10.217 de 11/04/2001", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2001/lei-10217-2001-04-11"},

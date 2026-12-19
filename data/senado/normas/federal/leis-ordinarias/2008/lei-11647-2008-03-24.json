@@ -1,15 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2008/lei-11647-2008-03-24",
 "urn": "urn:lex:br:federal:lei:2008-03-24;11647",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "569486",
 "nome": "Lei nº 11.647 de 24/03/2008",
 "apelidos": [
 "Lei Orçamentária Anual (LOA) (2008)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2008-03-24", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 24/03/2008] (p. 1, col. 1)"},
-{"tipo": "RET", "data": "2008-06-24", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 24/06/2008] (p. 7, col. 3)"}
+{"tipo": "RET", "data": "2008-06-24", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 24/06/2008] (p. 7, col. 3)"},
+{"tipo": "PUB", "data": "2008-03-24", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 24/03/2008] (p. 1, col. 1)"}
 ],
 "alteracoes": [
 {"data": "2008-07-01", "nome": "Lei nº 11.733 de 01/07/2008", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Anexo 5", "art": null, "acao": "alterou"}], "id": "federal/leis-ordinarias/2008/lei-11733-2008-07-01"},

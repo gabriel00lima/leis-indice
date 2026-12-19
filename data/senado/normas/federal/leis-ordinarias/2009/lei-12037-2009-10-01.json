@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2009/lei-12037-2009-10-01",
 "urn": "urn:lex:br:federal:lei:2009-10-01;12037",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "580260",
 "nome": "Lei nº 12.037 de 01/10/2009",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2009-10-02", "descricao": "Publicação Original [Diário Oficial da União de 02/10/2009] (p. 1, col. 2)"}
+{"tipo": "PUB", "data": "2009-10-02", "descricao": "Publicação Original [Diário Oficial da União de 02/10/2009] (p. 1, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2012-05-28", "nome": "Lei nº 12.654 de 28/05/2012", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 5, Parágrafo Único", "art": "5", "acao": "alterou"}, {"dispositivo": "Art. 5-A", "art": "5-a", "acao": "acrescentou"}, {"dispositivo": "Art. 7-A", "art": "7-a", "acao": "acrescentou"}, {"dispositivo": "Art. 7-B", "art": "7-b", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2012/lei-12654-2012-05-28"},

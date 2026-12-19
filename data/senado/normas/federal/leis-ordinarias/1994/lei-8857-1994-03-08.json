@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1994/lei-8857-1994-03-08",
 "urn": "urn:lex:br:federal:lei:1994-03-08;8857",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550733",
 "nome": "Lei nº 8.857 de 08/03/1994",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1994-03-09", "descricao": "Publicação Original [Diário Oficial da União de 09/03/1994] (p. 3361, col. 1)"}
+{"tipo": "PUB", "data": "1994-03-09", "descricao": "Publicação Original [Diário Oficial da União de 09/03/1994] (p. 3361, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1994-12-30", "nome": "Decreto nº 1.357 de 30/12/1994", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

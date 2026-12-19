@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1973/lei-5906-1973-07-23",
 "urn": "urn:lex:br:federal:lei:1973-07-23;5906",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547782",
 "nome": "Lei nº 5.906 de 23/07/1973",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1973-08-15", "descricao": "Retificação [Diário Oficial da União de 15/08/1973] (p. 8033, col. 3)"},
 {"tipo": "PUB", "data": "1973-07-24", "descricao": "Publicação Original [Diário Oficial da União de 24/07/1973] (p. 7217, col. 1)"}
 ],
 "alteracoes": [

@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2003/lei-10683-2003-05-28",
 "urn": "urn:lex:br:federal:lei:2003-05-28;10683",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552559",
 "nome": "Lei nº 10.683 de 28/05/2003",
 "apelidos": [
 "Lei da Organização da Presidência da República e Ministérios (2003)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2003-05-29", "descricao": "Publicação Original [Diário Oficial da União de 29/05/2003] (p. 2, col. 1)"}
+{"tipo": "PUB", "data": "2003-05-29", "descricao": "Publicação Original [Diário Oficial da União de 29/05/2003] (p. 2, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2003-06-13", "nome": "Decreto nº 4.739 de 13/06/2003", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 27, caput, Inciso 1, Alínea n", "art": "27", "acao": "correlato"}]},

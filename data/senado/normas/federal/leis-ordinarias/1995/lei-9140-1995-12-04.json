@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1995/lei-9140-1995-12-04",
 "urn": "urn:lex:br:federal:lei:1995-12-04;9140",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551016",
 "nome": "Lei nº 9.140 de 04/12/1995",
 "apelidos": [
 "Lei dos Mortos e Desaparecidos Políticos (1995)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1995-12-05", "descricao": "Publicação Original [Diário Oficial da União de 05/12/1995] (p. 19985, col. 1)"}
+{"tipo": "PUB", "data": "1995-12-05", "descricao": "Publicação Original [Diário Oficial da União de 05/12/1995] (p. 19985, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1995-12-18", "nome": "Decreto de 18/12/1995 ( seq-sf: 1 )", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

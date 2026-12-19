@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1992/lei-8443-1992-07-16",
 "urn": "urn:lex:br:federal:lei:1992-07-16;8443",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550319",
 "nome": "Lei nº 8.443 de 16/07/1992",
 "apelidos": [
 "Lei Orgânica do Tribunal de Contas da União (TCU) (1992)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1992-07-17", "descricao": "Publicação Original [Diário Oficial da União de 17/07/1992] (p. 9449, col. 1)"}
+{"tipo": "PUB", "data": "1992-07-17", "descricao": "Publicação Original [Diário Oficial da União de 17/07/1992] (p. 9449, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1993-03-05", "nome": "Decreto nº 767 de 05/03/1993", "tipo": "Legislação Correlata", "dispositivos": []},

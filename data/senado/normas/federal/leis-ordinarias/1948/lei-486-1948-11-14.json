@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1948/lei-486-1948-11-14",
 "urn": "urn:lex:br:federal:lei:1948-11-14;486",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "541884",
 "nome": "Lei nº 486 de 14/11/1948",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1948-11-18", "descricao": "Publicação Original [Diário Oficial da União de 18/11/1948] (p. 16445, col. 1)"}
+{"tipo": "RET", "data": "1948-12-16", "descricao": "Retificação [Diário Oficial da União de 16/12/1948] (p. 17926, col. 3)"},
+{"tipo": "PUB", "data": "1948-11-18", "descricao": "Publicação Original [Diário Oficial da União de 18/11/1948] (p. 16445, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1950-03-15", "nome": "Lei nº 1.070 de 15/03/1950", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1950/lei-1070-1950-03-15"},

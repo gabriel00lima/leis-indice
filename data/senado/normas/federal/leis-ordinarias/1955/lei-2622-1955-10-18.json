@@ -1,11 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1955/lei-2622-1955-10-18",
 "urn": "urn:lex:br:federal:lei:1955-10-18;2622",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "544430",
 "nome": "Lei nº 2.622 de 18/10/1955",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1955-10-24", "descricao": "Retificação [Diário Oficial da União de 24/10/1955] (p. 19769, col. 1)"},
+{"tipo": "RET", "data": "1955-10-22", "descricao": "Retificação [Diário Oficial da União de 22/10/1955] (p. 19713, col. 2)"},
 {"tipo": "PUB", "data": "1955-10-19", "descricao": "Publicação Original [Diário Oficial da União de 19/10/1955] (p. 19497, col. 1)"}
 ],
 "alteracoes": [

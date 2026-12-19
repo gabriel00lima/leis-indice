@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1967/lei-5250-1967-02-09",
 "urn": "urn:lex:br:federal:lei:1967-02-09;5250",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547112",
 "nome": "Lei nº 5.250 de 09/02/1967",
 "apelidos": [
 "Lei de Imprensa (1967)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1967-02-10", "descricao": "Publicação Original [Diário Oficial da União de 10/02/1967] (p. 1657, col. 1)"}
+{"tipo": "PUB", "data": "1967-02-10", "descricao": "Publicação Original [Diário Oficial da União de 10/02/1967] (p. 1657, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1967-02-27", "nome": "Decreto-Lei nº 207 de 27/02/1967", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/decretos-lei/1967/del-207-1967-02-27"},

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1991/lei-8200-1991-06-28",
 "urn": "urn:lex:br:federal:lei:1991-06-28;8200",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550076",
 "nome": "Lei nº 8.200 de 28/06/1991",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1991-06-29", "descricao": "Publicação Original [Diário Oficial da União de 29/06/1991] (p. 12661, col. 1)"}
+{"tipo": "PUB", "data": "1991-06-29", "descricao": "Publicação Original [Diário Oficial da União de 29/06/1991] (p. 12661, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1991-11-04", "nome": "Decreto nº 332 de 04/11/1991", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

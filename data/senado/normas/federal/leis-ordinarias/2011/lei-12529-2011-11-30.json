@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/2011/lei-12529-2011-11-30",
 "urn": "urn:lex:br:federal:lei:2011-11-30;12529",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "584385",
 "nome": "Lei nº 12.529 de 30/11/2011",
 "apelidos": [
@@ -10,8 +10,9 @@
 "Lei do Abuso do Poder Econômico (2011)"
 ],
 "publicacoes": [
+{"tipo": "RET", "data": "2011-12-02", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 02/12/2011] (p. 1, col. 2)"},
 {"tipo": "PUB", "data": "2011-12-01", "descricao": "Publicação Original [Diário Oficial da União de 01/12/2011] (p. 1, col. 1)"},
-{"tipo": "RET", "data": "2011-12-02", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 02/12/2011] (p. 1, col. 2)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2012-05-28", "nome": "Decreto nº 7.738 de 28/05/2012", "tipo": "Legislação Correlata", "dispositivos": []},

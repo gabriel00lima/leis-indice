@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2005/lei-11110-2005-04-25",
 "urn": "urn:lex:br:federal:lei:2005-04-25;11110",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "570559",
 "nome": "Lei nº 11.110 de 25/04/2005",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2005-04-26", "descricao": "Publicação Original [Diário Oficial da União de 26/04/2005] (p. 1, col. 2)"}
+{"tipo": "PUB", "data": "2005-04-26", "descricao": "Publicação Original [Diário Oficial da União de 26/04/2005] (p. 1, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2010-06-11", "nome": "Lei nº 12.249 de 11/06/2010", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 2", "art": "2", "acao": "alterou"}], "id": "federal/leis-ordinarias/2010/lei-12249-2010-06-11"},

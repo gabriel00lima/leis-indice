@@ -1,11 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4328-1964-04-30",
 "urn": "urn:lex:br:federal:lei:1964-04-30;4328",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546177",
 "nome": "Lei nº 4.328 de 30/04/1964",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1964-06-04", "descricao": "Retificação [Diário Oficial da União de 04/06/1964] (p. 4754, col. 3)"},
+{"tipo": "RET", "data": "1964-06-03", "descricao": "Retificação [Diário Oficial da União de 03/06/1964] (p. 4715, col. 1)"},
 {"tipo": "PUB", "data": "1964-04-30", "descricao": "Publicação Original [Diário Oficial da União de 30/04/1964] (p. 3833, col. 1)"}
 ],
 "alteracoes": [

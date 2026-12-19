@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2005/lei-11196-2005-11-21",
 "urn": "urn:lex:br:federal:lei:2005-11-21;11196",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "572735",
 "nome": "Lei nº 11.196 de 21/11/2005",
 "apelidos": [
 "Lei do Bem (2005)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2005-11-22", "descricao": "Publicação Original [Diário Oficial da União de 22/11/2005] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2005-11-22", "descricao": "Publicação Original [Diário Oficial da União de 22/11/2005] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2005-12-06", "nome": "Decreto nº 5.602 de 06/12/2005", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 28", "art": "28", "acao": "regulamentou"}]},

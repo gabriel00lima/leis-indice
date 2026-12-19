@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2008/lei-11890-2008-12-24",
 "urn": "urn:lex:br:federal:lei:2008-12-24;11890",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "583515",
 "nome": "Lei nº 11.890 de 24/12/2008",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2008-12-26", "descricao": "Publicação Original [Diário Oficial da União de 26/12/2008] (p. 3, col. 2)"}
+{"tipo": "PUB", "data": "2008-12-26", "descricao": "Publicação Original [Diário Oficial da União de 26/12/2008] (p. 3, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2008-12-24", "nome": "Lei nº 11.890 de 24/12/2008", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 10, caput, Inciso 1", "art": "10", "acao": "revogou"}, {"dispositivo": "Art. 10-A, caput", "art": "10-a", "acao": "acrescentou"}, {"dispositivo": "Art. 18-A, caput", "art": "18-a", "acao": "acrescentou"}, {"dispositivo": "Art. 18-B, caput", "art": "18-b", "acao": "acrescentou"}, {"dispositivo": "Art. 18-C, caput", "art": "18-c", "acao": "acrescentou"}, {"dispositivo": "Art. 64, caput, Inciso 2, Alínea a", "art": "64", "acao": "revogou"}, {"dispositivo": "Art. 64, caput, Inciso 2, Alínea b", "art": "64", "acao": "revogou"}, {"dispositivo": "Art. 64-A", "art": "64-a", "acao": "revogou"}, {"dispositivo": "Art. 67-A, caput", "art": "67-a", "acao": "acrescentou"}, {"dispositivo": "Art. 87-A", "art": "87-a", "acao": "acrescentou"}, {"dispositivo": "Art. 99, caput, Inciso 2, Alínea a", "art": "99", "acao": "revogou"}, {"dispositivo": "Art. 99, caput, Inciso 2, Alínea b", "art": "99", "acao": "revogou"}, {"dispositivo": "Art. 99-A", "art": "99-a", "acao": "revogou"}, {"dispositivo": "Anexo 4-A", "art": null, "acao": "acrescentou"}, {"dispositivo": "Anexo 4-B", "art": null, "acao": "acrescentou"}, {"dispositivo": "Anexo 4-C", "art": null, "acao": "acrescentou"}, {"dispositivo": "Anexo 4-D", "art": null, "acao": "acrescentou"}, {"dispositivo": "Anexo 4-E", "art": null, "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2008/lei-11890-2008-12-24"},

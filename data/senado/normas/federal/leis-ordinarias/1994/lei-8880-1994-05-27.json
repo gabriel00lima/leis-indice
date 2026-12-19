@@ -1,16 +1,17 @@
 {
 "id": "federal/leis-ordinarias/1994/lei-8880-1994-05-27",
 "urn": "urn:lex:br:federal:lei:1994-05-27;8880",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550756",
 "nome": "Lei nº 8.880 de 27/05/1994",
 "apelidos": [
 "Lei da Unidade Real de Valor (URV) (1994)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1994-05-28", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 28/05/1994 - nº 100-A] (p. 7861, col. 1)"},
 {"tipo": "RET", "data": "1994-06-01", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 01/06/1994] (p. 7989, col. 1)"},
-{"tipo": "VET", "data": "1995-05-15", "descricao": "Publicação de Veto Rejeitado [Diário Oficial da União de 15/05/1995] (p. 6865, col. 1)"}
+{"tipo": "VET", "data": "1995-05-15", "descricao": "Publicação de Veto Rejeitado [Diário Oficial da União de 15/05/1995] (p. 6865, col. 1)"},
+{"tipo": "PUB", "data": "1994-05-28", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 28/05/1994 - nº 100-A] (p. 7861, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1994-06-30", "nome": "Medida Provisória nº 542 de 30/06/1994", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 11", "art": "11", "acao": "revogou"}, {"dispositivo": "Art. 17, § 2", "art": "17", "acao": "acrescentou"}, {"dispositivo": "Art. 17, § 3", "art": "17", "acao": "acrescentou"}, {"dispositivo": "Art. 36, § 2", "art": "36", "acao": "alterou"}]},
@@ -54,8 +55,8 @@
 {"data": "1998-08-26", "nome": "Medida Provisória nº 1.663-13 de 26/08/1998", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 29", "art": "29", "acao": "revogou"}]},
 {"data": "1998-09-24", "nome": "Medida Provisória nº 1.663-14 de 24/09/1998", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 29", "art": "29", "acao": "revogou"}]},
 {"data": "1998-10-22", "nome": "Medida Provisória nº 1.663-15 de 22/10/1998", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 29", "art": "29", "acao": "revogou"}]},
-{"data": "1998-11-20", "nome": "Lei nº 9.711 de 20/11/1998", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 29", "art": "29", "acao": "revogou"}], "id": "federal/leis-ordinarias/1998/lei-9711-1998-11-20"},
 {"data": "1998-11-20", "nome": "Lei nº 9.711 de 20/11/1998", "tipo": "Novo Tratamento Permanente da Matéria", "dispositivos": [{"dispositivo": "Art. 20, § 6", "art": "20", "acao": "com novo tratamento da matéria"}, {"dispositivo": "Art. 21, § 2", "art": "21", "acao": "com novo tratamento da matéria"}], "id": "federal/leis-ordinarias/1998/lei-9711-1998-11-20"},
+{"data": "1998-11-20", "nome": "Lei nº 9.711 de 20/11/1998", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 29", "art": "29", "acao": "revogou"}], "id": "federal/leis-ordinarias/1998/lei-9711-1998-11-20"},
 {"data": "2021-12-29", "nome": "Lei nº 14.286 de 29/12/2021", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 6, caput", "art": "6", "acao": "revogou"}], "id": "federal/leis-ordinarias/2021/lei-14286-2021-12-29"}
 ],
 "controle": [

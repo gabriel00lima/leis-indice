@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4341-1964-06-13",
 "urn": "urn:lex:br:federal:lei:1964-06-13;4341",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546190",
 "nome": "Lei nº 4.341 de 13/06/1964",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1964-06-15", "descricao": "Publicação Original [Diário Oficial da União de 15/06/1964] (p. 5073, col. 3)"}
+{"tipo": "RET", "data": "1964-06-16", "descricao": "Retificação [Diário Oficial da União de 16/06/1964] (p. 5113, col. 4)"},
+{"tipo": "PUB", "data": "1964-06-15", "descricao": "Publicação Original [Diário Oficial da União de 15/06/1964] (p. 5073, col. 3)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1967-02-03", "nome": "Decreto nº 60.182 de 03/02/1967", "tipo": "Aprovação de Regulamento", "dispositivos": []},

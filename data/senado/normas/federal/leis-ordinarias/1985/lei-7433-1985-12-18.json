@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1985/lei-7433-1985-12-18",
 "urn": "urn:lex:br:federal:lei:1985-12-18;7433",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549309",
 "nome": "Lei nº 7.433 de 18/12/1985",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1985-12-19", "descricao": "Publicação Original [Diário Oficial da União de 19/12/1985] (p. 18626, col. 1)"}
+{"tipo": "PUB", "data": "1985-12-19", "descricao": "Publicação Original [Diário Oficial da União de 19/12/1985] (p. 18626, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1986-09-09", "nome": "Decreto nº 93.240 de 09/09/1986", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

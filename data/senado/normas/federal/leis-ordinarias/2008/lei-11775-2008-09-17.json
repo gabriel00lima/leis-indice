@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2008/lei-11775-2008-09-17",
 "urn": "urn:lex:br:federal:lei:2008-09-17;11775",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "582197",
 "nome": "Lei nº 11.775 de 17/09/2008",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2008-09-18", "descricao": "Publicação Original [Diário Oficial da União de 18/09/2008] (p. 9, col. 1)"}
+{"tipo": "PUB", "data": "2008-09-18", "descricao": "Publicação Original [Diário Oficial da União de 18/09/2008] (p. 9, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2008-11-26", "nome": "Decreto nº 6.663 de 26/11/2008", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 51", "art": "51", "acao": "regulamentou"}]},
@@ -24,6 +25,8 @@
 {"data": "2013-01-14", "nome": "Lei nº 12.788 de 14/01/2013", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 8, caput, Inciso 1", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 8, caput, Inciso 2", "art": "8", "acao": "alterou"}, {"dispositivo": "Anexo 9", "art": null, "acao": "alterou"}], "id": "federal/leis-ordinarias/2013/lei-12788-2013-01-14"},
 {"data": "2014-06-20", "nome": "Lei nº 13.001 de 20/06/2014", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 8", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 8-A", "art": "8-a", "acao": "alterou"}, {"dispositivo": "Art. 9, caput, Inciso 4", "art": "9", "acao": "acrescentou"}, {"dispositivo": "Anexo 9", "art": null, "acao": "alterou"}], "id": "federal/leis-ordinarias/2014/lei-13001-2014-06-20"},
 {"data": "2014-11-13", "nome": "Lei nº 13.043 de 13/11/2014", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 8-A, § 7", "art": "8-a", "acao": "alterou"}], "id": "federal/leis-ordinarias/2014/lei-13043-2014-11-13"},
+{"data": "2016-06-14", "nome": "Medida Provisória nº 733 de 14/06/2016", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 7, caput, Inciso 5", "art": "7", "acao": "ressalvou"}]},
+{"data": "2016-09-28", "nome": "Lei nº 13.340 de 28/09/2016", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2016/lei-13340-2016-09-28"},
 {"data": "2018-01-09", "nome": "Lei nº 13.606 de 09/01/2018", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 8-A", "art": "8-a", "acao": "correlato"}], "id": "federal/leis-ordinarias/2018/lei-13606-2018-01-09"},
 {"data": "2019-08-08", "nome": "Lei nº 13.864 de 08/08/2019", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 26, § 1", "art": "26", "acao": "alterou"}], "id": "federal/leis-ordinarias/2019/lei-13864-2019-08-08"},
 {"data": "2023-03-22", "nome": "Medida Provisória nº 1.166 de 22/03/2023", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 47", "art": "47", "acao": "revogou"}]},

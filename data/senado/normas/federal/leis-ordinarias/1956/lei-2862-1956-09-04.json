@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1956/lei-2862-1956-09-04",
 "urn": "urn:lex:br:federal:lei:1956-09-04;2862",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "544689",
 "nome": "Lei nº 2.862 de 04/09/1956",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1956-09-05", "descricao": "Publicação Original [Diário Oficial da União de 05/09/1956] (p. 16905, col. 1)"}
+{"tipo": "PUB", "data": "1956-09-05", "descricao": "Publicação Original [Diário Oficial da União de 05/09/1956] (p. 16905, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1956-09-13", "nome": "Decreto nº 39.995 de 13/09/1956", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 5", "art": "5", "acao": "regulamentou"}]},

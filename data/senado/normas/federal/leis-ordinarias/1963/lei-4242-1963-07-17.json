@@ -1,12 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1963/lei-4242-1963-07-17",
 "urn": "urn:lex:br:federal:lei:1963-07-17;4242",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546088",
 "nome": "Lei nº 4.242 de 17/07/1963",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1963-07-18", "descricao": "Publicação Original [Diário Oficial da União de 18/07/1963] (p. 6233, col. 1)"}
+{"tipo": "RET", "data": "1963-08-06", "descricao": "Retificação [Diário Oficial da União de 06/08/1963] (p. 6801, col. 1)"},
+{"tipo": "VET", "data": "1963-09-04", "descricao": "Publicação de Veto Rejeitado [Diário Oficial da União de 04/09/1963] (p. 7665, col. 1)"},
+{"tipo": "PUB", "data": "1963-07-18", "descricao": "Publicação Original [Diário Oficial da União de 18/07/1963] (p. 6233, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1963-08-25", "nome": "Decreto nº 52.400 de 25/08/1963", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

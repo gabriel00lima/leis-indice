@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-complementares/1996/lcp-87-1996-09-13",
 "urn": "urn:lex:br:federal:lei.complementar:1996-09-13;87",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "572842",
 "nome": "Lei Complementar nº 87 de 13/09/1996",
 "apelidos": [
 "Lei Kandir (1996)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1996-09-16", "descricao": "Publicação Original [Diário Oficial da União de 16/09/1996] (p. 18261, col. 1)"}
+{"tipo": "PUB", "data": "1996-09-16", "descricao": "Publicação Original [Diário Oficial da União de 16/09/1996] (p. 18261, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1996-10-17", "nome": "Medida Provisória nº 1.519-1 de 17/10/1996", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Anexo 1", "art": null, "acao": "correlato"}]},

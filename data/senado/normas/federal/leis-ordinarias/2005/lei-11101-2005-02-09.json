@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/2005/lei-11101-2005-02-09",
 "urn": "urn:lex:br:federal:lei:2005-02-09;11101",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "570550",
 "nome": "Lei nº 11.101 de 09/02/2005",
 "apelidos": [
@@ -9,7 +9,8 @@
 "Lei de Falências (2005)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2005-02-09", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 09/02/2005] (p. 1, col. 3)"}
+{"tipo": "PUB", "data": "2005-02-09", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 09/02/2005] (p. 1, col. 3)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2005-06-28", "nome": "Lei nº 11.127 de 28/06/2005", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 192, § 5", "art": "192", "acao": "alterou"}], "id": "federal/leis-ordinarias/2005/lei-11127-2005-06-28"},

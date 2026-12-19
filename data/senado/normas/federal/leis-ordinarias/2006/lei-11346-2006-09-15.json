@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2006/lei-11346-2006-09-15",
 "urn": "urn:lex:br:federal:lei:2006-09-15;11346",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "572131",
 "nome": "Lei nº 11.346 de 15/09/2006",
 "apelidos": [
 "Lei Orgânica de Segurança Alimentar e Nutricional (2006)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2006-09-18", "descricao": "Publicação Original [Diário Oficial da União de 18/09/2006] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2006-09-18", "descricao": "Publicação Original [Diário Oficial da União de 18/09/2006] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2007-11-23", "nome": "Decreto nº 6.272 de 23/11/2007", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

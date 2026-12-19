@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1994/lei-8894-1994-06-21",
 "urn": "urn:lex:br:federal:lei:1994-06-21;8894",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550770",
 "nome": "Lei nº 8.894 de 21/06/1994",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1994-06-22", "descricao": "Publicação Original [Diário Oficial da União de 22/06/1994] (p. 9091, col. 1)"}
+{"tipo": "PUB", "data": "1994-06-22", "descricao": "Publicação Original [Diário Oficial da União de 22/06/1994] (p. 9091, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1994-12-30", "nome": "Medida Provisória nº 812 de 30/12/1994", "tipo": "Legislação Correlata", "dispositivos": []},

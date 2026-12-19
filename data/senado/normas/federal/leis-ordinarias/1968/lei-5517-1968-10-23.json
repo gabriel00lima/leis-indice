@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1968/lei-5517-1968-10-23",
 "urn": "urn:lex:br:federal:lei:1968-10-23;5517",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547386",
 "nome": "Lei nº 5.517 de 23/10/1968",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1968-10-25", "descricao": "Publicação Original [Diário Oficial da União de 25/10/1968] (p. 9401, col. 1)"}
+{"tipo": "PUB", "data": "1968-10-25", "descricao": "Publicação Original [Diário Oficial da União de 25/10/1968] (p. 9401, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1969-06-17", "nome": "Decreto nº 64.704 de 17/06/1969", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

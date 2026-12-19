@@ -1,13 +1,14 @@
 {
 "id": "federal/leis-ordinarias/2009/lei-11943-2009-05-28",
 "urn": "urn:lex:br:federal:lei:2009-05-28;11943",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "580166",
 "nome": "Lei nº 11.943 de 28/05/2009",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "2009-06-19", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 19/06/2009] (p. 1, col. 1)"},
 {"tipo": "PUB", "data": "2009-05-29", "descricao": "Publicação Original [Diário Oficial da União de 29/05/2009] (p. 1, col. 3)"},
-{"tipo": "RET", "data": "2009-06-19", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 19/06/2009] (p. 1, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2009-07-20", "nome": "Decreto nº 6.902 de 20/07/2009", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

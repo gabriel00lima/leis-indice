@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2012/lei-12712-2012-08-30",
 "urn": "urn:lex:br:federal:lei:2012-08-30;12712",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "588088",
 "nome": "Lei nº 12.712 de 30/08/2012",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2012-08-31", "descricao": "Publicação Original [Diário Oficial da União de 31/08/2012] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2012-08-31", "descricao": "Publicação Original [Diário Oficial da União de 31/08/2012] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2012-12-06", "nome": "Medida Provisória nº 594 de 06/12/2012", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 13, § 2", "art": "13", "acao": "alterou"}]},

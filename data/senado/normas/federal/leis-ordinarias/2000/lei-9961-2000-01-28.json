@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2000/lei-9961-2000-01-28",
 "urn": "urn:lex:br:federal:lei:2000-01-28;9961",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551837",
 "nome": "Lei nº 9.961 de 28/01/2000",
 "apelidos": [
 "Lei da Agência Nacional de Saúde Suplementar (ANS) (2000)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2000-01-29", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 29/01/2000] (p. 5, col. 2)"}
+{"tipo": "PUB", "data": "2000-01-29", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 29/01/2000] (p. 5, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2000-07-18", "nome": "Lei nº 9.986 de 18/07/2000", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 12", "art": "12", "acao": "revogou"}, {"dispositivo": "Art. 27", "art": "27", "acao": "revogou"}, {"dispositivo": "Anexo 1", "art": null, "acao": "revogou"}], "id": "federal/leis-ordinarias/2000/lei-9986-2000-07-18"},

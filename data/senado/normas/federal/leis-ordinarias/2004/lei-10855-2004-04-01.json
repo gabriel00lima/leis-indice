@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2004/lei-10855-2004-04-01",
 "urn": "urn:lex:br:federal:lei:2004-04-01;10855",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552731",
 "nome": "Lei nº 10.855 de 01/04/2004",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2004-04-02", "descricao": "Publicação Original [Diário Oficial da União de 02/04/2004] (p. 1, col. 2)"}
+{"tipo": "PUB", "data": "2004-04-02", "descricao": "Publicação Original [Diário Oficial da União de 02/04/2004] (p. 1, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2004-07-15", "nome": "Medida Provisória nº 199 de 15/07/2004", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 4", "art": "4", "acao": "alterou"}, {"dispositivo": "Art. 5", "art": "5", "acao": "alterou"}, {"dispositivo": "Art. 11", "art": "11", "acao": "alterou"}, {"dispositivo": "Art. 11, § 7", "art": "11", "acao": "alterou"}, {"dispositivo": "Art. 12", "art": "12", "acao": "alterou"}, {"dispositivo": "Art. 13", "art": "13", "acao": "alterou"}, {"dispositivo": "Art. 19", "art": "19", "acao": "alterou"}]},

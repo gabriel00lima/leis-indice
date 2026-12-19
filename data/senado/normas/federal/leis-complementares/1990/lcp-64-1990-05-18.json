@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-complementares/1990/lcp-64-1990-05-18",
 "urn": "urn:lex:br:federal:lei.complementar:1990-05-18;64",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "540769",
 "nome": "Lei Complementar nº 64 de 18/05/1990",
 "apelidos": [
 "Lei das Inelegibilidades (1990)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1990-05-21", "descricao": "Publicação Original [Diário Oficial da União de 21/05/1990] (p. 9591, col. 1)"}
+{"tipo": "PUB", "data": "1990-05-21", "descricao": "Publicação Original [Diário Oficial da União de 21/05/1990] (p. 9591, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1994-04-13", "nome": "Lei Complementar nº 81 de 13/04/1994", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, caput, Inciso 1, Alínea b", "art": "1", "acao": "alterou"}], "id": "federal/leis-complementares/1994/lcp-81-1994-04-13"},

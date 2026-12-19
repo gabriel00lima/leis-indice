@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1991/lei-8167-1991-01-16",
 "urn": "urn:lex:br:federal:lei:1991-01-16;8167",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550043",
 "nome": "Lei nº 8.167 de 16/01/1991",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1991-01-17", "descricao": "Publicação Original [Diário Oficial da União de 17/01/1991] (p. 1249, col. 1)"}
+{"tipo": "PUB", "data": "1991-01-17", "descricao": "Publicação Original [Diário Oficial da União de 17/01/1991] (p. 1249, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1991-04-17", "nome": "Decreto nº 101 de 17/04/1991", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

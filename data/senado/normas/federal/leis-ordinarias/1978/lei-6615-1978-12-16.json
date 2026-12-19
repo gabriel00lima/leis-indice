@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1978/lei-6615-1978-12-16",
 "urn": "urn:lex:br:federal:lei:1978-12-16;6615",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "548491",
 "nome": "Lei nº 6.615 de 16/12/1978",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1978-12-19", "descricao": "Publicação Original [Diário Oficial da União de 19/12/1978] (p. 20369, col. 1)"}
+{"tipo": "PUB", "data": "1978-12-19", "descricao": "Publicação Original [Diário Oficial da União de 19/12/1978] (p. 20369, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1979-10-30", "nome": "Decreto nº 84.134 de 30/10/1979", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

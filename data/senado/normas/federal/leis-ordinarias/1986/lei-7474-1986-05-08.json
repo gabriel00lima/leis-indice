@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1986/lei-7474-1986-05-08",
 "urn": "urn:lex:br:federal:lei:1986-05-08;7474",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549350",
 "nome": "Lei nº 7.474 de 08/05/1986",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1986-05-09", "descricao": "Publicação Original [Diário Oficial da União de 09/05/1986] (p. 6717, col. 1)"}
+{"tipo": "PUB", "data": "1986-05-09", "descricao": "Publicação Original [Diário Oficial da União de 09/05/1986] (p. 6717, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1987-03-13", "nome": "Decreto nº 94.090 de 13/03/1987", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

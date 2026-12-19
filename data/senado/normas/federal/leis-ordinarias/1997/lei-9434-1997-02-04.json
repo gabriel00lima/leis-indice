@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1997/lei-9434-1997-02-04",
 "urn": "urn:lex:br:federal:lei:1997-02-04;9434",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551310",
 "nome": "Lei nº 9.434 de 04/02/1997",
 "apelidos": [
@@ -10,7 +10,8 @@
 "Lei de Transplantes (1997)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1997-02-05", "descricao": "Publicação Original [Diário Oficial da União de 05/02/1997] (p. 2191, col. 1)"}
+{"tipo": "PUB", "data": "1997-02-05", "descricao": "Publicação Original [Diário Oficial da União de 05/02/1997] (p. 2191, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1997-06-30", "nome": "Decreto nº 2.268 de 30/06/1997", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},
@@ -51,8 +52,7 @@
 {"data": "2007-09-18", "nome": "Lei nº 11.521 de 18/09/2007", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 13, Parágrafo Único", "art": "13", "acao": "alterou"}, {"dispositivo": "Art. 22, § 1", "art": "22", "acao": "alterou"}], "id": "federal/leis-ordinarias/2007/lei-11521-2007-09-18"},
 {"data": "2007-12-27", "nome": "Lei nº 11.633 de 27/12/2007", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 9-A", "art": "9-a", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2007/lei-11633-2007-12-27"},
 {"data": "2017-10-18", "nome": "Decreto nº 9.175 de 18/10/2017", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},
-{"data": "2024-05-21", "nome": "Lei nº 14.858 de 21/05/2024", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 13-A, caput", "art": "13-a", "acao": "acrescentou"}, {"dispositivo": "Art. 13-A, § 1", "art": "13-a", "acao": "acrescentou"}, {"dispositivo": "Art. 13-A, § 2", "art": "13-a", "acao": "acrescentou"}, {"dispositivo": "Art. 13-A, § 3", "art": "13-a", "acao": "acrescentou"}, {"dispositivo": "Art. 23-A, caput", "art": "23-a", "acao": "acrescentou"}, {"dispositivo": "Art. 23-A, Parágrafo Único", "art": "23-a", "acao": "acrescentou"}, {"dispositivo": "Art. 23-B, caput", "art": "23-b", "acao": "acrescentou"}, {"dispositivo": "Art. 23-B, Pena/Penalidade", "art": "23-b", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2024/lei-14858-2024-05-21"},
-{"data": "2025-06-11", "nome": "Medida Provisória nº 1.303 de 11/06/2025", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 70, caput, Inciso 6", "art": "70", "acao": "alterou"}]}
+{"data": "2024-05-21", "nome": "Lei nº 14.858 de 21/05/2024", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 13-A, caput", "art": "13-a", "acao": "acrescentou"}, {"dispositivo": "Art. 13-A, § 1", "art": "13-a", "acao": "acrescentou"}, {"dispositivo": "Art. 13-A, § 2", "art": "13-a", "acao": "acrescentou"}, {"dispositivo": "Art. 13-A, § 3", "art": "13-a", "acao": "acrescentou"}, {"dispositivo": "Art. 23-A, caput", "art": "23-a", "acao": "acrescentou"}, {"dispositivo": "Art. 23-A, Parágrafo Único", "art": "23-a", "acao": "acrescentou"}, {"dispositivo": "Art. 23-B, caput", "art": "23-b", "acao": "acrescentou"}, {"dispositivo": "Art. 23-B, Pena/Penalidade", "art": "23-b", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2024/lei-14858-2024-05-21"}
 ],
 "controle": []
 }

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2016/lei-13259-2016-03-16",
 "urn": "urn:lex:br:federal:lei:2016-03-16;13259",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "602484",
 "nome": "Lei nº 13.259 de 16/03/2016",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2016-03-17", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 17/03/2016 - nº 52-A] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2016-03-17", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 17/03/2016 - nº 52-A] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2016-03-16", "nome": "Mensagem de Veto Parcial nº 84 de 16/03/2016", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 5, § 1", "art": "5", "acao": "alterou"}, {"dispositivo": "Art. 5, § 2", "art": "5", "acao": "alterou"}]},

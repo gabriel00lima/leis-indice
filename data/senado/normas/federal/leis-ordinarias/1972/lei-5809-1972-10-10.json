@@ -1,12 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1972/lei-5809-1972-10-10",
 "urn": "urn:lex:br:federal:lei:1972-10-10;5809",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547685",
 "nome": "Lei nº 5.809 de 10/10/1972",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1972-10-13", "descricao": "Publicação Original [Diário Oficial da União de 13/10/1972] (p. 9113, col. 1)"}
+{"tipo": "REP", "data": "1972-10-19", "descricao": "Republicação Integral [Diário Oficial da União de 19/10/1972] (p. 9337, col. 1)"},
+{"tipo": "REP", "data": "1972-11-10", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 10/11/1972] (p. 5, col. 8)"},
+{"tipo": "PUB", "data": "1972-10-13", "descricao": "Publicação Original [Diário Oficial da União de 13/10/1972] (p. 9113, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1973-01-18", "nome": "Decreto nº 71.733 de 18/01/1973", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

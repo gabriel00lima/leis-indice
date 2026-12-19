@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1994/lei-8850-1994-01-28",
 "urn": "urn:lex:br:federal:lei:1994-01-28;8850",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550726",
 "nome": "Lei nº 8.850 de 28/01/1994",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1994-01-29", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 29/01/1994 - nº 20-A] (p. 1385, col. 1)"}
+{"tipo": "PUB", "data": "1994-01-29", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 29/01/1994 - nº 20-A] (p. 1385, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1994-12-30", "nome": "Medida Provisória nº 812 de 30/12/1994", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 5", "art": "5", "acao": "revogou"}]},

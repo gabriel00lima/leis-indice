@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1989/lei-7798-1989-07-10",
 "urn": "urn:lex:br:federal:lei:1989-07-10;7798",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549674",
 "nome": "Lei nº 7.798 de 10/07/1989",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1989-07-11", "descricao": "Publicação Original [Diário Oficial da União de 11/07/1989] (p. 11379, col. 1)"}
+{"tipo": "PUB", "data": "1989-07-11", "descricao": "Publicação Original [Diário Oficial da União de 11/07/1989] (p. 11379, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1989-07-18", "nome": "Decreto nº 97.976 de 18/07/1989", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}]},

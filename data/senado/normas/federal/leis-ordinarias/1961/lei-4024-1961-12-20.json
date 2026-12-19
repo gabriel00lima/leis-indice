@@ -1,14 +1,16 @@
 {
 "id": "federal/leis-ordinarias/1961/lei-4024-1961-12-20",
 "urn": "urn:lex:br:federal:lei:1961-12-20;4024",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "545856",
 "nome": "Lei nº 4.024 de 20/12/1961",
 "apelidos": [
 "Lei de Diretrizes e Bases da Educação Nacional (1961)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1961-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1961] (p. 11429, col. 1)"}
+{"tipo": "RET", "data": "1961-12-28", "descricao": "Retificação [Diário Oficial da União de 28/12/1961] (p. 11509, col. 1)"},
+{"tipo": "PUB", "data": "1961-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1961] (p. 11429, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1962-02-05", "nome": "Decreto nº 51.404 de 05/02/1962", "tipo": "Legislação Correlata", "dispositivos": []},

@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/2015/lei-13146-2015-07-06",
 "urn": "urn:lex:br:federal:lei:2015-07-06;13146",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "584958",
 "nome": "Lei nº 13.146 de 06/07/2015",
 "apelidos": [
@@ -10,7 +10,8 @@
 "Estatuto da Pessoa com Deficiência (2015)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2015-07-07", "descricao": "Publicação Original [Diário Oficial da União de 07/07/2015] (p. 2, col. 2)"}
+{"tipo": "PUB", "data": "2015-07-07", "descricao": "Publicação Original [Diário Oficial da União de 07/07/2015] (p. 2, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2016-04-27", "nome": "Decreto de 27/04/2016", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

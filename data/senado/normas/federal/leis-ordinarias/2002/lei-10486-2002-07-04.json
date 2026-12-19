@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2002/lei-10486-2002-07-04",
 "urn": "urn:lex:br:federal:lei:2002-07-04;10486",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552362",
 "nome": "Lei nº 10.486 de 04/07/2002",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2002-07-04", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 04/07/2002] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2002-07-04", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 04/07/2002] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2002-07-18", "nome": "Medida Provisória nº 56 de 18/07/2002", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 36, § 3", "art": "36", "acao": "alterou"}]},
@@ -23,7 +24,8 @@
 {"data": "2023-07-18", "nome": "Medida Provisória nº 1.181 de 18/07/2023", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Anexo 1-A", "art": null, "acao": "alterou"}]},
 {"data": "2023-11-14", "nome": "Lei nº 14.724 de 14/11/2023", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Anexo 1-A", "art": null, "acao": "alterou"}, {"dispositivo": "Anexo 4", "art": null, "acao": "alterou"}, {"dispositivo": "Anexo 4", "art": null, "acao": "vetado"}], "id": "federal/leis-ordinarias/2023/lei-14724-2023-11-14"},
 {"data": "2025-12-01", "nome": "Medida Provisória nº 1.326 de 01/12/2025", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Anexo 1", "art": null, "acao": "alterou"}, {"dispositivo": "Anexo 1-A", "art": null, "acao": "alterou"}, {"dispositivo": "Anexo 4", "art": null, "acao": "alterou"}]},
-{"data": "2026-04-27", "nome": "Lei nº 15.395 de 27/04/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 20, § 5", "art": "20", "acao": "vetado"}, {"dispositivo": "Art. 58-A, caput", "art": "58-a", "acao": "vetado"}, {"dispositivo": "Art. 58-A, § 1", "art": "58-a", "acao": "vetado"}, {"dispositivo": "Art. 58-A, § 2", "art": "58-a", "acao": "vetado"}, {"dispositivo": "Art. 58-B, caput", "art": "58-b", "acao": "vetado"}, {"dispositivo": "Art. 58-B, § 1", "art": "58-b", "acao": "vetado"}, {"dispositivo": "Art. 58-B, § 2", "art": "58-b", "acao": "vetado"}, {"dispositivo": "Art. 58-B, § 3", "art": "58-b", "acao": "vetado"}, {"dispositivo": "Art. 58-C", "art": "58-c", "acao": "vetado"}, {"dispositivo": "Art. 58-D, caput", "art": "58-d", "acao": "vetado"}, {"dispositivo": "Anexo 1", "art": null, "acao": "alterou"}, {"dispositivo": "Anexo 1-A", "art": null, "acao": "alterou"}, {"dispositivo": "Anexo 4", "art": null, "acao": "alterou"}], "id": "federal/leis-ordinarias/2026/lei-15395-2026-04-27"}
+{"data": "2026-04-27", "nome": "Lei nº 15.395 de 27/04/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 20, § 5", "art": "20", "acao": "vetado"}, {"dispositivo": "Art. 58-A, caput", "art": "58-a", "acao": "vetado"}, {"dispositivo": "Art. 58-A, § 1", "art": "58-a", "acao": "vetado"}, {"dispositivo": "Art. 58-A, § 2", "art": "58-a", "acao": "vetado"}, {"dispositivo": "Art. 58-B, caput", "art": "58-b", "acao": "vetado"}, {"dispositivo": "Art. 58-B, § 1", "art": "58-b", "acao": "vetado"}, {"dispositivo": "Art. 58-B, § 2", "art": "58-b", "acao": "vetado"}, {"dispositivo": "Art. 58-B, § 3", "art": "58-b", "acao": "vetado"}, {"dispositivo": "Art. 58-C", "art": "58-c", "acao": "vetado"}, {"dispositivo": "Art. 58-D, caput", "art": "58-d", "acao": "vetado"}, {"dispositivo": "Anexo 1", "art": null, "acao": "alterou"}, {"dispositivo": "Anexo 1-A", "art": null, "acao": "alterou"}, {"dispositivo": "Anexo 4", "art": null, "acao": "alterou"}], "id": "federal/leis-ordinarias/2026/lei-15395-2026-04-27"},
+{"data": "2026-12-02", "nome": "Lei nº 15.563 de 02/12/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 3, caput, Inciso 14", "art": "3", "acao": "vetado"}]}
 ],
 "controle": [
 {"data": "2022-02-11", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 4.507 de 11/02/2022", "tipo": "Constitucionalidade", "dispositivos": [{"dispositivo": "Art. 38, Parágrafo Único", "art": "38", "efeito": "constitucional", "texto": "Dispositivo Declarado Constitucional"}], "decisao": {"classe": "ADI", "numero": "4507"}}

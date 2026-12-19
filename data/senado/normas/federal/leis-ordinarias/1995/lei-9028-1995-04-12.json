@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1995/lei-9028-1995-04-12",
 "urn": "urn:lex:br:federal:lei:1995-04-12;9028",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550904",
 "nome": "Lei nº 9.028 de 12/04/1995",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1995-04-13", "descricao": "Publicação Original [Diário Oficial da União de 13/04/1995] (p. 5289, col. 2)"},
+{"tipo": "RET", "data": "1995-04-19", "descricao": "Retificação (Seq. 2) [Diário Oficial da União de 19/04/1995] (p. 5489, col. 1)"},
 {"tipo": "RET", "data": "1995-04-17", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 17/04/1995] (p. 5363, col. 1)"},
-{"tipo": "RET", "data": "1995-04-19", "descricao": "Retificação (Seq. 2) [Diário Oficial da União de 19/04/1995] (p. 5489, col. 1)"}
+{"tipo": "PUB", "data": "1995-04-13", "descricao": "Publicação Original [Diário Oficial da União de 13/04/1995] (p. 5289, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1996-01-12", "nome": "Medida Provisória nº 1.258 de 12/01/1996", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 20", "art": "20", "acao": "alterou"}]},
@@ -136,10 +137,10 @@
 {"data": "2009-02-02", "nome": "Lei nº 11.907 de 02/02/2009", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 17, § 1", "art": "17", "acao": "revogou"}, {"dispositivo": "Anexo 3", "art": null, "acao": "revogou"}], "id": "federal/leis-ordinarias/2009/lei-11907-2009-02-02"},
 {"data": "2012-12-27", "nome": "Lei nº 12.767 de 27/12/2012", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 22, § 1, Inciso 1", "art": "22", "acao": "alterou"}], "id": "federal/leis-ordinarias/2012/lei-12767-2012-12-27"},
 {"data": "2013-12-26", "nome": "Medida Provisória nº 633 de 26/12/2013", "tipo": "Legislação Correlata", "dispositivos": []},
-{"data": "2021-04-14", "nome": "Medida Provisória nº 1.042 de 14/04/2021", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 17", "art": "17", "acao": "correlato"}]},
 {"data": "2021-04-14", "nome": "Medida Provisória nº 1.042 de 14/04/2021", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 17", "art": "17", "acao": "revogou"}]},
-{"data": "2021-09-16", "nome": "Lei nº 14.204 de 16/09/2021", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 17", "art": "17", "acao": "correlato"}], "id": "federal/leis-ordinarias/2021/lei-14204-2021-09-16"},
-{"data": "2021-09-16", "nome": "Lei nº 14.204 de 16/09/2021", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 17", "art": "17", "acao": "revogou"}], "id": "federal/leis-ordinarias/2021/lei-14204-2021-09-16"}
+{"data": "2021-04-14", "nome": "Medida Provisória nº 1.042 de 14/04/2021", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 17", "art": "17", "acao": "correlato"}]},
+{"data": "2021-09-16", "nome": "Lei nº 14.204 de 16/09/2021", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 17", "art": "17", "acao": "revogou"}], "id": "federal/leis-ordinarias/2021/lei-14204-2021-09-16"},
+{"data": "2021-09-16", "nome": "Lei nº 14.204 de 16/09/2021", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 17", "art": "17", "acao": "correlato"}], "id": "federal/leis-ordinarias/2021/lei-14204-2021-09-16"}
 ],
 "controle": [
 {"data": "2020-10-02", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 3.620 de 02/10/2020", "tipo": "Constitucionalidade", "dispositivos": [], "decisao": {"classe": "ADI", "numero": "3620"}}

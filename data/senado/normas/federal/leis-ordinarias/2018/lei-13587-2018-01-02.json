@@ -1,20 +1,27 @@
 {
 "id": "federal/leis-ordinarias/2018/lei-13587-2018-01-02",
 "urn": "urn:lex:br:federal:lei:2018-01-02;13587",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "26335197",
 "nome": "Lei nº 13.587 de 02/01/2018",
 "apelidos": [
 "Lei Orçamentária Anual - LOA (2018)"
 ],
 "publicacoes": [
+{"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (012 - Anexo XII - Volum VI - Orçamento de Investimento) [Diário Oficial da União - Suplemento de 03/01/2018] (p. 1793, col. 1)"},
+{"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (011 - Anexo XI - Volume V - Detalhamento dos Créditos Orçamentários: Poder Executivo - Ministério da Educação) [Diário Oficial da União - Suplemento de 03/01/2018] (p. 1409, col. 1)"},
+{"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (010 - Anexo X - Volume IV - Detalhamento dos Créditos Orçamentários: Órgãos do Poder Executivo | Presidência da República e Ministérios (Exceto MEC)) [Diário Oficial da União - Suplemento de 03/01/2018] (p. 777, col. 1)"},
+{"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (009 - Anexo IX - Volume III - Detalhamento dos Créditos Orçamentários: Órgãos do Poder Legislativo | Órgãos do Poder Judiciário | Tribunal de Contas da União | Ministério Público da União | Defensoria Pública da União) [Diário Oficial da União - Suplemento de 03/01/2018] (p. 595, col. 1)"},
+{"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (008 - Anexo VIII - Volume II - Consolidação dos Programas de Governo) [Diário Oficial da União - Suplemento de 03/01/2018] (p. 401, col. 1)"},
+{"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (007 - Anexo VII - Volume I - Quadros Orçamentários Consolidados | Detalhamento da Receita | Legislação da Receita e da Despesa) [Diário Oficial da União - Suplemento de 03/01/2018] (p. 16, col. 1)"},
+{"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (006 - Anexo VI) [Diário Oficial da União de 03/01/2018] (p. 8, col. 1)"},
+{"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (005 - Anexo V) [Diário Oficial da União de 03/01/2018] (p. 6, col. 1)"},
 {"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (004 - Anexo IV) [Diário Oficial da União de 03/01/2018] (p. 5, col. 1)"},
+{"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (003 - Anexo III) [Diário Oficial da União de 03/01/2018] (p. 5, col. 1)"},
 {"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (002 - Anexo II) [Diário Oficial da União de 03/01/2018] (p. 4, col. 1)"},
 {"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (001 - Anexo I) [Diário Oficial da União de 03/01/2018] (p. 3, col. 2)"},
 {"tipo": "PUB", "data": "2018-01-03", "descricao": "Publicação Original [Diário Oficial da União de 03/01/2018] (p. 1, col. 1)"},
-{"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (006 - Anexo VI) [Diário Oficial da União de 03/01/2018] (p. 8, col. 1)"},
-{"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (005 - Anexo V) [Diário Oficial da União de 03/01/2018] (p. 6, col. 1)"},
-{"tipo": "ANX", "data": "2018-01-03", "descricao": "Publicação Original de Anexo (003 - Anexo III) [Diário Oficial da União de 03/01/2018] (p. 5, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2018-01-02", "nome": "Mensagem de Veto Parcial nº 1 de 02/01/2018", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Anexo 11", "art": null, "acao": "veto de parte do texto"}]},
@@ -78,7 +85,6 @@
 {"data": "2018-12-26", "nome": "Lei nº 13.780 de 26/12/2018", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2018/lei-13780-2018-12-26"},
 {"data": "2018-12-26", "nome": "Lei nº 13.781 de 26/12/2018", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2018/lei-13781-2018-12-26"},
 {"data": "2018-12-26", "nome": "Lei nº 13.783 de 26/12/2018", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 4, § 4", "art": "4", "acao": "alterou"}, {"dispositivo": "Anexo 5", "art": null, "acao": "alterou"}], "id": "federal/leis-ordinarias/2018/lei-13783-2018-12-26"},
-{"data": "2018-12-26", "nome": "Lei nº 13.783 de 26/12/2018", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/2018/lei-13783-2018-12-26"},
 {"data": "2018-12-27", "nome": "Decreto nº 9.646 de 27/12/2018", "tipo": "Legislação Correlata", "dispositivos": []},
 {"data": "2019-01-11", "nome": "Lei nº 13.807 de 11/01/2019", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2019/lei-13807-2019-01-11"},
 {"data": "2019-02-14", "nome": "Decreto Legislativo nº 1 de 14/02/2019", "tipo": "Legislação Correlata", "dispositivos": []},

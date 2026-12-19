@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1997/lei-9478-1997-08-06",
 "urn": "urn:lex:br:federal:lei:1997-08-06;9478",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551354",
 "nome": "Lei nº 9.478 de 06/08/1997",
 "apelidos": [
@@ -9,7 +9,8 @@
 "Lei da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) (1997)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1997-08-07", "descricao": "Publicação Original [Diário Oficial da União de 07/08/1997] (p. 16925, col. 1)"}
+{"tipo": "PUB", "data": "1997-08-07", "descricao": "Publicação Original [Diário Oficial da União de 07/08/1997] (p. 16925, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1998-01-14", "nome": "Decreto nº 2.455 de 14/01/1998", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},
@@ -100,15 +101,16 @@
 {"data": "2024-10-08", "nome": "Lei nº 14.993 de 08/10/2024", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, caput, Inciso 18", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 2", "art": "2", "acao": "alterou"}, {"dispositivo": "Art. 2, caput, Inciso 16", "art": "2", "acao": "vetado"}, {"dispositivo": "Art. 6", "art": "6", "acao": "alterou"}, {"dispositivo": "Art. 7, § 1", "art": "7", "acao": "acrescentou"}, {"dispositivo": "Art. 7, § 2", "art": "7", "acao": "acrescentou"}, {"dispositivo": "Art. 8", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 8, caput, Inciso 36", "art": "8", "acao": "vetado"}, {"dispositivo": "Art. 61-A, caput", "art": "61-a", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2024/lei-14993-2024-10-08"},
 {"data": "2024-12-26", "nome": "Lei nº 15.075 de 26/12/2024", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 2, caput, Inciso 16", "art": "2", "acao": "acrescentou"}, {"dispositivo": "Art. 2, § 3", "art": "2", "acao": "acrescentou"}, {"dispositivo": "Art. 47, § 1-A", "art": "47", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2024/lei-15075-2024-12-26"},
 {"data": "2024-12-30", "nome": "Lei nº 15.082 de 30/12/2024", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 68-G, caput", "art": "68-g", "acao": "acrescentou"}, {"dispositivo": "Art. 68-G, Parágrafo Único", "art": "68-g", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2024/lei-15082-2024-12-30"},
-{"data": "2025-01-10", "nome": "Lei nº 15.097 de 10/01/2025", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, caput, Inciso 20", "art": "1", "acao": "acrescentou"}, {"dispositivo": "Art. 1, caput, Inciso 21", "art": "1", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2025/lei-15097-2025-01-10"},
 {"data": "2025-01-10", "nome": "Lei nº 15.097 de 10/01/2025", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2025/lei-15097-2025-01-10"},
+{"data": "2025-01-10", "nome": "Lei nº 15.097 de 10/01/2025", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, caput, Inciso 20", "art": "1", "acao": "acrescentou"}, {"dispositivo": "Art. 1, caput, Inciso 21", "art": "1", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2025/lei-15097-2025-01-10"},
 {"data": "2025-01-17", "nome": "Decreto nº 12.362 de 17/01/2025", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 47, § 1-A", "art": "47", "acao": "regulamentou"}]},
 {"data": "2025-01-22", "nome": "Lei nº 15.103 de 22/01/2025", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, caput, Inciso 18", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 2, caput, Inciso 17", "art": "2", "acao": "acrescentou"}, {"dispositivo": "Art. 8, caput", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 8, caput, Inciso 18", "art": "8", "acao": "alterou"}], "id": "federal/leis-ordinarias/2025/lei-15103-2025-01-22"},
 {"data": "2025-07-11", "nome": "Medida Provisória nº 1.304 de 11/07/2025", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 2, caput, Inciso 18", "art": "2", "acao": "acrescentou"}]},
 {"data": "2025-11-24", "nome": "Lei nº 15.269 de 24/11/2025", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, caput, Inciso 21", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, caput, Inciso 22", "art": "1", "acao": "acrescentou"}, {"dispositivo": "Art. 1, caput, Inciso 23", "art": "1", "acao": "acrescentou"}, {"dispositivo": "Art. 2, caput, Inciso 4", "art": "2", "acao": "alterou"}, {"dispositivo": "Art. 2, caput, Inciso 19", "art": "2", "acao": "acrescentou"}, {"dispositivo": "Art. 2-A, caput, Inciso 3", "art": "2-a", "acao": "revogou"}, {"dispositivo": "Art. 47, § 2", "art": "47", "acao": "vetado"}, {"dispositivo": "Art. 47, § 2-A", "art": "47", "acao": "vetado"}], "id": "federal/leis-ordinarias/2025/lei-15269-2025-11-24"},
 {"data": "2026-01-08", "nome": "Lei Complementar nº 225 de 08/01/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 8", "art": "8", "acao": "alterou"}], "id": "federal/leis-complementares/2026/lcp-225-2026-01-08"},
 {"data": "2026-02-13", "nome": "Lei nº 15.348 de 13/02/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 8-B, caput", "art": "8-b", "acao": "acrescentou"}, {"dispositivo": "Art. 8-B, § 1", "art": "8-b", "acao": "acrescentou"}, {"dispositivo": "Art. 8-B, § 2", "art": "8-b", "acao": "acrescentou"}, {"dispositivo": "Art. 8-B, § 3", "art": "8-b", "acao": "acrescentou"}, {"dispositivo": "Art. 8-C, caput", "art": "8-c", "acao": "acrescentou"}, {"dispositivo": "Art. 8-D, caput", "art": "8-d", "acao": "acrescentou"}, {"dispositivo": "Art. 8-D, caput, Inciso 1", "art": "8-d", "acao": "acrescentou"}, {"dispositivo": "Art. 8-D, caput, Inciso 2", "art": "8-d", "acao": "acrescentou"}, {"dispositivo": "Art. 81-C, caput", "art": "81-c", "acao": "acrescentou"}, {"dispositivo": "Art. 81-C, § 1", "art": "81-c", "acao": "acrescentou"}, {"dispositivo": "Art. 81-C, § 2", "art": "81-c", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2026/lei-15348-2026-02-13"},
-{"data": "2026-03-12", "nome": "Decreto nº 12.876 de 12/03/2026", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []}
+{"data": "2026-03-12", "nome": "Decreto nº 12.876 de 12/03/2026", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},
+{"data": "2026-12-07", "nome": "Lei Complementar nº 241 de 07/12/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 8, caput, Inciso 39", "art": "8", "acao": "alterou"}]}
 ],
 "controle": [
 {"data": "2020-03-26", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 3.326 de 26/03/2020", "tipo": "Constitucionalidade", "dispositivos": [{"dispositivo": "Art. 8, caput", "art": "8", "efeito": "constitucional", "texto": "Dispositivo Declarado Constitucional"}], "decisao": {"classe": "ADI", "numero": "3326"}}

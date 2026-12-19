@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1956/lei-2929-1956-10-27",
 "urn": "urn:lex:br:federal:lei:1956-10-27;2929",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "544768",
 "nome": "Lei nº 2.929 de 27/10/1956",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1956-10-29", "descricao": "Publicação Original [Diário Oficial da União de 29/10/1956] (p. 20569, col. 1)"}
+{"tipo": "PUB", "data": "1956-10-29", "descricao": "Publicação Original [Diário Oficial da União de 29/10/1956] (p. 20569, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1958-12-27", "nome": "Lei nº 3.507 de 27/12/1958", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1958/lei-3507-1958-12-27"},

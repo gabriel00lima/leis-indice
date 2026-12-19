@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1968/lei-5537-1968-11-21",
 "urn": "urn:lex:br:federal:lei:1968-11-21;5537",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547406",
 "nome": "Lei nº 5.537 de 21/11/1968",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1968-11-22", "descricao": "Publicação Original [Diário Oficial da União de 22/11/1968] (p. 10178, col. 2)"}
+{"tipo": "PUB", "data": "1968-11-22", "descricao": "Publicação Original [Diário Oficial da União de 22/11/1968] (p. 10178, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1969-09-15", "nome": "Decreto-Lei nº 872 de 15/09/1969", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/decretos-lei/1969/del-872-1969-09-15"},

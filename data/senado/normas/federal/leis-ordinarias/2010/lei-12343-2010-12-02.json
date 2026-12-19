@@ -1,16 +1,18 @@
 {
 "id": "federal/leis-ordinarias/2010/lei-12343-2010-12-02",
 "urn": "urn:lex:br:federal:lei:2010-12-02;12343",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "585340",
 "nome": "Lei nº 12.343 de 02/12/2010",
 "apelidos": [
 "Plano Nacional de Cultura (2010) (PNC)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2010-12-03", "descricao": "Publicação Original [Diário Oficial da União de 03/12/2010] (p. 1, col. 3)"}
+{"tipo": "PUB", "data": "2010-12-03", "descricao": "Publicação Original [Diário Oficial da União de 03/12/2010] (p. 1, col. 3)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
+{"data": "2018-07-12", "nome": "Lei nº 13.696 de 12/07/2018", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2018/lei-13696-2018-07-12"},
 {"data": "2019-06-27", "nome": "Decreto nº 9.891 de 27/06/2019", "tipo": "Legislação Correlata", "dispositivos": []},
 {"data": "2020-06-29", "nome": "Lei nº 14.017 de 29/06/2020", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2020/lei-14017-2020-06-29"},
 {"data": "2020-12-01", "nome": "Medida Provisória nº 1.012 de 01/12/2020", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1, caput", "art": "1", "acao": "alterou"}]},

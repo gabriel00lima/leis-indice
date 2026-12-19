@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1998/lei-9620-1998-04-02",
 "urn": "urn:lex:br:federal:lei:1998-04-02;9620",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551496",
 "nome": "Lei nº 9.620 de 02/04/1998",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1998-04-03", "descricao": "Publicação Original [Diário Oficial da União de 03/04/1998] (p. 3, col. 1)"}
+{"tipo": "RET", "data": "1998-05-21", "descricao": "Retificação [Diário Oficial da União de 21/05/1998] (p. 2, col. 2)"},
+{"tipo": "PUB", "data": "1998-04-03", "descricao": "Publicação Original [Diário Oficial da União de 03/04/1998] (p. 3, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1998-12-21", "nome": "Lei nº 9.775 de 21/12/1998", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 11", "art": "11", "acao": "alterou"}, {"dispositivo": "Art. 12", "art": "12", "acao": "alterou"}, {"dispositivo": "Art. 13", "art": "13", "acao": "alterou"}, {"dispositivo": "Art. 18", "art": "18", "acao": "alterou"}, {"dispositivo": "Art. 19", "art": "19", "acao": "alterou"}], "id": "federal/leis-ordinarias/1998/lei-9775-1998-12-21"},

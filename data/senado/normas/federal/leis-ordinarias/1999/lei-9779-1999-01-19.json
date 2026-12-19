@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1999/lei-9779-1999-01-19",
 "urn": "urn:lex:br:federal:lei:1999-01-19;9779",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551655",
 "nome": "Lei nº 9.779 de 19/01/1999",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1999-01-20", "descricao": "Publicação Original [Diário Oficial da União de 20/01/1999] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "1999-01-20", "descricao": "Publicação Original [Diário Oficial da União de 20/01/1999] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1999-01-28", "nome": "Medida Provisória nº 1.807 de 28/01/1999", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 14", "art": "14", "acao": "alterou"}, {"dispositivo": "Art. 17", "art": "17", "acao": "alterou"}, {"dispositivo": "Art. 17, § 1", "art": "17", "acao": "alterou"}, {"dispositivo": "Art. 17, § 2", "art": "17", "acao": "alterou"}, {"dispositivo": "Art. 17, § 3", "art": "17", "acao": "alterou"}, {"dispositivo": "Art. 17, § 4", "art": "17", "acao": "alterou"}]},

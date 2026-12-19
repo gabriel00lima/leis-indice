@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1978/lei-6550-1978-07-05",
 "urn": "urn:lex:br:federal:lei:1978-07-05;6550",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "548426",
 "nome": "Lei nº 6.550 de 05/07/1978",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1978-07-06", "descricao": "Publicação Original [Diário Oficial da União de 06/07/1978] (p. 10407, col. 1)"}
+{"tipo": "REP", "data": "1978-08-11", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 11/08/1978] (p. 2, col. 3)"},
+{"tipo": "PUB", "data": "1978-07-06", "descricao": "Publicação Original [Diário Oficial da União de 06/07/1978] (p. 10407, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1978-09-18", "nome": "Decreto nº 82.270 de 18/09/1978", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

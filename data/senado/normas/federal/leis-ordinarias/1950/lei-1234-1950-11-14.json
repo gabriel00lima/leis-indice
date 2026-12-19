@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1950/lei-1234-1950-11-14",
 "urn": "urn:lex:br:federal:lei:1950-11-14;1234",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "542867",
 "nome": "Lei nº 1.234 de 14/11/1950",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1950-11-17", "descricao": "Publicação Original [Diário Oficial da União de 17/11/1950] (p. 16553, col. 2)"}
+{"tipo": "PUB", "data": "1950-11-17", "descricao": "Publicação Original [Diário Oficial da União de 17/11/1950] (p. 16553, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1951-01-17", "nome": "Decreto nº 29.155 de 17/01/1951", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

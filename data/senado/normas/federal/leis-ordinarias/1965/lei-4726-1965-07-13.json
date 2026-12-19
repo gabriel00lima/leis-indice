@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1965/lei-4726-1965-07-13",
 "urn": "urn:lex:br:federal:lei:1965-07-13;4726",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546579",
 "nome": "Lei nº 4.726 de 13/07/1965",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1965-07-21", "descricao": "Retificação [Diário Oficial da União de 21/07/1965] (p. 6889, col. 2)"},
 {"tipo": "PUB", "data": "1965-07-15", "descricao": "Publicação Original [Diário Oficial da União de 15/07/1965] (p. 6649, col. 1)"}
 ],
 "alteracoes": [

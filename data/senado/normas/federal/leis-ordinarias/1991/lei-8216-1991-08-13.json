@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1991/lei-8216-1991-08-13",
 "urn": "urn:lex:br:federal:lei:1991-08-13;8216",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550092",
 "nome": "Lei nº 8.216 de 13/08/1991",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1991-08-15", "descricao": "Publicação Original [Diário Oficial da União de 15/08/1991] (p. 16565, col. 1)"}
+{"tipo": "PUB", "data": "1991-08-15", "descricao": "Publicação Original [Diário Oficial da União de 15/08/1991] (p. 16565, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1991-09-30", "nome": "Lei nº 8.237 de 30/09/1991", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 29", "art": "29", "acao": "revogou"}], "id": "federal/leis-ordinarias/1991/lei-8237-1991-09-30"},

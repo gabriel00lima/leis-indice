@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/2004/lei-10962-2004-10-11",
 "urn": "urn:lex:br:federal:lei:2004-10-11;10962",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552838",
 "nome": "Lei nº 10.962 de 11/10/2004",
 "apelidos": [
@@ -9,7 +9,8 @@
 "Lei da Precificação (2004)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2004-10-13", "descricao": "Publicação Original [Diário Oficial da União de 13/10/2004] (p. 1, col. 2)"}
+{"tipo": "PUB", "data": "2004-10-13", "descricao": "Publicação Original [Diário Oficial da União de 13/10/2004] (p. 1, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2006-09-20", "nome": "Decreto nº 5.903 de 20/09/2006", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

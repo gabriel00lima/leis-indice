@@ -1,14 +1,16 @@
 {
 "id": "federal/leis-ordinarias/1966/lei-5194-1966-12-24",
 "urn": "urn:lex:br:federal:lei:1966-12-24;5194",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547056",
 "nome": "Lei nº 5.194 de 24/12/1966",
 "apelidos": [
 "Lei do CREA (1966)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1966-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1966] (p. 14892, col. 1)"}
+{"tipo": "RET", "data": "1967-01-04", "descricao": "Retificação [Diário Oficial da União de 04/01/1967] (p. 113, col. 3)"},
+{"tipo": "PUB", "data": "1966-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1966] (p. 14892, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1967-02-28", "nome": "Decreto-Lei nº 241 de 28/02/1967", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/decretos-lei/1967/del-241-1967-02-28"},

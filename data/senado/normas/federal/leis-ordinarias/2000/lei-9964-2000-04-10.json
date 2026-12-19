@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2000/lei-9964-2000-04-10",
 "urn": "urn:lex:br:federal:lei:2000-04-10;9964",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551840",
 "nome": "Lei nº 9.964 de 10/04/2000",
 "apelidos": [
 "Lei do Programa de Recuperação Fiscal (Refis) (2000)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2000-04-11", "descricao": "Publicação Original [Diário Oficial da União de 11/04/2000] (p. 1, col. 2)"}
+{"tipo": "PUB", "data": "2000-04-11", "descricao": "Publicação Original [Diário Oficial da União de 11/04/2000] (p. 1, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2000-04-24", "nome": "Decreto nº 3.431 de 24/04/2000", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

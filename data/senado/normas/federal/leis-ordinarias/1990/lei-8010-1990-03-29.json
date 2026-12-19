@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1990/lei-8010-1990-03-29",
 "urn": "urn:lex:br:federal:lei:1990-03-29;8010",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549886",
 "nome": "Lei nº 8.010 de 29/03/1990",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1990-04-02", "descricao": "Publicação Original [Diário Oficial da União de 02/04/1990] (p. 6405, col. 1)"}
+{"tipo": "PUB", "data": "1990-04-02", "descricao": "Publicação Original [Diário Oficial da União de 02/04/1990] (p. 6405, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2004-06-11", "nome": "Medida Provisória nº 191 de 11/06/2004", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1, § 2", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 2, § 2, Alínea a", "art": "2", "acao": "alterou"}, {"dispositivo": "Art. 2, § 2, Alínea b", "art": "2", "acao": "alterou"}]},

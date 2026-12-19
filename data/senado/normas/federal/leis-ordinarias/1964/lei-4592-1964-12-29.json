@@ -1,11 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4592-1964-12-29",
 "urn": "urn:lex:br:federal:lei:1964-12-29;4592",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546445",
 "nome": "Lei nº 4.592 de 29/12/1964",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1965-08-13", "descricao": "Retificação [Diário Oficial da União de 13/08/1965] (p. 8121, col. 3)"},
+{"tipo": "VET", "data": "1965-07-06", "descricao": "Publicação de Veto Rejeitado [Diário Oficial da União de 06/07/1965] (p. 6290, col. 3)"},
+{"tipo": "VEP", "data": "1965-07-19", "descricao": "Publicação de Veto Parcialmente Rejeitado [Diário Oficial da União de 19/07/1965] (p. 6767, col. 3)"},
 {"tipo": "PUB", "data": "1964-12-31", "descricao": "Publicação Original [Diário Oficial da União - Suplemento de 31/12/1964] (p. 1, col. 1)"}
 ],
 "alteracoes": [

@@ -1,14 +1,16 @@
 {
 "id": "federal/leis-ordinarias/1973/lei-5889-1973-06-08",
 "urn": "urn:lex:br:federal:lei:1973-06-08;5889",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547765",
 "nome": "Lei nº 5.889 de 08/06/1973",
 "apelidos": [
 "Lei do Trabalho Rural (1973)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1973-06-11", "descricao": "Publicação Original [Diário Oficial da União de 11/06/1973] (p. 5585, col. 4)"}
+{"tipo": "RET", "data": "1973-10-30", "descricao": "Retificação [Diário Oficial da União de 30/10/1973] (p. 11017, col. 2)"},
+{"tipo": "PUB", "data": "1973-06-11", "descricao": "Publicação Original [Diário Oficial da União de 11/06/1973] (p. 5585, col. 4)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1974-02-12", "nome": "Decreto nº 73.626 de 12/02/1974", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-complementares/1999/lcp-97-1999-06-09",
 "urn": "urn:lex:br:federal:lei.complementar:1999-06-09;97",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "572852",
 "nome": "Lei Complementar nº 97 de 09/06/1999",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1999-06-10", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 10/06/1999] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "1999-06-10", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 10/06/1999] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2004-09-02", "nome": "Lei Complementar nº 117 de 02/09/2004", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 13", "art": "13", "acao": "alterou"}, {"dispositivo": "Art. 15", "art": "15", "acao": "alterou"}, {"dispositivo": "Art. 16", "art": "16", "acao": "alterou"}, {"dispositivo": "Art. 17", "art": "17", "acao": "alterou"}, {"dispositivo": "Art. 17-A", "art": "17-a", "acao": "acrescentou"}, {"dispositivo": "Art. 18", "art": "18", "acao": "alterou"}, {"dispositivo": "Art. 18-A", "art": "18-a", "acao": "acrescentou"}], "id": "federal/leis-complementares/2004/lcp-117-2004-09-02"},

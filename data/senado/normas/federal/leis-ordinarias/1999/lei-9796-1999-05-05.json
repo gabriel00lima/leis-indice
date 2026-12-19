@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1999/lei-9796-1999-05-05",
 "urn": "urn:lex:br:federal:lei:1999-05-05;9796",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551672",
 "nome": "Lei nº 9.796 de 05/05/1999",
 "apelidos": [
 "Lei Hauly (1999)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1999-05-06", "descricao": "Publicação Original [Diário Oficial da União de 06/05/1999] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "1999-05-06", "descricao": "Publicação Original [Diário Oficial da União de 06/05/1999] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1999-07-06", "nome": "Decreto nº 3.112 de 06/07/1999", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},
@@ -31,7 +32,8 @@
 {"data": "2017-10-02", "nome": "Lei nº 13.485 de 02/10/2017", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 6, § 5", "art": "6", "acao": "acrescentou"}, {"dispositivo": "Art. 6, § 6", "art": "6", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2017/lei-13485-2017-10-02"},
 {"data": "2019-12-20", "nome": "Decreto nº 10.188 de 20/12/2019", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},
 {"data": "2025-06-11", "nome": "Medida Provisória nº 1.303 de 11/06/2025", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 8-B, caput", "art": "8-b", "acao": "acrescentou"}]},
-{"data": "2025-11-21", "nome": "Lei nº 15.265 de 21/11/2025", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 8-C, caput", "art": "8-c", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2025/lei-15265-2025-11-21"}
+{"data": "2025-11-21", "nome": "Lei nº 15.265 de 21/11/2025", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 8-C, caput", "art": "8-c", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2025/lei-15265-2025-11-21"},
+{"data": "2026-11-24", "nome": "Lei Complementar nº 239 de 24/11/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 8-C, Parágrafo Único", "art": "8-c", "acao": "acrescentou"}]}
 ],
 "controle": []
 }

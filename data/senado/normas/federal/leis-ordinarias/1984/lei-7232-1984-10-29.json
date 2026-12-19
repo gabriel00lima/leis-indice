@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1984/lei-7232-1984-10-29",
 "urn": "urn:lex:br:federal:lei:1984-10-29;7232",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549108",
 "nome": "Lei nº 7.232 de 29/10/1984",
 "apelidos": [
 "Lei de Política Nacional de Informática (1984)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1984-10-30", "descricao": "Publicação Original [Diário Oficial da União de 30/10/1984] (p. 15841, col. 1)"}
+{"tipo": "PUB", "data": "1984-10-30", "descricao": "Publicação Original [Diário Oficial da União de 30/10/1984] (p. 15841, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1984-12-27", "nome": "Decreto nº 90.754 de 27/12/1984", "tipo": "Legislação Correlata", "dispositivos": []},

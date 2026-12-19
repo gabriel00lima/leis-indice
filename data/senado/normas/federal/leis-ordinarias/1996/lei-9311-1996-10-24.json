@@ -1,18 +1,19 @@
 {
 "id": "federal/leis-ordinarias/1996/lei-9311-1996-10-24",
 "urn": "urn:lex:br:federal:lei:1996-10-24;9311",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551187",
 "nome": "Lei nº 9.311 de 24/10/1996",
 "apelidos": [
 "Lei da CPMF (1996)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1996-10-25", "descricao": "Publicação Original [Diário Oficial da União de 25/10/1996] (p. 21877, col. 1)"}
+{"tipo": "PUB", "data": "1996-10-25", "descricao": "Publicação Original [Diário Oficial da União de 25/10/1996] (p. 21877, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
-{"data": "1997-12-12", "nome": "Lei nº 9.539 de 12/12/1997", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 20", "art": "20", "acao": "prorrogação de prazo"}], "id": "federal/leis-ordinarias/1997/lei-9539-1997-12-12"},
 {"data": "1997-12-12", "nome": "Lei nº 9.539 de 12/12/1997", "tipo": "Novo Tratamento Permanente da Matéria", "dispositivos": [{"dispositivo": "Art. 8, caput, Inciso 3", "art": "8", "acao": "com novo tratamento da matéria"}], "id": "federal/leis-ordinarias/1997/lei-9539-1997-12-12"},
+{"data": "1997-12-12", "nome": "Lei nº 9.539 de 12/12/1997", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 20", "art": "20", "acao": "prorrogação de prazo"}], "id": "federal/leis-ordinarias/1997/lei-9539-1997-12-12"},
 {"data": "1999-03-18", "nome": "Emenda Constitucional nº 21 de 18/03/1999", "tipo": "Permanente de Prorrogação de Prazo da Norma no Todo", "dispositivos": [], "id": "federal/emendas-constitucionais/1999/emc-21-1999-03-18"},
 {"data": "2000-08-25", "nome": "Medida Provisória nº 2.037-21 de 25/08/2000", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 14", "art": "14", "acao": "alterou"}]},
 {"data": "2000-09-26", "nome": "Medida Provisória nº 2.037-22 de 26/09/2000", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 14", "art": "14", "acao": "alterou"}]},

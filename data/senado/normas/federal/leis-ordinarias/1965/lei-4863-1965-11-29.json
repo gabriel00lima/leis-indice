@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1965/lei-4863-1965-11-29",
 "urn": "urn:lex:br:federal:lei:1965-11-29;4863",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546717",
 "nome": "Lei nº 4.863 de 29/11/1965",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1965-11-30", "descricao": "Publicação Original [Diário Oficial da União - Suplemento de 30/11/1965] (p. 4, col. 2)"}
+{"tipo": "RET", "data": "1965-12-10", "descricao": "Retificação [Diário Oficial da União de 10/12/1965] (p. 12694, col. 3)"},
+{"tipo": "PUB", "data": "1965-11-30", "descricao": "Publicação Original [Diário Oficial da União - Suplemento de 30/11/1965] (p. 4, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1966-01-06", "nome": "Decreto nº 57.585 de 06/01/1966", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 28", "art": "28", "acao": "regulamentou"}]},

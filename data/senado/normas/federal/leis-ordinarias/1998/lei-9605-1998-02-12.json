@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1998/lei-9605-1998-02-12",
 "urn": "urn:lex:br:federal:lei:1998-02-12;9605",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551481",
 "nome": "Lei nº 9.605 de 12/02/1998",
 "apelidos": [
@@ -10,8 +10,9 @@
 "Lei dos Crimes Ambientais (1998)"
 ],
 "publicacoes": [
+{"tipo": "RET", "data": "1998-02-17", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 17/02/1998] (p. 1, col. 2)"},
 {"tipo": "PUB", "data": "1998-02-13", "descricao": "Publicação Original [Diário Oficial da União de 13/02/1998] (p. 1, col. 1)"},
-{"tipo": "RET", "data": "1998-02-17", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 17/02/1998] (p. 1, col. 2)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1998-08-07", "nome": "Medida Provisória nº 1.710 de 07/08/1998", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 79", "art": "79", "acao": "alterou"}]},
@@ -78,7 +79,8 @@
 {"data": "2025-06-16", "nome": "Lei nº 15.150 de 16/06/2025", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 32, § 1-B", "art": "32", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2025/lei-15150-2025-06-16"},
 {"data": "2025-08-08", "nome": "Lei nº 15.190 de 08/08/2025", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 60, Pena/Penalidade", "art": "60", "acao": "alterou"}, {"dispositivo": "Art. 60, Parágrafo Único", "art": "60", "acao": "acrescentou"}, {"dispositivo": "Art. 67, caput", "art": "67", "acao": "alterou"}, {"dispositivo": "Art. 67, Pena/Penalidade", "art": "67", "acao": "alterou"}, {"dispositivo": "Art. 67, Parágrafo Único", "art": "67", "acao": "revogou"}], "id": "federal/leis-ordinarias/2025/lei-15190-2025-08-08"},
 {"data": "2025-12-22", "nome": "Lei nº 15.299 de 22/12/2025", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 49, Parágrafo Único", "art": "49", "acao": "renumerou"}, {"dispositivo": "Art. 49, § 2", "art": "49", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2025/lei-15299-2025-12-22"},
-{"data": "2026-03-11", "nome": "Lei nº 15.355 de 11/03/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 32, § 1-C", "art": "32", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2026/lei-15355-2026-03-11"}
+{"data": "2026-03-11", "nome": "Lei nº 15.355 de 11/03/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 32, § 1-C", "art": "32", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2026/lei-15355-2026-03-11"},
+{"data": "2026-12-15", "nome": "Lei nº 15.587 de 15/12/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 29, caput, Pena/Penalidade", "art": "29", "acao": "alterou"}, {"dispositivo": "Art. 29, § 1, Inciso 3", "art": "29", "acao": "revogou"}, {"dispositivo": "Art. 29, § 2", "art": "29", "acao": "revogou"}, {"dispositivo": "Art. 29, § 7", "art": "29", "acao": "acrescentou"}, {"dispositivo": "Art. 29-A", "art": "29-a", "acao": "acrescentou"}, {"dispositivo": "Art. 29-A, § 4", "art": "29-a", "acao": "vetado"}, {"dispositivo": "Art. 30, caput, Pena/Penalidade", "art": "30", "acao": "alterou"}, {"dispositivo": "Art. 31, caput", "art": "31", "acao": "revogou"}, {"dispositivo": "Art. 31, caput, Pena/Penalidade", "art": "31", "acao": "revogou"}, {"dispositivo": "Art. 32, § 1-D", "art": "32", "acao": "acrescentou"}, {"dispositivo": "Art. 32, § 1-E", "art": "32", "acao": "acrescentou"}, {"dispositivo": "Art. 32, § 3", "art": "32", "acao": "acrescentou"}, {"dispositivo": "Art. 32, § 4", "art": "32", "acao": "vetado"}]}
 ],
 "controle": [
 {"data": "2021-09-17", "nome": "Acórdão da Arguição de Descumprimento de Preceito Fundamental nº 640 de 17/09/2021", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 25, § 1", "art": "25", "efeito": "interpretacao-conforme", "texto": "Declaração de Interpretação conforme a Constituição"}, {"dispositivo": "Art. 25, § 2", "art": "25", "efeito": "interpretacao-conforme", "texto": "Declaração de Interpretação conforme a Constituição"}], "decisao": {"classe": "ADPF", "numero": "640"}}

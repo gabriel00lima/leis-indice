@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2004/lei-10954-2004-09-29",
 "urn": "urn:lex:br:federal:lei:2004-09-29;10954",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552830",
 "nome": "Lei nº 10.954 de 29/09/2004",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2004-09-30", "descricao": "Publicação Original [Diário Oficial da União de 30/09/2004] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2004-09-30", "descricao": "Publicação Original [Diário Oficial da União de 30/09/2004] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2012-04-24", "nome": "Medida Provisória nº 565 de 24/04/2012", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1, § 3", "art": "1", "acao": "alterou"}]},

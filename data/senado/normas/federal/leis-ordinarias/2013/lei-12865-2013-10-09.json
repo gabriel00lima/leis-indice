@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2013/lei-12865-2013-10-09",
 "urn": "urn:lex:br:federal:lei:2013-10-09;12865",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "591313",
 "nome": "Lei nº 12.865 de 09/10/2013",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2013-10-10", "descricao": "Publicação Original [Diário Oficial da União de 10/10/2013] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2013-10-10", "descricao": "Publicação Original [Diário Oficial da União de 10/10/2013] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2013-11-11", "nome": "Medida Provisória nº 627 de 11/11/2013", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 39, caput, Inciso 1", "art": "39", "acao": "alterou"}, {"dispositivo": "Art. 39, § 3", "art": "39", "acao": "alterou"}, {"dispositivo": "Art. 39, § 16", "art": "39", "acao": "acrescentou"}, {"dispositivo": "Art. 40", "art": "40", "acao": "alterou"}, {"dispositivo": "Art. 40, caput, Inciso 2", "art": "40", "acao": "alterou"}, {"dispositivo": "Art. 40, § 7", "art": "40", "acao": "alterou"}, {"dispositivo": "Art. 40, § 8", "art": "40", "acao": "alterou"}, {"dispositivo": "Art. 40, § 15", "art": "40", "acao": "alterou"}]},

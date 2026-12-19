@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1963/lei-4229-1963-06-01",
 "urn": "urn:lex:br:federal:lei:1963-06-01;4229",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546071",
 "nome": "Lei nº 4.229 de 01/06/1963",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1963-06-10", "descricao": "Publicação Original [Diário Oficial da União de 10/06/1963] (p. 5073, col. 1)"}
+{"tipo": "PUB", "data": "1963-06-10", "descricao": "Publicação Original [Diário Oficial da União de 10/06/1963] (p. 5073, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1964-06-26", "nome": "Lei nº 4.345 de 26/06/1964", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 11, caput, Alínea o", "art": "11", "acao": "revogou"}, {"dispositivo": "Art. 23", "art": "23", "acao": "revogou"}, {"dispositivo": "Art. 23, § 1", "art": "23", "acao": "revogou"}, {"dispositivo": "Art. 23, § 2", "art": "23", "acao": "revogou"}], "id": "federal/leis-ordinarias/1964/lei-4345-1964-06-26"},

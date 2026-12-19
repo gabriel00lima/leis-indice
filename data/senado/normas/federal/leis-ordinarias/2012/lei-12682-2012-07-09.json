@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2012/lei-12682-2012-07-09",
 "urn": "urn:lex:br:federal:lei:2012-07-09;12682",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "589605",
 "nome": "Lei nº 12.682 de 09/07/2012",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2012-07-10", "descricao": "Publicação Original [Diário Oficial da União de 10/07/2012] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2012-07-10", "descricao": "Publicação Original [Diário Oficial da União de 10/07/2012] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2019-04-30", "nome": "Medida Provisória nº 881 de 30/04/2019", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 2-A", "art": "2-a", "acao": "acrescentou"}]},

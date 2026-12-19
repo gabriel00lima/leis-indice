@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1990/lei-8078-1990-09-11",
 "urn": "urn:lex:br:federal:lei:1990-09-11;8078",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549954",
 "nome": "Lei nº 8.078 de 11/09/1990",
 "apelidos": [
@@ -9,8 +9,9 @@
 "Código de Defesa do Consumidor (1990) (CDC)"
 ],
 "publicacoes": [
+{"tipo": "RET", "data": "2007-01-10", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 10/01/2007] (p. 1, col. 1)"},
 {"tipo": "PUB", "data": "1990-09-12", "descricao": "Publicação Original [Diário Oficial da União - Suplemento de 12/09/1990] (p. 1, col. 1)"},
-{"tipo": "RET", "data": "2007-01-10", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 10/01/2007] (p. 1, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1991-12-27", "nome": "Decreto nº 407 de 27/12/1991", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 99", "art": "99", "acao": "regulamentou"}, {"dispositivo": "Art. 100", "art": "100", "acao": "regulamentou"}]},

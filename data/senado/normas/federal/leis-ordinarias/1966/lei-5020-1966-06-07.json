@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1966/lei-5020-1966-06-07",
 "urn": "urn:lex:br:federal:lei:1966-06-07;5020",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546878",
 "nome": "Lei nº 5.020 de 07/06/1966",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1966-06-10", "descricao": "Retificação [Diário Oficial da União de 10/06/1966] (p. 6213, col. 2)"},
 {"tipo": "PUB", "data": "1966-06-08", "descricao": "Publicação Original [Diário Oficial da União de 08/06/1966] (p. 6155, col. 1)"}
 ],
 "alteracoes": [

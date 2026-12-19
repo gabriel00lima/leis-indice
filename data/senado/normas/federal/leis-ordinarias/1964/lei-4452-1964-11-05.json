@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4452-1964-11-05",
 "urn": "urn:lex:br:federal:lei:1964-11-05;4452",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546303",
 "nome": "Lei nº 4.452 de 05/11/1964",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1964-11-09", "descricao": "Publicação Original [Diário Oficial da União de 09/11/1964] (p. 10065, col. 1)"}
+{"tipo": "RET", "data": "1965-07-16", "descricao": "Retificação [Diário Oficial da União de 16/07/1965] (p. 6706, col. 1)"},
+{"tipo": "PUB", "data": "1964-11-09", "descricao": "Publicação Original [Diário Oficial da União de 09/11/1964] (p. 10065, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1965-01-08", "nome": "Decreto nº 55.488 de 08/01/1965", "tipo": "Legislação Correlata", "dispositivos": []},

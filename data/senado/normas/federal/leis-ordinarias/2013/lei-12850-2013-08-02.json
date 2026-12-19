@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/2013/lei-12850-2013-08-02",
 "urn": "urn:lex:br:federal:lei:2013-08-02;12850",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "591298",
 "nome": "Lei nº 12.850 de 02/08/2013",
 "apelidos": [
@@ -9,11 +9,13 @@
 "Lei de Organização Criminosa (2013)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2013-08-05", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 05/08/2013] (p. 3, col. 1)"}
+{"tipo": "PUB", "data": "2013-08-05", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 05/08/2013] (p. 3, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2015-01-19", "nome": "Lei nº 13.097 de 19/01/2015", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 3, § 1", "art": "3", "acao": "acrescentou"}, {"dispositivo": "Art. 3, § 2", "art": "3", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2015/lei-13097-2015-01-19"},
 {"data": "2016-03-16", "nome": "Lei nº 13.260 de 16/03/2016", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, § 2, Inciso 2", "art": "1", "acao": "alterou"}], "id": "federal/leis-ordinarias/2016/lei-13260-2016-03-16"},
+{"data": "2016-10-06", "nome": "Lei nº 13.344 de 06/10/2016", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2016/lei-13344-2016-10-06"},
 {"data": "2019-12-24", "nome": "Lei nº 13.964 de 24/12/2019", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 2, § 8", "art": "2", "acao": "acrescentou"}, {"dispositivo": "Art. 2, § 9", "art": "2", "acao": "acrescentou"}, {"dispositivo": "Art. 3-A, caput", "art": "3-a", "acao": "acrescentou"}, {"dispositivo": "Art. 3-B", "art": "3-b", "acao": "acrescentou"}, {"dispositivo": "Art. 3-C", "art": "3-c", "acao": "acrescentou"}, {"dispositivo": "Art. 4", "art": "4", "acao": "alterou"}, {"dispositivo": "Art. 5, caput, Inciso 6", "art": "5", "acao": "alterou"}, {"dispositivo": "Art. 7, § 3", "art": "7", "acao": "alterou"}, {"dispositivo": "Art. 10-A", "art": "10-a", "acao": "acrescentou"}, {"dispositivo": "Art. 10-B, caput", "art": "10-b", "acao": "acrescentou"}, {"dispositivo": "Art. 10-B, Parágrafo Único", "art": "10-b", "acao": "acrescentou"}, {"dispositivo": "Art. 10-C, caput", "art": "10-c", "acao": "acrescentou"}, {"dispositivo": "Art. 10-C, Parágrafo Único", "art": "10-c", "acao": "acrescentou"}, {"dispositivo": "Art. 10-D, caput", "art": "10-d", "acao": "acrescentou"}, {"dispositivo": "Art. 10-D, Parágrafo Único", "art": "10-d", "acao": "acrescentou"}, {"dispositivo": "Art. 11, Parágrafo Único", "art": "11", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2019/lei-13964-2019-12-24"},
 {"data": "2025-10-29", "nome": "Lei nº 15.245 de 29/10/2025", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 2, § 1", "art": "2", "acao": "alterou"}, {"dispositivo": "Art. 21-A", "art": "21-a", "acao": "acrescentou"}, {"dispositivo": "Art. 21-B", "art": "21-b", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2025/lei-15245-2025-10-29"},
 {"data": "2026-08-06", "nome": "Lei nº 15.487 de 06/08/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 2, § 4, Inciso 1", "art": "2", "acao": "alterou"}], "id": "federal/leis-ordinarias/2026/lei-15487-2026-08-06"}

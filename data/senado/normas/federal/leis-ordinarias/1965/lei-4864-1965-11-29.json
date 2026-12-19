@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1965/lei-4864-1965-11-29",
 "urn": "urn:lex:br:federal:lei:1965-11-29;4864",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546718",
 "nome": "Lei nº 4.864 de 29/11/1965",
 "apelidos": [
 "Lei da Construção Civil (1965)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1965-11-30", "descricao": "Publicação Original [Diário Oficial da União - Suplemento de 30/11/1965] (p. 11, col. 1)"}
+{"tipo": "PUB", "data": "1965-11-30", "descricao": "Publicação Original [Diário Oficial da União - Suplemento de 30/11/1965] (p. 11, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1966-02-07", "nome": "Decreto-Lei nº 4 de 07/02/1966", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/decretos-lei/1966/del-4-1966-02-07"},

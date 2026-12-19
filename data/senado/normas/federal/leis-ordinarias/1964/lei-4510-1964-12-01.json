@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4510-1964-12-01",
 "urn": "urn:lex:br:federal:lei:1964-12-01;4510",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546362",
 "nome": "Lei nº 4.510 de 01/12/1964",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1964-12-02", "descricao": "Publicação Original [Diário Oficial da União de 02/12/1964] (p. 10977, col. 1)"}
+{"tipo": "RET", "data": "1964-12-10", "descricao": "Retificação [Diário Oficial da União de 10/12/1964] (p. 11275, col. 2)"},
+{"tipo": "PUB", "data": "1964-12-02", "descricao": "Publicação Original [Diário Oficial da União de 02/12/1964] (p. 10977, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1969-08-28", "nome": "Decreto-Lei nº 801 de 28/08/1969", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/decretos-lei/1969/del-801-1969-08-28"},

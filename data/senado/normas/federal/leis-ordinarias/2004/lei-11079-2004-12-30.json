@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/2004/lei-11079-2004-12-30",
 "urn": "urn:lex:br:federal:lei:2004-12-30;11079",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "570528",
 "nome": "Lei nº 11.079 de 30/12/2004",
 "apelidos": [
@@ -9,7 +9,8 @@
 "Lei da PPP (2004)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2004-12-31", "descricao": "Publicação Original [Diário Oficial da União de 31/12/2004] (p. 6, col. 2)"}
+{"tipo": "PUB", "data": "2004-12-31", "descricao": "Publicação Original [Diário Oficial da União de 31/12/2004] (p. 6, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2005-04-06", "nome": "Decreto nº 5.411 de 06/04/2005", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 16", "art": "16", "acao": "regulamentou"}]},
@@ -28,8 +29,8 @@
 {"data": "2018-03-01", "nome": "Lei nº 13.631 de 01/03/2018", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 28", "art": "28", "acao": "ressalvou"}], "id": "federal/leis-ordinarias/2018/lei-13631-2018-03-01"},
 {"data": "2019-09-06", "nome": "Medida Provisória nº 896 de 06/09/2019", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 10, caput, Inciso 6", "art": "10", "acao": "alterou"}]},
 {"data": "2020-02-18", "nome": "Decreto nº 10.245 de 18/02/2020", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 14", "art": "14", "acao": "correlato"}]},
-{"data": "2021-04-01", "nome": "Lei nº 14.133 de 01/04/2021", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2021/lei-14133-2021-04-01"},
 {"data": "2021-04-01", "nome": "Lei nº 14.133 de 01/04/2021", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 10, caput", "art": "10", "acao": "alterou"}], "id": "federal/leis-ordinarias/2021/lei-14133-2021-04-01"},
+{"data": "2021-04-01", "nome": "Lei nº 14.133 de 01/04/2021", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2021/lei-14133-2021-04-01"},
 {"data": "2021-08-30", "nome": "Medida Provisória nº 1.065 de 30/08/2021", "tipo": "Legislação Correlata", "dispositivos": []},
 {"data": "2021-10-20", "nome": "Lei nº 14.227 de 20/10/2021", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 8, caput, Inciso 4", "art": "8", "acao": "alterou"}], "id": "federal/leis-ordinarias/2021/lei-14227-2021-10-20"},
 {"data": "2023-02-10", "nome": "Decreto nº 11.412 de 10/02/2023", "tipo": "Legislação Correlata", "dispositivos": []},

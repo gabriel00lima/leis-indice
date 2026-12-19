@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/2006/lei-11343-2006-08-23",
 "urn": "urn:lex:br:federal:lei:2006-08-23;11343",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "572128",
 "nome": "Lei nº 11.343 de 23/08/2006",
 "apelidos": [
@@ -12,7 +12,8 @@
 "Lei Antidrogas (2006)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2006-08-24", "descricao": "Publicação Original [Diário Oficial da União de 24/08/2006] (p. 2, col. 2)"}
+{"tipo": "PUB", "data": "2006-08-24", "descricao": "Publicação Original [Diário Oficial da União de 24/08/2006] (p. 2, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2006-09-27", "nome": "Decreto nº 5.912 de 27/09/2006", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},
@@ -32,7 +33,8 @@
 {"data": "2024-09-16", "nome": "Lei nº 14.973 de 16/09/2024", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 62-A, § 2", "art": "62-a", "acao": "revogou"}], "id": "federal/leis-ordinarias/2024/lei-14973-2024-09-16"},
 {"data": "2025-09-01", "nome": "Decreto nº 12.607 de 01/09/2025", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 63-C", "art": "63-c", "acao": "regulamentou"}]},
 {"data": "2025-12-05", "nome": "Lei nº 15.281 de 05/12/2025", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 23, Parágrafo Único", "art": "23", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2025/lei-15281-2025-12-05"},
-{"data": "2026-03-24", "nome": "Lei nº 15.358 de 24/03/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 40-A, caput", "art": "40-a", "acao": "acrescentou"}, {"dispositivo": "Art. 40-A, Parágrafo Único", "art": "40-a", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2026/lei-15358-2026-03-24"}
+{"data": "2026-03-24", "nome": "Lei nº 15.358 de 24/03/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 40-A, caput", "art": "40-a", "acao": "acrescentou"}, {"dispositivo": "Art. 40-A, Parágrafo Único", "art": "40-a", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2026/lei-15358-2026-03-24"},
+{"data": "2026-12-03", "nome": "Medida Provisória nº 1.405 de 03/12/2026", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 63, § 4", "art": "63", "acao": "alterou"}, {"dispositivo": "Art. 63, § 4-A, Inciso 2", "art": "63", "acao": "alterou"}, {"dispositivo": "Art. 63-C, caput", "art": "63-c", "acao": "alterou"}, {"dispositivo": "Art. 63-C, § 7", "art": "63-c", "acao": "alterou"}, {"dispositivo": "Art. 64, caput", "art": "64", "acao": "alterou"}]}
 ],
 "controle": [
 {"data": "2020-06-26", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 3.807 de 26/06/2020", "tipo": "Constitucionalidade", "dispositivos": [{"dispositivo": "Art. 48, § 3", "art": "48", "efeito": "constitucional", "texto": "Dispositivo Declarado Constitucional"}], "decisao": {"classe": "ADI", "numero": "3807"}}

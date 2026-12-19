@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1991/lei-8218-1991-08-29",
 "urn": "urn:lex:br:federal:lei:1991-08-29;8218",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550094",
 "nome": "Lei nº 8.218 de 29/08/1991",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1991-08-30", "descricao": "Publicação Original [Diário Oficial da União de 30/08/1991] (p. 18093, col. 1)"}
+{"tipo": "PUB", "data": "1991-08-30", "descricao": "Publicação Original [Diário Oficial da União de 30/08/1991] (p. 18093, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1991-12-30", "nome": "Lei nº 8.383 de 30/12/1991", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 11, § 2", "art": "11", "acao": "alterou"}, {"dispositivo": "Art. 13", "art": "13", "acao": "alterou"}, {"dispositivo": "Art. 14", "art": "14", "acao": "alterou"}], "id": "federal/leis-ordinarias/1991/lei-8383-1991-12-30"},

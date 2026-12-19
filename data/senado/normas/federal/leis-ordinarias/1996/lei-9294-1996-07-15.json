@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1996/lei-9294-1996-07-15",
 "urn": "urn:lex:br:federal:lei:1996-07-15;9294",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551170",
 "nome": "Lei nº 9.294 de 15/07/1996",
 "apelidos": [
@@ -10,7 +10,8 @@
 "Lei Murad (1996)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1996-07-16", "descricao": "Publicação Original [Diário Oficial da União de 16/07/1996] (p. 13074, col. 1)"}
+{"tipo": "PUB", "data": "1996-07-16", "descricao": "Publicação Original [Diário Oficial da União de 16/07/1996] (p. 13074, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1996-10-01", "nome": "Decreto nº 2.018 de 01/10/1996", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

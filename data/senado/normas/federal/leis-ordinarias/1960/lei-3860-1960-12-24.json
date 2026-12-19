@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1960/lei-3860-1960-12-24",
 "urn": "urn:lex:br:federal:lei:1960-12-24;3860",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "545686",
 "nome": "Lei nº 3.860 de 24/12/1960",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1960-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1960] (p. 16413, col. 1)"}
+{"tipo": "PUB", "data": "1960-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1960] (p. 16413, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1962-11-12", "nome": "Decreto do Conselho de MInistros nº 1.502 de 12/11/1962", "tipo": "Legislação Correlata", "dispositivos": []},

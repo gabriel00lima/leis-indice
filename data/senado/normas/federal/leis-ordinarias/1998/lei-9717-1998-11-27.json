@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1998/lei-9717-1998-11-27",
 "urn": "urn:lex:br:federal:lei:1998-11-27;9717",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551593",
 "nome": "Lei nº 9.717 de 27/11/1998",
 "apelidos": [
@@ -9,7 +9,8 @@
 "Lei Geral da Previdência Pública (1998)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1998-11-28", "descricao": "Publicação Original [Diário Oficial da União de 28/11/1998] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "1998-11-28", "descricao": "Publicação Original [Diário Oficial da União de 28/11/1998] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1999-09-24", "nome": "Medida Provisória nº 1.891-8 de 24/09/1999", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 9", "art": "9", "acao": "alterou"}]},

@@ -1,13 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1965/lei-4900-1965-12-10",
 "urn": "urn:lex:br:federal:lei:1965-12-10;4900",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546756",
 "nome": "Lei nº 4.900 de 10/12/1965",
 "apelidos": [
 "Lei Orçamentária Anual (LOA) (1966)"
 ],
 "publicacoes": [
+{"tipo": "VET", "data": "1966-04-22", "descricao": "Publicação de Veto Rejeitado [Diário Oficial da União de 22/04/1966] (p. 4227, col. 3)"},
 {"tipo": "PUB", "data": "1965-12-16", "descricao": "Publicação Original [Diário Oficial da União de 16/12/1965] (p. 12945, col. 1)"}
 ],
 "alteracoes": [

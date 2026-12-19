@@ -1,14 +1,16 @@
 {
 "id": "federal/leis-ordinarias/1965/lei-4728-1965-07-14",
 "urn": "urn:lex:br:federal:lei:1965-07-14;4728",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546581",
 "nome": "Lei nº 4.728 de 14/07/1965",
 "apelidos": [
 "Lei de Mercados Financeiros e de Capitais (1965)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1965-07-16", "descricao": "Publicação Original [Diário Oficial da União de 16/07/1965] (p. 6697, col. 1)"}
+{"tipo": "RET", "data": "1965-08-16", "descricao": "Retificação [Diário Oficial da União de 16/08/1965] (p. 8170, col. 2)"},
+{"tipo": "PUB", "data": "1965-07-16", "descricao": "Publicação Original [Diário Oficial da União de 16/07/1965] (p. 6697, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1965-11-29", "nome": "Lei nº 4.862 de 29/11/1965", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1965/lei-4862-1965-11-29"},
@@ -65,8 +67,9 @@
 {"data": "2001-08-23", "nome": "Medida Provisória nº 2.160-25 de 23/08/2001", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 66-A", "art": "66-a", "acao": "acrescentou"}]},
 {"data": "2004-08-02", "nome": "Lei nº 10.931 de 02/08/2004", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 66", "art": "66", "acao": "revogou"}, {"dispositivo": "Art. 66-A", "art": "66-a", "acao": "revogou"}, {"dispositivo": "Art. 66-B", "art": "66-b", "acao": "alterou"}], "id": "federal/leis-ordinarias/2004/lei-10931-2004-08-02"},
 {"data": "2017-08-28", "nome": "Lei nº 13.476 de 28/08/2017", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 66-B", "art": "66-b", "acao": "ressalvou"}], "id": "federal/leis-ordinarias/2017/lei-13476-2017-08-28"},
-{"data": "2017-11-13", "nome": "Lei nº 13.506 de 13/11/2017", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2017/lei-13506-2017-11-13"},
+{"data": "2017-08-28", "nome": "Lei nº 13.476 de 28/08/2017", "tipo": "Novo Tratamento Permanente da Matéria", "dispositivos": [{"dispositivo": "Art. 30", "art": "30", "acao": "com novo tratamento da matéria"}], "id": "federal/leis-ordinarias/2017/lei-13476-2017-08-28"},
 {"data": "2017-11-13", "nome": "Lei nº 13.506 de 13/11/2017", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 4, § 6", "art": "4", "acao": "revogou"}], "id": "federal/leis-ordinarias/2017/lei-13506-2017-11-13"},
+{"data": "2017-11-13", "nome": "Lei nº 13.506 de 13/11/2017", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2017/lei-13506-2017-11-13"},
 {"data": "2019-10-01", "nome": "Medida Provisória nº 897 de 01/10/2019", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 30", "art": "30", "acao": "revogou"}]},
 {"data": "2020-04-07", "nome": "Lei nº 13.986 de 07/04/2020", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 30", "art": "30", "acao": "revogou"}], "id": "federal/leis-ordinarias/2020/lei-13986-2020-04-07"},
 {"data": "2021-12-29", "nome": "Lei nº 14.286 de 29/12/2021", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 2, caput, Inciso 6", "art": "2", "acao": "revogou"}, {"dispositivo": "Art. 9", "art": "9", "acao": "revogou"}, {"dispositivo": "Art. 9-A", "art": "9-a", "acao": "acrescentou"}, {"dispositivo": "Art. 22", "art": "22", "acao": "revogou"}, {"dispositivo": "Art. 23", "art": "23", "acao": "revogou"}, {"dispositivo": "Art. 24, caput", "art": "24", "acao": "revogou"}, {"dispositivo": "Art. 24, Parágrafo Único", "art": "24", "acao": "revogou"}, {"dispositivo": "Art. 25, caput", "art": "25", "acao": "revogou"}, {"dispositivo": "Art. 25, caput, Inciso 1", "art": "25", "acao": "revogou"}, {"dispositivo": "Art. 25, caput, Inciso 2", "art": "25", "acao": "revogou"}, {"dispositivo": "Art. 31, § 3", "art": "31", "acao": "revogou"}], "id": "federal/leis-ordinarias/2021/lei-14286-2021-12-29"},

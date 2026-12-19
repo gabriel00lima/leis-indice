@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2013/lei-12844-2013-07-19",
 "urn": "urn:lex:br:federal:lei:2013-07-19;12844",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "591292",
 "nome": "Lei nº 12.844 de 19/07/2013",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2013-07-19", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 19/07/2013] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2013-07-19", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 19/07/2013] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2013-07-19", "nome": "Medida Provisória nº 623 de 19/07/2013", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 8", "art": "8", "acao": "alterou"}]},

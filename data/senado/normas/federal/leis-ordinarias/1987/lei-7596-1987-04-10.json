@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1987/lei-7596-1987-04-10",
 "urn": "urn:lex:br:federal:lei:1987-04-10;7596",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549472",
 "nome": "Lei nº 7.596 de 10/04/1987",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1987-04-13", "descricao": "Publicação Original [Diário Oficial da União de 13/04/1987] (p. 5253, col. 1)"}
+{"tipo": "PUB", "data": "1987-04-13", "descricao": "Publicação Original [Diário Oficial da União de 13/04/1987] (p. 5253, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1987-07-23", "nome": "Decreto nº 94.664 de 23/07/1987", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

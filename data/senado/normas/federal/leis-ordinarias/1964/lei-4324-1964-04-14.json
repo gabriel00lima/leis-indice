@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4324-1964-04-14",
 "urn": "urn:lex:br:federal:lei:1964-04-14;4324",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546173",
 "nome": "Lei nº 4.324 de 14/04/1964",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1964-04-15", "descricao": "Publicação Original [Diário Oficial da União de 15/04/1964] (p. 3369, col. 1)"}
+{"tipo": "PUB", "data": "1964-04-15", "descricao": "Publicação Original [Diário Oficial da União de 15/04/1964] (p. 3369, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1967-04-04", "nome": "Lei nº 5.254 de 04/04/1967", "tipo": "Permanente de Prorrogação de Prazo da Norma no Todo", "dispositivos": [], "id": "federal/leis-ordinarias/1967/lei-5254-1967-04-04"},

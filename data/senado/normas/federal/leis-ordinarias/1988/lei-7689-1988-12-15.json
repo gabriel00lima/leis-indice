@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1988/lei-7689-1988-12-15",
 "urn": "urn:lex:br:federal:lei:1988-12-15;7689",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549565",
 "nome": "Lei nº 7.689 de 15/12/1988",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1988-12-16", "descricao": "Publicação Original [Diário Oficial da União de 16/12/1988] (p. 24541, col. 1)"}
+{"tipo": "PUB", "data": "1988-12-16", "descricao": "Publicação Original [Diário Oficial da União de 16/12/1988] (p. 24541, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1989-06-30", "nome": "Lei nº 7.787 de 30/06/1989", "tipo": "Novo Tratamento Permanente da Matéria", "dispositivos": [], "id": "federal/leis-ordinarias/1989/lei-7787-1989-06-30"},

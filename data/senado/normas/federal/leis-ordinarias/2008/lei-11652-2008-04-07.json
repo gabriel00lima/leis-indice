@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2008/lei-11652-2008-04-07",
 "urn": "urn:lex:br:federal:lei:2008-04-07;11652",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "569491",
 "nome": "Lei nº 11.652 de 07/04/2008",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2008-04-08", "descricao": "Publicação Original [Diário Oficial da União de 08/04/2008] (p. 1, col. 2)"}
+{"tipo": "PUB", "data": "2008-04-08", "descricao": "Publicação Original [Diário Oficial da União de 08/04/2008] (p. 1, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2008-07-04", "nome": "Decreto nº 6.505 de 04/07/2008", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 25", "art": "25", "acao": "regulamentou"}]},

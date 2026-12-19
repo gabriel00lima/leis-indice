@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-complementares/1975/lcp-24-1975-01-07",
 "urn": "urn:lex:br:federal:lei.complementar:1975-01-07;24",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "540729",
 "nome": "Lei Complementar nº 24 de 07/01/1975",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1975-01-09", "descricao": "Publicação Original [Diário Oficial da União de 09/01/1975] (p. 345, col. 1)"}
+{"tipo": "PUB", "data": "1975-01-09", "descricao": "Publicação Original [Diário Oficial da União de 09/01/1975] (p. 345, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1975-02-25", "nome": "Decreto nº 75.408 de 25/02/1975", "tipo": "Legislação Correlata", "dispositivos": []},

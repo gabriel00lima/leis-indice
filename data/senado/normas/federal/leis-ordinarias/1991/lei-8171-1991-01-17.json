@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1991/lei-8171-1991-01-17",
 "urn": "urn:lex:br:federal:lei:1991-01-17;8171",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550047",
 "nome": "Lei nº 8.171 de 17/01/1991",
 "apelidos": [
@@ -9,8 +9,9 @@
 "Lei da Política de Defesa Agropecuária (1991)"
 ],
 "publicacoes": [
+{"tipo": "RET", "data": "1991-03-12", "descricao": "Retificação [Diário Oficial da União de 12/03/1991] (p. 4477, col. 1)"},
 {"tipo": "PUB", "data": "1991-01-18", "descricao": "Publicação Original [Diário Oficial da União de 18/01/1991] (p. 1330, col. 1)"},
-{"tipo": "RET", "data": "1991-03-12", "descricao": "Retificação [Diário Oficial da União de 12/03/1991] (p. 4477, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1991-07-10", "nome": "Decreto nº 175 de 10/07/1991", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

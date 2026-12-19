@@ -1,15 +1,16 @@
 {
 "id": "federal/leis-ordinarias/1997/lei-9503-1997-09-23",
 "urn": "urn:lex:br:federal:lei:1997-09-23;9503",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551379",
 "nome": "Lei nº 9.503 de 23/09/1997",
 "apelidos": [
 "Código de Trânsito Brasileiro (1997) (CTB)"
 ],
 "publicacoes": [
+{"tipo": "RET", "data": "1997-09-25", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 25/09/1997] (p. 21353, col. 2)"},
 {"tipo": "PUB", "data": "1997-09-24", "descricao": "Publicação Original [Diário Oficial da União de 24/09/1997] (p. 21201, col. 1)"},
-{"tipo": "RET", "data": "1997-09-25", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 25/09/1997] (p. 21353, col. 2)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1998-01-21", "nome": "Lei nº 9.602 de 21/01/1998", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 10, caput, Item 22", "art": "10", "acao": "alterou"}, {"dispositivo": "Art. 14, caput, Item 11", "art": "14", "acao": "alterou"}, {"dispositivo": "Art. 108, § 1", "art": "108", "acao": "alterou"}, {"dispositivo": "Art. 111, caput, Item 3", "art": "111", "acao": "alterou"}, {"dispositivo": "Art. 147, § 1", "art": "147", "acao": "alterou"}, {"dispositivo": "Art. 147, § 2", "art": "147", "acao": "alterou"}, {"dispositivo": "Art. 147, § 3", "art": "147", "acao": "alterou"}, {"dispositivo": "Art. 147, § 4", "art": "147", "acao": "alterou"}, {"dispositivo": "Art. 148, § 5", "art": "148", "acao": "alterou"}, {"dispositivo": "Art. 155, § 1", "art": "155", "acao": "alterou"}, {"dispositivo": "Art. 159, § 10", "art": "159", "acao": "alterou"}, {"dispositivo": "Art. 159, § 11", "art": "159", "acao": "alterou"}, {"dispositivo": "Art. 269, caput, Item 11", "art": "269", "acao": "alterou"}, {"dispositivo": "Art. 281, caput, Item 2", "art": "281", "acao": "alterou"}, {"dispositivo": "Art. 282, § 4", "art": "282", "acao": "alterou"}, {"dispositivo": "Art. 282, § 5", "art": "282", "acao": "alterou"}], "id": "federal/leis-ordinarias/1998/lei-9602-1998-01-21"},
@@ -85,8 +86,8 @@
 ],
 "controle": [
 {"data": "2018-09-20", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 4.613 de 20/09/2018", "tipo": "Constitucionalidade", "dispositivos": [{"dispositivo": "Art. 77-A", "art": "77-a", "efeito": "constitucional", "texto": "Dispositivo Declarado Constitucional"}, {"dispositivo": "Art. 77-B", "art": "77-b", "efeito": "constitucional", "texto": "Dispositivo Declarado Constitucional"}, {"dispositivo": "Art. 77-C", "art": "77-c", "efeito": "constitucional", "texto": "Dispositivo Declarado Constitucional"}, {"dispositivo": "Art. 77-D", "art": "77-d", "efeito": "constitucional", "texto": "Dispositivo Declarado Constitucional"}, {"dispositivo": "Art. 77-E", "art": "77-e", "efeito": "constitucional", "texto": "Dispositivo Declarado Constitucional"}], "decisao": {"classe": "ADI", "numero": "4613"}},
-{"data": "2019-04-10", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 2.998 de 10/04/2019", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 161, caput", "art": "161", "efeito": "inconstitucional", "texto": "Declaração de Inconstitucionalidade de Parte do Texto"}, {"dispositivo": "Art. 161, Parágrafo Único", "art": "161", "efeito": "inconstitucional", "texto": "Declaração de Inconstitucionalidade"}], "decisao": {"classe": "ADI", "numero": "2998"}},
 {"data": "2019-04-10", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 2.998 de 10/04/2019", "tipo": "Constitucionalidade", "dispositivos": [{"dispositivo": "Art. 124, caput, Inciso 8", "art": "124", "efeito": "constitucional", "texto": "Dispositivo Declarado Constitucional"}, {"dispositivo": "Art. 128, caput", "art": "128", "efeito": "constitucional", "texto": "Dispositivo Declarado Constitucional"}, {"dispositivo": "Art. 131, § 2", "art": "131", "efeito": "constitucional", "texto": "Dispositivo Declarado Constitucional"}], "decisao": {"classe": "ADI", "numero": "2998"}},
+{"data": "2019-04-10", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 2.998 de 10/04/2019", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 161, caput", "art": "161", "efeito": "inconstitucional", "texto": "Declaração de Inconstitucionalidade de Parte do Texto"}, {"dispositivo": "Art. 161, Parágrafo Único", "art": "161", "efeito": "inconstitucional", "texto": "Declaração de Inconstitucionalidade"}], "decisao": {"classe": "ADI", "numero": "2998"}},
 {"data": "2020-05-28", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 3.951 de 28/05/2020", "tipo": "Constitucionalidade", "dispositivos": [{"dispositivo": "Art. 218, caput, Inciso 3", "art": "218", "efeito": "constitucional", "texto": "Dispositivo com Parte de Texto Declarado Constitucional"}], "decisao": {"classe": "ADI", "numero": "3951"}},
 {"data": "2020-06-26", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 4.212 de 26/06/2020", "tipo": "Constitucionalidade", "dispositivos": [{"dispositivo": "Art. 107, caput", "art": "107", "efeito": "constitucional", "texto": "Dispositivo Declarado Constitucional"}], "decisao": {"classe": "ADI", "numero": "4212"}},
 {"data": "2020-10-09", "nome": "Acórdão da Ação Declaratória de Constitucionalidade nº 35 de 09/10/2020", "tipo": "Constitucionalidade", "dispositivos": [{"dispositivo": "Art. 305", "art": "305", "efeito": "constitucional", "texto": "Dispositivo Declarado Constitucional"}], "decisao": {"classe": "ADC", "numero": "35"}},

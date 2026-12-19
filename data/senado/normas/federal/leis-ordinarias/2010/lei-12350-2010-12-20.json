@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2010/lei-12350-2010-12-20",
 "urn": "urn:lex:br:federal:lei:2010-12-20;12350",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "585347",
 "nome": "Lei nº 12.350 de 20/12/2010",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2010-12-21", "descricao": "Publicação Original [Diário Oficial da União de 21/12/2010] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2010-12-21", "descricao": "Publicação Original [Diário Oficial da União de 21/12/2010] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2010-12-30", "nome": "Medida Provisória nº 517 de 30/12/2010", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 56-A", "art": "56-a", "acao": "acrescentou"}, {"dispositivo": "Art. 56-B", "art": "56-b", "acao": "acrescentou"}]},

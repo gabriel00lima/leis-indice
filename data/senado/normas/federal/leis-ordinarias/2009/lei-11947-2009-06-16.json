@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2009/lei-11947-2009-06-16",
 "urn": "urn:lex:br:federal:lei:2009-06-16;11947",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "580170",
 "nome": "Lei nº 11.947 de 16/06/2009",
 "apelidos": [
 "Lei da Alimentação Escolar (2009)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2009-06-17", "descricao": "Publicação Original [Diário Oficial da União de 17/06/2009] (p. 2, col. 2)"}
+{"tipo": "PUB", "data": "2009-06-17", "descricao": "Publicação Original [Diário Oficial da União de 17/06/2009] (p. 2, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2011-06-27", "nome": "Decreto nº 7.507 de 27/06/2011", "tipo": "Legislação Correlata", "dispositivos": []},

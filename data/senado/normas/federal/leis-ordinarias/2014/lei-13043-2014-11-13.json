@@ -1,13 +1,14 @@
 {
 "id": "federal/leis-ordinarias/2014/lei-13043-2014-11-13",
 "urn": "urn:lex:br:federal:lei:2014-11-13;13043",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "584854",
 "nome": "Lei nº 13.043 de 13/11/2014",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "2014-11-14", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União - Edição Extra de 14/11/2014] (p. 1, col. 1)"},
 {"tipo": "PUB", "data": "2014-11-14", "descricao": "Publicação Original [Diário Oficial da União de 14/11/2014] (p. 3, col. 1)"},
-{"tipo": "REP", "data": "2014-11-14", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União - Edição Extra de 14/11/2014] (p. 1, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2015-01-19", "nome": "Lei nº 13.097 de 19/01/2015", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 33, § 1", "art": "33", "acao": "correlato"}], "id": "federal/leis-ordinarias/2015/lei-13097-2015-01-19"},

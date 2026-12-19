@@ -1,14 +1,17 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4504-1964-11-30",
 "urn": "urn:lex:br:federal:lei:1964-11-30;4504",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "546356",
 "nome": "Lei nº 4.504 de 30/11/1964",
 "apelidos": [
 "Estatuto da Terra (1964)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1964-11-30", "descricao": "Publicação Original [Diário Oficial da União - Suplemento de 30/11/1964] (p. 49, col. 3)"}
+{"tipo": "RET", "data": "1964-12-17", "descricao": "Retificação [Diário Oficial da União de 17/12/1964] (p. 11560, col. 4)"},
+{"tipo": "RET", "data": "1965-04-06", "descricao": "Retificação [Diário Oficial da União de 06/04/1965] (p. 3449, col. 2)"},
+{"tipo": "PUB", "data": "1964-11-30", "descricao": "Publicação Original [Diário Oficial da União - Suplemento de 30/11/1964] (p. 49, col. 3)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1964-12-24", "nome": "Decreto nº 55.286 de 24/12/1964", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 103", "art": "103", "acao": "regulamentou"}, {"dispositivo": "Art. 113", "art": "113", "acao": "regulamentou"}, {"dispositivo": "Art. 114", "art": "114", "acao": "regulamentou"}, {"dispositivo": "Art. 115", "art": "115", "acao": "regulamentou"}, {"dispositivo": "Art. 121", "art": "121", "acao": "regulamentou"}, {"dispositivo": "Art. 122", "art": "122", "acao": "regulamentou"}]},

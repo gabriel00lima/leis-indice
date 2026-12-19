@@ -1,21 +1,22 @@
 {
 "id": "federal/leis-ordinarias/2010/lei-12249-2010-06-11",
 "urn": "urn:lex:br:federal:lei:2010-06-11;12249",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "575891",
 "nome": "Lei nº 12.249 de 11/06/2010",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (007 - Anexo VII) [Diário Oficial da União de 14/06/2010] (p. 15, col. 2)"},
+{"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (009 - Anexo IX) [Diário Oficial da União de 14/06/2010] (p. 15, col. 2)"},
 {"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (008 - Anexo VIII) [Diário Oficial da União de 14/06/2010] (p. 15, col. 2)"},
-{"tipo": "PUB", "data": "2010-06-14", "descricao": "Publicação Original [Diário Oficial da União de 14/06/2010] (p. 1, col. 2)"},
+{"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (007 - Anexo VII) [Diário Oficial da União de 14/06/2010] (p. 15, col. 2)"},
+{"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (006 - Anexo VI) [Diário Oficial da União de 14/06/2010] (p. 15, col. 2)"},
+{"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (005 - Anexo V) [Diário Oficial da União de 14/06/2010] (p. 15, col. 2)"},
 {"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (004 - Anexo IV) [Diário Oficial da União de 14/06/2010] (p. 15, col. 2)"},
-{"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (001 - Anexo I) [Diário Oficial da União de 14/06/2010] (p. 12, col. 1)"},
 {"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (003 - Anexo III) [Diário Oficial da União de 14/06/2010] (p. 15, col. 1)"},
 {"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (002 - Anexo II) [Diário Oficial da União de 14/06/2010] (p. 12, col. 2)"},
-{"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (009 - Anexo IX) [Diário Oficial da União de 14/06/2010] (p. 15, col. 2)"},
-{"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (005 - Anexo V) [Diário Oficial da União de 14/06/2010] (p. 15, col. 2)"},
-{"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (006 - Anexo VI) [Diário Oficial da União de 14/06/2010] (p. 15, col. 2)"}
+{"tipo": "ANX", "data": "2010-06-14", "descricao": "Publicação Original de Anexo (001 - Anexo I) [Diário Oficial da União de 14/06/2010] (p. 12, col. 1)"},
+{"tipo": "PUB", "data": "2010-06-14", "descricao": "Publicação Original [Diário Oficial da União de 14/06/2010] (p. 1, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2010-07-26", "nome": "Decreto nº 7.243 de 26/07/2010", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 6", "art": "6", "acao": "regulamentou"}, {"dispositivo": "Art. 7", "art": "7", "acao": "regulamentou"}, {"dispositivo": "Art. 8", "art": "8", "acao": "regulamentou"}, {"dispositivo": "Art. 9", "art": "9", "acao": "regulamentou"}, {"dispositivo": "Art. 10", "art": "10", "acao": "regulamentou"}, {"dispositivo": "Art. 11", "art": "11", "acao": "regulamentou"}, {"dispositivo": "Art. 12", "art": "12", "acao": "regulamentou"}, {"dispositivo": "Art. 13", "art": "13", "acao": "regulamentou"}, {"dispositivo": "Art. 14", "art": "14", "acao": "regulamentou"}]},

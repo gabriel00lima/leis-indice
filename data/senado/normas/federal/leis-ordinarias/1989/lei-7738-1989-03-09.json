@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1989/lei-7738-1989-03-09",
 "urn": "urn:lex:br:federal:lei:1989-03-09;7738",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "549614",
 "nome": "Lei nº 7.738 de 09/03/1989",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1989-03-10", "descricao": "Publicação Original [Diário Oficial da União de 10/03/1989] (p. 3737, col. 1)"}
+{"tipo": "PUB", "data": "1989-03-10", "descricao": "Publicação Original [Diário Oficial da União de 10/03/1989] (p. 3737, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1989-03-30", "nome": "Medida Provisória nº 44 de 30/03/1989", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 10", "art": "10", "acao": "alterou"}]},

@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1972/lei-5859-1972-12-11",
 "urn": "urn:lex:br:federal:lei:1972-12-11;5859",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "547735",
 "nome": "Lei nº 5.859 de 11/12/1972",
 "apelidos": [
 "Lei do Empregado Doméstico (1972)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1972-12-12", "descricao": "Publicação Original [Diário Oficial da União de 12/12/1972] (p. 11065, col. 1)"}
+{"tipo": "PUB", "data": "1972-12-12", "descricao": "Publicação Original [Diário Oficial da União de 12/12/1972] (p. 11065, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1973-03-09", "nome": "Decreto nº 71.885 de 09/03/1973", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

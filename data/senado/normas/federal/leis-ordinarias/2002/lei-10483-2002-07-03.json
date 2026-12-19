@@ -1,13 +1,14 @@
 {
 "id": "federal/leis-ordinarias/2002/lei-10483-2002-07-03",
 "urn": "urn:lex:br:federal:lei:2002-07-03;10483",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "552359",
 "nome": "Lei nº 10.483 de 03/07/2002",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "2002-07-16", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 16/07/2002] (p. 1, col. 1)"},
 {"tipo": "PUB", "data": "2002-07-04", "descricao": "Publicação Original [Diário Oficial da União de 04/07/2002] (p. 1, col. 3)"},
-{"tipo": "RET", "data": "2002-07-16", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 16/07/2002] (p. 1, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2004-12-29", "nome": "Medida Provisória nº 231 de 29/12/2004", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 17", "art": "17", "acao": "revogou"}]},

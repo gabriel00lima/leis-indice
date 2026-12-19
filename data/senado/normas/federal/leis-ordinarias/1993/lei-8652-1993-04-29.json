@@ -1,13 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1993/lei-8652-1993-04-29",
 "urn": "urn:lex:br:federal:lei:1993-04-29;8652",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "550528",
 "nome": "Lei nº 8.652 de 29/04/1993",
 "apelidos": [
 "Lei Orçamentária Anual (LOA) (1993)"
 ],
 "publicacoes": [
+{"tipo": "RET", "data": "1993-09-28", "descricao": "Retificação [Diário Oficial da União de 28/09/1993] (p. 14477, col. 1)"},
+{"tipo": "RET", "data": "1993-12-24", "descricao": "Retificação [Diário Oficial da União de 24/12/1993] (p. 20516, col. 2)"},
 {"tipo": "PUB", "data": "1993-04-30", "descricao": "Publicação Original [Diário Oficial da União de 30/04/1993] (p. 5713, col. 1)"}
 ],
 "alteracoes": [

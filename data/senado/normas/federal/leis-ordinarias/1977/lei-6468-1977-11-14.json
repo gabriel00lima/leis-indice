@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1977/lei-6468-1977-11-14",
 "urn": "urn:lex:br:federal:lei:1977-11-14;6468",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "548344",
 "nome": "Lei nº 6.468 de 14/11/1977",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1977-11-16", "descricao": "Publicação Original [Diário Oficial da União de 16/11/1977] (p. 15458, col. 2)"}
+{"tipo": "PUB", "data": "1977-11-16", "descricao": "Publicação Original [Diário Oficial da União de 16/11/1977] (p. 15458, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1978-12-18", "nome": "Decreto-Lei nº 1.647 de 18/12/1978", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 2", "art": "2", "acao": "alterou"}, {"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 7", "art": "7", "acao": "alterou"}, {"dispositivo": "Art. 8", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 10", "art": "10", "acao": "alterou"}], "id": "federal/decretos-lei/1978/del-1647-1978-12-18"},

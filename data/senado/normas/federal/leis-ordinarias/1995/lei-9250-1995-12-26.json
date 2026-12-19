@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1995/lei-9250-1995-12-26",
 "urn": "urn:lex:br:federal:lei:1995-12-26;9250",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-19",
 "codigo": "551126",
 "nome": "Lei nº 9.250 de 26/12/1995",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1995-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1995] (p. 22304, col. 2)"}
+{"tipo": "PUB", "data": "1995-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1995] (p. 22304, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1996-12-19", "nome": "Medida Provisória nº 1.559 de 19/12/1996", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 10, § 3", "art": "10", "acao": "alterou"}]},
