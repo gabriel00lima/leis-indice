@@ -1,14 +1,16 @@
 {
 "id": "federal/leis-ordinarias/1991/lei-8159-1991-01-08",
 "urn": "urn:lex:br:federal:lei:1991-01-08;8159",
-"consultado_em": "2026-11-05",
+"consultado_em": "2026-12-20",
 "codigo": "550035",
 "nome": "Lei nº 8.159 de 08/01/1991",
 "apelidos": [
 "Lei dos Arquivos (1991)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1991-01-09", "descricao": "Publicação Original [Diário Oficial da União de 09/01/1991] (p. 455, col. 1)"}
+{"tipo": "RET", "data": "1991-01-28", "descricao": "Retificação [Diário Oficial da União de 28/01/1991] (p. 1921, col. 1)"},
+{"tipo": "PUB", "data": "1991-01-09", "descricao": "Publicação Original [Diário Oficial da União de 09/01/1991] (p. 455, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1994-06-29", "nome": "Decreto nº 1.173 de 29/06/1994", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 26", "art": "26", "acao": "regulamentou"}]},

@@ -1,12 +1,14 @@
 {
 "id": "federal/decretos-lei/1979/del-1738-1979-12-21",
 "urn": "urn:lex:br:federal:decreto.lei:1979-12-21;1738",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "526086",
 "nome": "Decreto-Lei nº 1.738 de 21/12/1979",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1979-12-24", "descricao": "Publicação Original [Diário Oficial da União de 24/12/1979] (p. 19705, col. 1)"}
+{"tipo": "REP", "data": "1979-12-28", "descricao": "Republicação Integral [Diário Oficial da União de 28/12/1979] (p. 19990, col. 1)"},
+{"tipo": "PUB", "data": "1979-12-24", "descricao": "Publicação Original [Diário Oficial da União de 24/12/1979] (p. 19705, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1980-05-26", "nome": "Lei nº 6.785 de 26/05/1980", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1980/lei-6785-1980-05-26"},

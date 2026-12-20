@@ -1,12 +1,14 @@
 {
 "id": "federal/decretos-lei/1969/del-857-1969-09-11",
 "urn": "urn:lex:br:federal:decreto.lei:1969-09-11;857",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "524339",
 "nome": "Decreto-Lei nº 857 de 11/09/1969",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1969-09-12", "descricao": "Publicação Original [Diário Oficial da União de 12/09/1969] (p. 7729, col. 4)"}
+{"tipo": "RET", "data": "1969-09-30", "descricao": "Retificação [Diário Oficial da União de 30/09/1969] (p. 8218, col. 4)"},
+{"tipo": "PUB", "data": "1969-09-12", "descricao": "Publicação Original [Diário Oficial da União de 12/09/1969] (p. 7729, col. 4)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1994-06-30", "nome": "Medida Provisória nº 542 de 30/06/1994", "tipo": "Legislação Correlata", "dispositivos": []},

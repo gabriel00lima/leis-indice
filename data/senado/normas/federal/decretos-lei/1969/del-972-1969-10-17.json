@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1969/del-972-1969-10-17",
 "urn": "urn:lex:br:federal:decreto.lei:1969-10-17;972",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "524569",
 "nome": "Decreto-Lei nº 972 de 17/10/1969",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1969-10-21", "descricao": "Publicação Original [Diário Oficial da União de 21/10/1969] (p. 8931, col. 1)"}
+{"tipo": "PUB", "data": "1969-10-21", "descricao": "Publicação Original [Diário Oficial da União de 21/10/1969] (p. 8931, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1969-12-19", "nome": "Decreto nº 65.912 de 19/12/1969", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

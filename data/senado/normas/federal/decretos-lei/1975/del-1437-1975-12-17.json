@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1975/del-1437-1975-12-17",
 "urn": "urn:lex:br:federal:decreto.lei:1975-12-17;1437",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "525496",
 "nome": "Decreto-Lei nº 1.437 de 17/12/1975",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1975-12-18", "descricao": "Publicação Original [Diário Oficial da União de 18/12/1975] (p. 16807, col. 3)"}
+{"tipo": "PUB", "data": "1975-12-18", "descricao": "Publicação Original [Diário Oficial da União de 18/12/1975] (p. 16807, col. 3)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1976-04-19", "nome": "Decreto Legislativo nº 12 de 19/04/1976", "tipo": "Aprovação de Texto", "dispositivos": []},
@@ -26,7 +27,8 @@
 {"data": "1997-12-10", "nome": "Lei nº 9.532 de 10/12/1997", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 6", "art": "6", "acao": "alterou"}], "id": "federal/leis-ordinarias/1997/lei-9532-1997-12-10"},
 {"data": "2014-06-18", "nome": "Lei nº 12.995 de 18/06/2014", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "vigência determinada"}, {"dispositivo": "Art. 7", "art": "7", "acao": "vigência determinada"}], "id": "federal/leis-ordinarias/2014/lei-12995-2014-06-18"},
 {"data": "2016-12-29", "nome": "Medida Provisória nº 765 de 29/12/2016", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 6, Parágrafo Único, Alínea c", "art": "6", "acao": "acrescentou"}, {"dispositivo": "Art. 6-A, caput", "art": "6-a", "acao": "acrescentou"}, {"dispositivo": "Art. 6-A, caput, Inciso 1", "art": "6-a", "acao": "acrescentou"}, {"dispositivo": "Art. 6-A, caput, Inciso 2", "art": "6-a", "acao": "acrescentou"}]},
-{"data": "2017-07-10", "nome": "Lei nº 13.464 de 10/07/2017", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 6, Parágrafo Único, Alínea c", "art": "6", "acao": "acrescentou"}, {"dispositivo": "Art. 6-A, caput", "art": "6-a", "acao": "acrescentou"}, {"dispositivo": "Art. 6-A, caput, Inciso 1", "art": "6-a", "acao": "acrescentou"}, {"dispositivo": "Art. 6-A, caput, Inciso 2", "art": "6-a", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2017/lei-13464-2017-07-10"}
+{"data": "2017-07-10", "nome": "Lei nº 13.464 de 10/07/2017", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 6, Parágrafo Único, Alínea c", "art": "6", "acao": "acrescentou"}, {"dispositivo": "Art. 6-A, caput", "art": "6-a", "acao": "acrescentou"}, {"dispositivo": "Art. 6-A, caput, Inciso 1", "art": "6-a", "acao": "acrescentou"}, {"dispositivo": "Art. 6-A, caput, Inciso 2", "art": "6-a", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2017/lei-13464-2017-07-10"},
+{"data": "2026-12-02", "nome": "Lei nº 15.563 de 02/12/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 6, Parágrafo Único, Alínea d", "art": "6", "acao": "vetado"}]}
 ],
 "controle": []
 }

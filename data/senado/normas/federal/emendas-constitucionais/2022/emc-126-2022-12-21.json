@@ -1,7 +1,7 @@
 {
 "id": "federal/emendas-constitucionais/2022/emc-126-2022-12-21",
 "urn": "urn:lex:br:federal:emenda.constitucional:2022-12-21;126",
-"consultado_em": "2026-11-05",
+"consultado_em": "2026-12-20",
 "codigo": "36621395",
 "nome": "Emenda Constitucional nº 126 de 21/12/2022",
 "apelidos": [
@@ -11,7 +11,8 @@
 {"tipo": "PUB", "data": "2022-12-22", "descricao": "Publicação Original [Diário Oficial da União de 22/12/2022] (p. 18, col. 1)"}
 ],
 "alteracoes": [
-{"data": "2023-08-30", "nome": "Lei Complementar nº 200 de 30/08/2023", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 6, caput", "art": "6", "acao": "correlato"}], "id": "federal/leis-complementares/2023/lcp-200-2023-08-30"}
+{"data": "2023-08-30", "nome": "Lei Complementar nº 200 de 30/08/2023", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 6, caput", "art": "6", "acao": "correlato"}], "id": "federal/leis-complementares/2023/lcp-200-2023-08-30"},
+{"data": "2026-12-11", "nome": "Emenda Constitucional nº 143 de 11/12/2026", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 6", "art": "6", "acao": "correlato"}]}
 ],
 "controle": []
 }

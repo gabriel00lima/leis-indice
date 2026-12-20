@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1986/del-2288-1986-07-23",
 "urn": "urn:lex:br:federal:decreto.lei:1986-07-23;2288",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "527189",
 "nome": "Decreto-Lei nº 2.288 de 23/07/1986",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1986-07-24", "descricao": "Publicação Original [Diário Oficial da União de 24/07/1986] (p. 10965, col. 1)"}
+{"tipo": "PUB", "data": "1986-07-24", "descricao": "Publicação Original [Diário Oficial da União de 24/07/1986] (p. 10965, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1986-11-06", "nome": "Decreto nº 93.538 de 06/11/1986", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

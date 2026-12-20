@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1946/del-9258-1946-05-14",
 "urn": "urn:lex:br:federal:decreto.lei:1946-05-14;9258",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "534296",
 "nome": "Decreto-Lei nº 9.258 de 14/05/1946",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1946-05-16", "descricao": "Publicação Original [Diário Oficial da União de 16/05/1946] (p. 7223, col. 1)"}
+{"tipo": "PUB", "data": "1946-05-16", "descricao": "Publicação Original [Diário Oficial da União de 16/05/1946] (p. 7223, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1946-06-20", "nome": "Decreto-Lei nº 9.386 de 20/06/1946", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/decretos-lei/1946/del-9386-1946-06-20"},

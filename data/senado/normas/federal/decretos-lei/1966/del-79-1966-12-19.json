@@ -1,12 +1,14 @@
 {
 "id": "federal/decretos-lei/1966/del-79-1966-12-19",
 "urn": "urn:lex:br:federal:decreto.lei:1966-12-19;79",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "522799",
 "nome": "Decreto-Lei nº 79 de 19/12/1966",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1966-12-21", "descricao": "Publicação Original [Diário Oficial da União de 21/12/1966] (p. 14731, col. 1)"}
+{"tipo": "RET", "data": "1966-12-27", "descricao": "Retificação [Diário Oficial da União de 27/12/1966] (p. 14903, col. 3)"},
+{"tipo": "PUB", "data": "1966-12-21", "descricao": "Publicação Original [Diário Oficial da União de 21/12/1966] (p. 14731, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1967-01-31", "nome": "Decreto-Lei nº 124 de 31/01/1967", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 22", "art": "22", "acao": "alterou"}], "id": "federal/decretos-lei/1967/del-124-1967-01-31"},

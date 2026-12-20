@@ -1,14 +1,15 @@
 {
 "id": "federal/decretos-lei/1969/del-911-1969-10-01",
 "urn": "urn:lex:br:federal:decreto.lei:1969-10-01;911",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "524447",
 "nome": "Decreto-Lei nº 911 de 01/10/1969",
 "apelidos": [
 "Lei de Alienação Fiduciária (1969)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1969-10-03", "descricao": "Publicação Original [Diário Oficial da União de 03/10/1969] (p. 8361, col. 1)"}
+{"tipo": "PUB", "data": "1969-10-03", "descricao": "Publicação Original [Diário Oficial da União de 03/10/1969] (p. 8361, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1973-12-27", "nome": "Lei nº 6.014 de 27/12/1973", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1973/lei-6014-1973-12-27"},

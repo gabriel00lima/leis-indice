@@ -1,12 +1,14 @@
 {
 "id": "federal/decretos-lei/1969/del-509-1969-03-20",
 "urn": "urn:lex:br:federal:decreto.lei:1969-03-20;509",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "523654",
 "nome": "Decreto-Lei nº 509 de 20/03/1969",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1969-03-21", "descricao": "Publicação Original [Diário Oficial da União de 21/03/1969] (p. 2441, col. 1)"}
+{"tipo": "RET", "data": "1969-03-25", "descricao": "Retificação [Diário Oficial da União de 25/03/1969] (p. 2556, col. 2)"},
+{"tipo": "PUB", "data": "1969-03-21", "descricao": "Publicação Original [Diário Oficial da União de 21/03/1969] (p. 2441, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1969-04-17", "nome": "Decreto-Lei nº 538 de 17/04/1969", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/decretos-lei/1969/del-538-1969-04-17"},

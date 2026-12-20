@@ -1,13 +1,14 @@
 {
 "id": "federal/decretos-lei/1988/del-2432-1988-05-17",
 "urn": "urn:lex:br:federal:decreto.lei:1988-05-17;2432",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "527477",
 "nome": "Decreto-Lei nº 2.432 de 17/05/1988",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1988-05-24", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 24/05/1988] (p. 9193, col. 1)"},
 {"tipo": "PUB", "data": "1988-05-18", "descricao": "Publicação Original [Diário Oficial da União de 18/05/1988] (p. 8634, col. 2)"},
-{"tipo": "RET", "data": "1988-05-24", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 24/05/1988] (p. 9193, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1990-03-08", "nome": "Medida Provisória nº 144 de 08/03/1990", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 7", "art": "7", "acao": "alterou"}, {"dispositivo": "Art. 8", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 9", "art": "9", "acao": "alterou"}]},

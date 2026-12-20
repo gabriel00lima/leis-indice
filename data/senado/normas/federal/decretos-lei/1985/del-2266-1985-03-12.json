@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1985/del-2266-1985-03-12",
 "urn": "urn:lex:br:federal:decreto.lei:1985-03-12;2266",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "527145",
 "nome": "Decreto-Lei nº 2.266 de 12/03/1985",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1985-03-13", "descricao": "Publicação Original [Diário Oficial da União de 13/03/1985] (p. 4279, col. 1)"}
+{"tipo": "PUB", "data": "1985-03-13", "descricao": "Publicação Original [Diário Oficial da União de 13/03/1985] (p. 4279, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1985-12-17", "nome": "Lei nº 7.425 de 17/12/1985", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1985/lei-7425-1985-12-17"},

@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1971/del-1191-1971-10-27",
 "urn": "urn:lex:br:federal:decreto.lei:1971-10-27;1191",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "525003",
 "nome": "Decreto-Lei nº 1.191 de 27/10/1971",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1981-11-05", "descricao": "Retificação [Diário Oficial da União de 05/11/1981] (p. 8916, col. 3)"},
 {"tipo": "PUB", "data": "1971-10-27", "descricao": "Publicação Original [Diário Oficial da União de 27/10/1971] (p. 8683, col. 1)"}
 ],
 "alteracoes": [

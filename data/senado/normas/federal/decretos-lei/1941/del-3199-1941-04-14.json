@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1941/del-3199-1941-04-14",
 "urn": "urn:lex:br:federal:decreto.lei:1941-04-14;3199",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "528286",
 "nome": "Decreto-Lei nº 3.199 de 14/04/1941",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1941-04-18", "descricao": "Retificação [Diário Oficial da União de 18/04/1941] (p. 1, col. 1)"},
 {"tipo": "PUB", "data": "1941-04-16", "descricao": "Publicação Original [Diário Oficial da União de 16/04/1941] (p. 7453, col. 1)"}
 ],
 "alteracoes": [

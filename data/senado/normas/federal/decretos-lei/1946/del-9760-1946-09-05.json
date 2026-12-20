@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1946/del-9760-1946-09-05",
 "urn": "urn:lex:br:federal:decreto.lei:1946-09-05;9760",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "534800",
 "nome": "Decreto-Lei nº 9.760 de 05/09/1946",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1946-09-06", "descricao": "Publicação Original [Diário Oficial da União de 06/09/1946] (p. 12500, col. 4)"}
+{"tipo": "PUB", "data": "1946-09-06", "descricao": "Publicação Original [Diário Oficial da União de 06/09/1946] (p. 12500, col. 4)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1948-02-03", "nome": "Lei nº 225 de 03/02/1948", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 81, § 4", "art": "81", "acao": "alterou"}, {"dispositivo": "Art. 82", "art": "82", "acao": "alterou"}, {"dispositivo": "Art. 84", "art": "84", "acao": "alterou"}, {"dispositivo": "Art. 104", "art": "104", "acao": "alterou"}], "id": "federal/leis-ordinarias/1948/lei-225-1948-02-03"},

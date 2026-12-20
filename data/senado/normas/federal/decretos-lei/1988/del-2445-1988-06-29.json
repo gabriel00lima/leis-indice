@@ -1,13 +1,14 @@
 {
 "id": "federal/decretos-lei/1988/del-2445-1988-06-29",
 "urn": "urn:lex:br:federal:decreto.lei:1988-06-29;2445",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "527503",
 "nome": "Decreto-Lei nº 2.445 de 29/06/1988",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1988-07-22", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 22/07/1988] (p. 13763, col. 1)"},
 {"tipo": "PUB", "data": "1988-06-30", "descricao": "Publicação Original [Diário Oficial da União de 30/06/1988] (p. 12005, col. 1)"},
-{"tipo": "REP", "data": "1988-07-22", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 22/07/1988] (p. 13763, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1988-07-21", "nome": "Decreto-Lei nº 2.449 de 21/07/1988", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 5", "art": "5", "acao": "alterou"}, {"dispositivo": "Art. 7", "art": "7", "acao": "alterou"}, {"dispositivo": "Art. 8", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 9", "art": "9", "acao": "alterou"}, {"dispositivo": "Art. 10", "art": "10", "acao": "alterou"}, {"dispositivo": "Art. 11, Parágrafo Único", "art": "11", "acao": "acrescentou"}], "id": "federal/decretos-lei/1988/del-2449-1988-07-21"},

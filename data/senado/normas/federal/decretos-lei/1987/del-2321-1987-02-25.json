@@ -1,12 +1,14 @@
 {
 "id": "federal/decretos-lei/1987/del-2321-1987-02-25",
 "urn": "urn:lex:br:federal:decreto.lei:1987-02-25;2321",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "527255",
 "nome": "Decreto-Lei nº 2.321 de 25/02/1987",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1987-02-26", "descricao": "Publicação Original [Diário Oficial da União de 26/02/1987] (p. 2797, col. 1)"}
+{"tipo": "REP", "data": "1987-04-27", "descricao": "Republicação Integral [Diário Oficial da União de 27/04/1987] (p. 5917, col. 2)"},
+{"tipo": "PUB", "data": "1987-02-26", "descricao": "Publicação Original [Diário Oficial da União de 26/02/1987] (p. 2797, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1987-04-24", "nome": "Decreto-Lei nº 2.327 de 24/04/1987", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 11", "art": "11", "acao": "alterou"}, {"dispositivo": "Art. 14, § 3", "art": "14", "acao": "alterou"}], "id": "federal/decretos-lei/1987/del-2327-1987-04-24"},

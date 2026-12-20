@@ -1,7 +1,7 @@
 {
 "id": "federal/decretos-lei/1942/del-4657-1942-09-04",
 "urn": "urn:lex:br:federal:decreto.lei:1942-09-04;4657",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "529744",
 "nome": "Decreto-Lei nº 4.657 de 04/09/1942",
 "apelidos": [
@@ -9,7 +9,10 @@
 "Lei de Introdução ao Código Civil (1942) (LICC)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1942-09-04", "descricao": "Publicação Original [Diário Oficial da União de 04/09/1942] (p. 1, col. 1)"}
+{"tipo": "RET", "data": "1943-06-17", "descricao": "Retificação [Diário Oficial da União de 17/06/1943] (p. 1, col. 1)"},
+{"tipo": "RET", "data": "1942-10-08", "descricao": "Retificação [Diário Oficial da União de 08/10/1942] (p. 15009, col. 1)"},
+{"tipo": "PUB", "data": "1942-09-04", "descricao": "Publicação Original [Diário Oficial da União de 04/09/1942] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1942-09-17", "nome": "Decreto-Lei nº 4.707 de 17/09/1942", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [], "id": "federal/decretos-lei/1942/del-4707-1942-09-17"},

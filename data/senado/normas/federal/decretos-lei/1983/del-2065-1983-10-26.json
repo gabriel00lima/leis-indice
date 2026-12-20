@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1983/del-2065-1983-10-26",
 "urn": "urn:lex:br:federal:decreto.lei:1983-10-26;2065",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "526739",
 "nome": "Decreto-Lei nº 2.065 de 26/10/1983",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1983-10-28", "descricao": "Publicação Original [Diário Oficial da União de 28/10/1983] (p. 18281, col. 2)"}
+{"tipo": "PUB", "data": "1983-10-28", "descricao": "Publicação Original [Diário Oficial da União de 28/10/1983] (p. 18281, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1983-11-10", "nome": "Decreto Legislativo nº 91 de 10/11/1983", "tipo": "Aprovação de Texto", "dispositivos": []},

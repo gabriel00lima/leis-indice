@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1994/lei-8842-1994-01-04",
 "urn": "urn:lex:br:federal:lei:1994-01-04;8842",
-"consultado_em": "2026-11-05",
+"consultado_em": "2026-12-20",
 "codigo": "550718",
 "nome": "Lei nº 8.842 de 04/01/1994",
 "apelidos": [
 "Lei da Política Nacional do Idoso (1994)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1994-01-05", "descricao": "Publicação Original [Diário Oficial da União de 05/01/1994] (p. 77, col. 2)"}
+{"tipo": "PUB", "data": "1994-01-05", "descricao": "Publicação Original [Diário Oficial da União de 05/01/1994] (p. 77, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1996-07-03", "nome": "Decreto nº 1.948 de 03/07/1996", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

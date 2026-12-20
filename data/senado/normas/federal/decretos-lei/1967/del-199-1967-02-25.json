@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1967/del-199-1967-02-25",
 "urn": "urn:lex:br:federal:decreto.lei:1967-02-25;199",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "523039",
 "nome": "Decreto-Lei nº 199 de 25/02/1967",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1967-03-08", "descricao": "Retificação [Diário Oficial da União de 08/03/1967] (p. 2812, col. 1)"},
 {"tipo": "PUB", "data": "1967-02-27", "descricao": "Publicação Original [Diário Oficial da União de 27/02/1967] (p. 2348, col. 3)"}
 ],
 "alteracoes": [

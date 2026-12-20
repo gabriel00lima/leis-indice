@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2008/lei-11788-2008-09-25",
 "urn": "urn:lex:br:federal:lei:2008-09-25;11788",
-"consultado_em": "2026-11-05",
+"consultado_em": "2026-12-20",
 "codigo": "582210",
 "nome": "Lei nº 11.788 de 25/09/2008",
 "apelidos": [
 "Lei do Estágio (2008)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2008-09-26", "descricao": "Publicação Original [Diário Oficial da União de 26/09/2008] (p. 3, col. 1)"}
+{"tipo": "PUB", "data": "2008-09-26", "descricao": "Publicação Original [Diário Oficial da União de 26/09/2008] (p. 3, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2018-06-28", "nome": "Decreto nº 9.427 de 28/06/2018", "tipo": "Legislação Correlata", "dispositivos": []},

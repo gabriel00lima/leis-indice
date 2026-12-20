@@ -1,12 +1,14 @@
 {
 "id": "federal/decretos-lei/1987/del-2323-1987-02-26",
 "urn": "urn:lex:br:federal:decreto.lei:1987-02-26;2323",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "527259",
 "nome": "Decreto-Lei nº 2.323 de 26/02/1987",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1987-03-05", "descricao": "Publicação Original [Diário Oficial da União de 05/03/1987] (p. 3133, col. 1)"}
+{"tipo": "RET", "data": "1987-03-12", "descricao": "Retificação [Diário Oficial da União de 12/03/1987] (p. 3485, col. 1)"},
+{"tipo": "PUB", "data": "1987-03-05", "descricao": "Publicação Original [Diário Oficial da União de 05/03/1987] (p. 3133, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1987-04-08", "nome": "Decreto-Lei nº 2.325 de 08/04/1987", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/decretos-lei/1987/del-2325-1987-04-08"},

@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1969/del-902-1969-09-30",
 "urn": "urn:lex:br:federal:decreto.lei:1969-09-30;902",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "524429",
 "nome": "Decreto-Lei nº 902 de 30/09/1969",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1969-10-03", "descricao": "Retificação [Diário Oficial da União de 03/10/1969] (p. 8364, col. 3)"},
 {"tipo": "PUB", "data": "1969-10-01", "descricao": "Publicação Original [Diário Oficial da União de 01/10/1969] (p. 8265, col. 1)"}
 ],
 "alteracoes": [

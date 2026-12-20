@@ -1,11 +1,13 @@
 {
 "id": "federal/decretos-lei/1968/del-400-1968-12-30",
 "urn": "urn:lex:br:federal:decreto.lei:1968-12-30;400",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "523436",
 "nome": "Decreto-Lei nº 400 de 30/12/1968",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1968-12-31", "descricao": "Retificação [Diário Oficial da União de 31/12/1968] (p. 11344, col. 2)"},
+{"tipo": "RET", "data": "1969-01-15", "descricao": "Retificação [Diário Oficial da União de 15/01/1969] (p. 446, col. 1)"},
 {"tipo": "PUB", "data": "1968-12-30", "descricao": "Publicação Original [Diário Oficial da União de 30/12/1968] (p. 11259, col. 3)"}
 ],
 "alteracoes": [

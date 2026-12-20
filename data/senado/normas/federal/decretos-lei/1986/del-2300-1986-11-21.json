@@ -1,11 +1,13 @@
 {
 "id": "federal/decretos-lei/1986/del-2300-1986-11-21",
 "urn": "urn:lex:br:federal:decreto.lei:1986-11-21;2300",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "527213",
 "nome": "Decreto-Lei nº 2.300 de 21/11/1986",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1987-07-27", "descricao": "Republicação Integral [Diário Oficial da União de 27/07/1987] (p. 11848, col. 2)"},
+{"tipo": "REP", "data": "1987-09-17", "descricao": "Republicação Integral [Diário Oficial da União de 17/09/1987] (p. 15078, col. 1)"},
 {"tipo": "PUB", "data": "1986-11-25", "descricao": "Publicação Original [Diário Oficial da União de 25/11/1986] (p. 17673, col. 1)"}
 ],
 "alteracoes": [

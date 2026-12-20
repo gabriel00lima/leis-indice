@@ -1,13 +1,14 @@
 {
 "id": "federal/decretos-lei/1945/del-7661-1945-06-21",
 "urn": "urn:lex:br:federal:decreto.lei:1945-06-21;7661",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "532711",
 "nome": "Decreto-Lei nº 7.661 de 21/06/1945",
 "apelidos": [
 "Lei de Falências (1945)"
 ],
 "publicacoes": [
+{"tipo": "REP", "data": "1974-03-15", "descricao": "Republicação Integral [Diário Oficial da União - Suplemento de 15/03/1974] (p. 1, col. 1)"},
 {"tipo": "PUB", "data": "1945-07-31", "descricao": "Publicação Original [Diário Oficial da União - Suplemento de 31/07/1945] (p. 1, col. 1)"}
 ],
 "alteracoes": [

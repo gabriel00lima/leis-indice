@@ -1,12 +1,14 @@
 {
 "id": "federal/decretos-lei/1946/del-8620-1946-01-10",
 "urn": "urn:lex:br:federal:decreto.lei:1946-01-10;8620",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "533657",
 "nome": "Decreto-Lei nº 8.620 de 10/01/1946",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1946-01-12", "descricao": "Publicação Original [Diário Oficial da União de 12/01/1946] (p. 539, col. 4)"}
+{"tipo": "RET", "data": "1946-01-24", "descricao": "Retificação [Diário Oficial da União de 24/01/1946] (p. 1197, col. 1)"},
+{"tipo": "PUB", "data": "1946-01-12", "descricao": "Publicação Original [Diário Oficial da União de 12/01/1946] (p. 539, col. 4)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1946-07-31", "nome": "Decreto-Lei nº 9.533 de 31/07/1946", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/decretos-lei/1946/del-9533-1946-07-31"},

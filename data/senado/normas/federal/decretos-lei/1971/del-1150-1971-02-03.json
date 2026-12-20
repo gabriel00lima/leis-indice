@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1971/del-1150-1971-02-03",
 "urn": "urn:lex:br:federal:decreto.lei:1971-02-03;1150",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "524921",
 "nome": "Decreto-Lei nº 1.150 de 03/02/1971",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1971-02-05", "descricao": "Retificação [Diário Oficial da União de 05/02/1971] (p. 963, col. 1)"},
 {"tipo": "PUB", "data": "1971-02-04", "descricao": "Publicação Original [Diário Oficial da União de 04/02/1971] (p. 921, col. 1)"}
 ],
 "alteracoes": [

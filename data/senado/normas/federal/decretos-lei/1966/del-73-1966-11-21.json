@@ -1,14 +1,15 @@
 {
 "id": "federal/decretos-lei/1966/del-73-1966-11-21",
 "urn": "urn:lex:br:federal:decreto.lei:1966-11-21;73",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "522787",
 "nome": "Decreto-Lei nº 73 de 21/11/1966",
 "apelidos": [
 "Lei do Seguro Privado (1966)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1966-11-22", "descricao": "Publicação Original [Diário Oficial da União de 22/11/1966] (p. 13524, col. 4)"}
+{"tipo": "PUB", "data": "1966-11-22", "descricao": "Publicação Original [Diário Oficial da União de 22/11/1966] (p. 13524, col. 4)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1967-02-14", "nome": "Decreto-Lei nº 168 de 14/02/1967", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 136", "art": "136", "acao": "alterou"}, {"dispositivo": "Art. 137", "art": "137", "acao": "alterou"}, {"dispositivo": "Art. 138", "art": "138", "acao": "alterou"}, {"dispositivo": "Art. 139", "art": "139", "acao": "alterou"}, {"dispositivo": "Art. 149", "art": "149", "acao": "alterou"}], "id": "federal/decretos-lei/1967/del-168-1967-02-14"},

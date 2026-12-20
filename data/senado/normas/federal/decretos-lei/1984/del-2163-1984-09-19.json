@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1984/del-2163-1984-09-19",
 "urn": "urn:lex:br:federal:decreto.lei:1984-09-19;2163",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "526939",
 "nome": "Decreto-Lei nº 2.163 de 19/09/1984",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1984-09-20", "descricao": "Publicação Original [Diário Oficial da União de 20/09/1984] (p. 13731, col. 1)"}
+{"tipo": "PUB", "data": "1984-09-20", "descricao": "Publicação Original [Diário Oficial da União de 20/09/1984] (p. 13731, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1984-11-29", "nome": "Decreto-Lei nº 2.176 de 29/11/1984", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 11", "art": "11", "acao": "alterou"}], "id": "federal/decretos-lei/1984/del-2176-1984-11-29"},

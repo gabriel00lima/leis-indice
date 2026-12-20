@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1949/lei-775-1949-08-06",
 "urn": "urn:lex:br:federal:lei:1949-08-06;775",
-"consultado_em": "2026-11-05",
+"consultado_em": "2026-12-20",
 "codigo": "542345",
 "nome": "Lei nº 775 de 06/08/1949",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1949-08-13", "descricao": "Publicação Original [Diário Oficial da União de 13/08/1949] (p. 11729, col. 1)"}
+{"tipo": "PUB", "data": "1949-08-13", "descricao": "Publicação Original [Diário Oficial da União de 13/08/1949] (p. 11729, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1949-11-14", "nome": "Decreto nº 27.426 de 14/11/1949", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

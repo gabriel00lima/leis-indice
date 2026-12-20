@@ -1,13 +1,14 @@
 {
 "id": "federal/decretos-lei/1977/del-1593-1977-12-21",
 "urn": "urn:lex:br:federal:decreto.lei:1977-12-21;1593",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "525807",
 "nome": "Decreto-Lei nº 1.593 de 21/12/1977",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1977-12-23", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 23/12/1977] (p. 17790, col. 1)"},
 {"tipo": "PUB", "data": "1977-12-22", "descricao": "Publicação Original [Diário Oficial da União de 22/12/1977] (p. 17675, col. 2)"},
-{"tipo": "RET", "data": "1977-12-23", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 23/12/1977] (p. 17790, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1978-04-19", "nome": "Decreto Legislativo nº 13 de 19/04/1978", "tipo": "Aprovação de Texto", "dispositivos": []},

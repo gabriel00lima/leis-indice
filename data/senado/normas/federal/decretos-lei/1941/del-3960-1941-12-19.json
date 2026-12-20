@@ -1,14 +1,15 @@
 {
 "id": "federal/decretos-lei/1941/del-3960-1941-12-19",
 "urn": "urn:lex:br:federal:decreto.lei:1941-12-19;3960",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "529047",
 "nome": "Decreto-Lei nº 3.960 de 19/12/1941",
 "apelidos": [
 "Lei Orçamentária Anual (LOA) (1942)"
 ],
 "publicacoes": [
-{"tipo": "REP", "data": "1941-12-31", "descricao": "Republicação Integral [Coleção de Leis do Brasil de 31/12/1941 - vol. 007] (p. 670, col. 1)"}
+{"tipo": "REP", "data": "1941-12-31", "descricao": "Republicação Integral [Coleção de Leis do Brasil de 31/12/1941 - vol. 007] (p. 670, col. 1)"},
+{"tipo": "PUB", "data": "1941-12-23", "descricao": "Publicação Original [Diário Oficial da União de 23/12/1941] (p. 23667, col. 1)"}
 ],
 "alteracoes": [
 {"data": "1942-04-30", "nome": "Decreto-Lei nº 4.284 de 30/04/1942", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/decretos-lei/1942/del-4284-1942-04-30"},

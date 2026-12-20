@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1997/lei-9455-1997-04-07",
 "urn": "urn:lex:br:federal:lei:1997-04-07;9455",
-"consultado_em": "2026-11-05",
+"consultado_em": "2026-12-20",
 "codigo": "551331",
 "nome": "Lei nº 9.455 de 07/04/1997",
 "apelidos": [
 "Lei dos Crimes de Tortura (1997)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1997-04-08", "descricao": "Publicação Original [Diário Oficial da União de 08/04/1997] (p. 6742, col. 1)"}
+{"tipo": "PUB", "data": "1997-04-08", "descricao": "Publicação Original [Diário Oficial da União de 08/04/1997] (p. 6742, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2003-10-01", "nome": "Lei nº 10.741 de 01/10/2003", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, § 4, Inciso 2", "art": "1", "acao": "alterou"}], "id": "federal/leis-ordinarias/2003/lei-10741-2003-10-01"},

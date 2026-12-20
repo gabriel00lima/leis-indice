@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1981/del-1893-1981-12-16",
 "urn": "urn:lex:br:federal:decreto.lei:1981-12-16;1893",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "526395",
 "nome": "Decreto-Lei nº 1.893 de 16/12/1981",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1981-12-17", "descricao": "Publicação Original [Diário Oficial da União de 17/12/1981] (p. 24063, col. 1)"}
+{"tipo": "PUB", "data": "1981-12-17", "descricao": "Publicação Original [Diário Oficial da União de 17/12/1981] (p. 24063, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1982-03-19", "nome": "Decreto-Lei nº 1.931 de 19/03/1982", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, caput, Inciso 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, caput, Inciso 2", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, caput, Inciso 3", "art": "1", "acao": "alterou"}], "id": "federal/decretos-lei/1982/del-1931-1982-03-19"},

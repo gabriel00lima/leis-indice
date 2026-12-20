@@ -1,13 +1,14 @@
 {
 "id": "federal/decretos-lei/1987/del-2335-1987-06-12",
 "urn": "urn:lex:br:federal:decreto.lei:1987-06-12;2335",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "527283",
 "nome": "Decreto-Lei nº 2.335 de 12/06/1987",
 "apelidos": [
 "Plano Bresser (1987)"
 ],
 "publicacoes": [
+{"tipo": "REP", "data": "1987-06-16", "descricao": "Republicação Integral [Diário Oficial da União de 16/06/1987] (p. 9270, col. 1)"},
 {"tipo": "PUB", "data": "1987-06-13", "descricao": "Publicação Original [Diário Oficial da União de 13/06/1987] (p. 9214, col. 2)"}
 ],
 "alteracoes": [

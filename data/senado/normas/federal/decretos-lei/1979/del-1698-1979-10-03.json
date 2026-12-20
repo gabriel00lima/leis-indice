@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1979/del-1698-1979-10-03",
 "urn": "urn:lex:br:federal:decreto.lei:1979-10-03;1698",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "526008",
 "nome": "Decreto-Lei nº 1.698 de 03/10/1979",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1979-10-04", "descricao": "Publicação Original [Diário Oficial da União de 04/10/1979] (p. 14507, col. 1)"}
+{"tipo": "PUB", "data": "1979-10-04", "descricao": "Publicação Original [Diário Oficial da União de 04/10/1979] (p. 14507, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1979-10-03", "nome": "Decreto nº 84.052 de 03/10/1979", "tipo": "Legislação Correlata", "dispositivos": []},

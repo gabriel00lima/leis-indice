@@ -1,12 +1,14 @@
 {
 "id": "federal/decretos-lei/1987/del-2404-1987-12-23",
 "urn": "urn:lex:br:federal:decreto.lei:1987-12-23;2404",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "527421",
 "nome": "Decreto-Lei nº 2.404 de 23/12/1987",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1987-12-24", "descricao": "Publicação Original [Diário Oficial da União de 24/12/1987] (p. 22573, col. 1)"}
+{"tipo": "REP", "data": "1988-02-17", "descricao": "Republicação Integral [Diário Oficial da União de 17/02/1988] (p. 2690, col. 2)"},
+{"tipo": "PUB", "data": "1987-12-24", "descricao": "Publicação Original [Diário Oficial da União de 24/12/1987] (p. 22573, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1988-02-12", "nome": "Decreto-Lei nº 2.414 de 12/02/1988", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 4", "art": "4", "acao": "alterou"}, {"dispositivo": "Art. 5", "art": "5", "acao": "alterou"}, {"dispositivo": "Art. 6", "art": "6", "acao": "alterou"}, {"dispositivo": "Art. 8", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 9", "art": "9", "acao": "alterou"}, {"dispositivo": "Art. 10", "art": "10", "acao": "alterou"}, {"dispositivo": "Art. 11", "art": "11", "acao": "alterou"}, {"dispositivo": "Art. 13", "art": "13", "acao": "alterou"}, {"dispositivo": "Art. 15", "art": "15", "acao": "alterou"}, {"dispositivo": "Art. 19", "art": "19", "acao": "alterou"}, {"dispositivo": "Art. 20", "art": "20", "acao": "alterou"}, {"dispositivo": "Art. 21", "art": "21", "acao": "alterou"}, {"dispositivo": "Art. 22", "art": "22", "acao": "alterou"}, {"dispositivo": "Art. 23", "art": "23", "acao": "alterou"}, {"dispositivo": "Art. 25", "art": "25", "acao": "alterou"}, {"dispositivo": "Art. 26", "art": "26", "acao": "alterou"}, {"dispositivo": "Art. 29", "art": "29", "acao": "alterou"}, {"dispositivo": "Art. 30", "art": "30", "acao": "alterou"}, {"dispositivo": "Art. 31", "art": "31", "acao": "alterou"}], "id": "federal/decretos-lei/1988/del-2414-1988-02-12"},

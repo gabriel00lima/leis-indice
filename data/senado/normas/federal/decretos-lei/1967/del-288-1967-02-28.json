@@ -1,12 +1,14 @@
 {
 "id": "federal/decretos-lei/1967/del-288-1967-02-28",
 "urn": "urn:lex:br:federal:decreto.lei:1967-02-28;288",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "523214",
 "nome": "Decreto-Lei nº 288 de 28/02/1967",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1967-02-28", "descricao": "Publicação Original [Diário Oficial da União de 28/02/1967] (p. 2464, col. 1)"}
+{"tipo": "RET", "data": "1967-03-10", "descricao": "Retificação [Diário Oficial da União de 10/03/1967] (p. 2943, col. 3)"},
+{"tipo": "PUB", "data": "1967-02-28", "descricao": "Publicação Original [Diário Oficial da União de 28/02/1967] (p. 2464, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1967-08-28", "nome": "Decreto nº 61.244 de 28/08/1967", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

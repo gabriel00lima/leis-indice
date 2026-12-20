@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1985/del-2225-1985-01-10",
 "urn": "urn:lex:br:federal:decreto.lei:1985-01-10;2225",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "527063",
 "nome": "Decreto-Lei nº 2.225 de 10/01/1985",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1985-01-11", "descricao": "Publicação Original [Diário Oficial da União de 11/01/1985] (p. 749, col. 1)"}
+{"tipo": "PUB", "data": "1985-01-11", "descricao": "Publicação Original [Diário Oficial da União de 11/01/1985] (p. 749, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1985-02-07", "nome": "Decreto nº 90.928 de 07/02/1985", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1987/del-2333-1987-06-11",
 "urn": "urn:lex:br:federal:decreto.lei:1987-06-11;2333",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "527279",
 "nome": "Decreto-Lei nº 2.333 de 11/06/1987",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1987-06-13", "descricao": "Publicação Original [Diário Oficial da União de 13/06/1987] (p. 9213, col. 1)"}
+{"tipo": "PUB", "data": "1987-06-13", "descricao": "Publicação Original [Diário Oficial da União de 13/06/1987] (p. 9213, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1987-07-23", "nome": "Decreto-Lei nº 2.344 de 23/07/1987", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, § 2", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 3", "art": "3", "acao": "acrescentou"}, {"dispositivo": "Art. 4", "art": "4", "acao": "acrescentou"}, {"dispositivo": "Art. 5", "art": "5", "acao": "renumerou"}], "id": "federal/decretos-lei/1987/del-2344-1987-07-23"},

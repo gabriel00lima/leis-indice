@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1981/del-1874-1981-07-08",
 "urn": "urn:lex:br:federal:decreto.lei:1981-07-08;1874",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "526357",
 "nome": "Decreto-Lei nº 1.874 de 08/07/1981",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1981-07-09", "descricao": "Publicação Original [Diário Oficial da União de 09/07/1981] (p. 12797, col. 1)"}
+{"tipo": "PUB", "data": "1981-07-09", "descricao": "Publicação Original [Diário Oficial da União de 09/07/1981] (p. 12797, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1981-11-06", "nome": "Decreto-Lei nº 1.888 de 06/11/1981", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 2", "art": "2", "acao": "alterou"}], "id": "federal/decretos-lei/1981/del-1888-1981-11-06"},

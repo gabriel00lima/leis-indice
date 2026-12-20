@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1983/del-2052-1983-08-03",
 "urn": "urn:lex:br:federal:decreto.lei:1983-08-03;2052",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "526713",
 "nome": "Decreto-Lei nº 2.052 de 03/08/1983",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1983-08-04", "descricao": "Publicação Original [Diário Oficial da União de 04/08/1983] (p. 13841, col. 2)"}
+{"tipo": "PUB", "data": "1983-08-04", "descricao": "Publicação Original [Diário Oficial da União de 04/08/1983] (p. 13841, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1983-10-24", "nome": "Decreto Legislativo nº 84 de 24/10/1983", "tipo": "Aprovação de Texto", "dispositivos": []},

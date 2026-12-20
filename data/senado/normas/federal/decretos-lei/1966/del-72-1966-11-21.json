@@ -1,12 +1,15 @@
 {
 "id": "federal/decretos-lei/1966/del-72-1966-11-21",
 "urn": "urn:lex:br:federal:decreto.lei:1966-11-21;72",
-"consultado_em": "2026-11-04",
+"consultado_em": "2026-12-20",
 "codigo": "522786",
 "nome": "Decreto-Lei nº 72 de 21/11/1966",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1966-11-22", "descricao": "Publicação Original [Diário Oficial da União de 22/11/1966] (p. 13523, col. 1)"}
+{"tipo": "RET", "data": "1966-12-13", "descricao": "Retificação [Diário Oficial da União de 13/12/1966] (p. 14391, col. 1)"},
+{"tipo": "RET", "data": "1966-12-01", "descricao": "Retificação [Diário Oficial da União de 01/12/1966] (p. 13951, col. 2)"},
+{"tipo": "PUB", "data": "1966-11-22", "descricao": "Publicação Original [Diário Oficial da União de 22/11/1966] (p. 13523, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1966-12-26", "nome": "Decreto nº 59.875 de 26/12/1966", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},
