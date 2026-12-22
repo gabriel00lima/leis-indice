@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/1981/lei-6902-1981-04-27",
 "urn": "urn:lex:br:federal:lei:1981-04-27;6902",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "548778",
 "nome": "Lei nº 6.902 de 27/04/1981",
 "apelidos": [
@@ -9,7 +9,8 @@
 "Lei da Área de Proteção Ambiental (APA) (1981)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1981-04-28", "descricao": "Publicação Original [Diário Oficial da União de 28/04/1981] (p. 7557, col. 1)"}
+{"tipo": "PUB", "data": "1981-04-28", "descricao": "Publicação Original [Diário Oficial da União de 28/04/1981] (p. 7557, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1981-08-31", "nome": "Lei nº 6.938 de 31/08/1981", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1981/lei-6938-1981-08-31"},

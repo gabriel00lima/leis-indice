@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1973/lei-6001-1973-12-19",
 "urn": "urn:lex:br:federal:lei:1973-12-19;6001",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "547877",
 "nome": "Lei nº 6.001 de 19/12/1973",
 "apelidos": [
 "Estatuto do Índio (1973)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1973-12-21", "descricao": "Publicação Original [Diário Oficial da União de 21/12/1973] (p. 13177, col. 1)"}
+{"tipo": "PUB", "data": "1973-12-21", "descricao": "Publicação Original [Diário Oficial da União de 21/12/1973] (p. 13177, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1976-01-08", "nome": "Decreto nº 76.999 de 08/01/1976", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

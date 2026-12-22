@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1988/lei-7661-1988-05-16",
 "urn": "urn:lex:br:federal:lei:1988-05-16;7661",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "549537",
 "nome": "Lei nº 7.661 de 16/05/1988",
 "apelidos": [
 "Lei do Gerenciamento Costeiro (1988)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1988-05-18", "descricao": "Publicação Original [Diário Oficial da União de 18/05/1988] (p. 8633, col. 1)"}
+{"tipo": "PUB", "data": "1988-05-18", "descricao": "Publicação Original [Diário Oficial da União de 18/05/1988] (p. 8633, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2004-12-07", "nome": "Decreto nº 5.300 de 07/12/2004", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

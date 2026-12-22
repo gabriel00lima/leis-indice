@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1977/lei-6513-1977-12-20",
 "urn": "urn:lex:br:federal:lei:1977-12-20;6513",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "548389",
 "nome": "Lei nº 6.513 de 20/12/1977",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1977-12-22", "descricao": "Publicação Original [Diário Oficial da União de 22/12/1977] (p. 17665, col. 1)"}
+{"tipo": "PUB", "data": "1977-12-22", "descricao": "Publicação Original [Diário Oficial da União de 22/12/1977] (p. 17665, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1981-07-06", "nome": "Decreto nº 86.176 de 06/07/1981", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

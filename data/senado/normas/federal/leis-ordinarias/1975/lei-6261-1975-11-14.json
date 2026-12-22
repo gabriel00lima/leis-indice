@@ -1,12 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1975/lei-6261-1975-11-14",
 "urn": "urn:lex:br:federal:lei:1975-11-14;6261",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "548137",
 "nome": "Lei nº 6.261 de 14/11/1975",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1975-11-17", "descricao": "Publicação Original [Diário Oficial da União de 17/11/1975] (p. 15321, col. 1)"}
+{"tipo": "RET", "data": "1975-11-25", "descricao": "Retificação [Diário Oficial da União de 25/11/1975] (p. 15722, col. 1)"},
+{"tipo": "RET", "data": "1975-12-03", "descricao": "Retificação [Diário Oficial da União de 03/12/1975] (p. 16161, col. 4)"},
+{"tipo": "PUB", "data": "1975-11-17", "descricao": "Publicação Original [Diário Oficial da União de 17/11/1975] (p. 15321, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1976-04-12", "nome": "Decreto nº 77.406 de 12/04/1976", "tipo": "Legislação Correlata", "dispositivos": []},

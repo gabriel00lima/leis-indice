@@ -1,0 +1,27 @@
+{
+"id": "federal/leis-ordinarias/1964/lei-4491-1964-11-21",
+"urn": "urn:lex:br:federal:lei:1964-11-21;4491",
+"consultado_em": "2026-12-22",
+"codigo": "546342",
+"nome": "Lei nº 4.491 de 21/11/1964",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "PUB", "data": "1964-11-23", "descricao": "Publicação Original [Diário Oficial da União de 23/11/1964] (p. 10641, col. 3)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
+],
+"alteracoes": [
+{"data": "1968-07-02", "nome": "Lei nº 5.462 de 02/07/1968", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1968/lei-5462-1968-07-02"},
+{"data": "1968-10-02", "nome": "Decreto nº 63.347 de 02/10/1968", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},
+{"data": "1969-08-07", "nome": "Decreto nº 64.955 de 07/08/1969", "tipo": "Legislação Correlata", "dispositivos": []},
+{"data": "1993-12-29", "nome": "Medida Provisória nº 403 de 29/12/1993", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}]},
+{"data": "1994-01-28", "nome": "Medida Provisória nº 420 de 28/01/1994", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}]},
+{"data": "1994-02-28", "nome": "Medida Provisória nº 439 de 28/02/1994", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}]},
+{"data": "1994-03-30", "nome": "Medida Provisória nº 463 de 30/03/1994", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}]},
+{"data": "1994-04-29", "nome": "Medida Provisória nº 488 de 29/04/1994", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}]},
+{"data": "1994-05-27", "nome": "Medida Provisória nº 514 de 27/05/1994", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}]},
+{"data": "1994-06-21", "nome": "Lei nº 8.895 de 21/06/1994", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}], "id": "federal/leis-ordinarias/1994/lei-8895-1994-06-21"},
+{"data": "2002-01-24", "nome": "Medida Provisória nº 26 de 24/01/2002", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 4", "art": "4", "acao": "alterou"}, {"dispositivo": "Art. 5", "art": "5", "acao": "alterou"}, {"dispositivo": "Art. 6", "art": "6", "acao": "alterou"}, {"dispositivo": "Art. 7", "art": "7", "acao": "alterou"}]},
+{"data": "2002-04-24", "nome": "Lei nº 10.432 de 24/04/2002", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "revogou"}, {"dispositivo": "Art. 4", "art": "4", "acao": "revogou"}, {"dispositivo": "Art. 5", "art": "5", "acao": "revogou"}, {"dispositivo": "Art. 6", "art": "6", "acao": "revogou"}, {"dispositivo": "Art. 7", "art": "7", "acao": "revogou"}], "id": "federal/leis-ordinarias/2002/lei-10432-2002-04-24"}
+],
+"controle": []
+}

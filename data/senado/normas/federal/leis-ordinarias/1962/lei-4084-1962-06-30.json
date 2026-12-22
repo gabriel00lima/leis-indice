@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1962/lei-4084-1962-06-30",
 "urn": "urn:lex:br:federal:lei:1962-06-30;4084",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "545922",
 "nome": "Lei nº 4.084 de 30/06/1962",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1962-07-02", "descricao": "Publicação Original [Diário Oficial da União de 02/07/1962] (p. 7149, col. 1)"}
+{"tipo": "PUB", "data": "1962-07-02", "descricao": "Publicação Original [Diário Oficial da União de 02/07/1962] (p. 7149, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1965-08-16", "nome": "Decreto nº 56.725 de 16/08/1965", "tipo": "Legislação Correlata", "dispositivos": []},

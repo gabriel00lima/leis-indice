@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1949/lei-842-1949-10-04",
 "urn": "urn:lex:br:federal:lei:1949-10-04;842",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "542422",
 "nome": "Lei nº 842 de 04/10/1949",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1949-10-05", "descricao": "Publicação Original [Diário Oficial da União de 05/10/1949] (p. 14217, col. 1)"}
+{"tipo": "PUB", "data": "1949-10-05", "descricao": "Publicação Original [Diário Oficial da União de 05/10/1949] (p. 14217, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1949-12-03", "nome": "Decreto nº 27.541 de 03/12/1949", "tipo": "Legislação Correlata", "dispositivos": []},

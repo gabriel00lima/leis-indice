@@ -1,0 +1,20 @@
+{
+"id": "federal/leis-complementares/1993/lcp-76-1993-07-06",
+"urn": "urn:lex:br:federal:lei.complementar:1993-07-06;76",
+"consultado_em": "2026-12-22",
+"codigo": "572831",
+"nome": "Lei Complementar nº 76 de 06/07/1993",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "PUB", "data": "1993-07-07", "descricao": "Publicação Original [Diário Oficial da União de 07/07/1993] (p. 9377, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
+],
+"alteracoes": [
+{"data": "1996-12-23", "nome": "Lei Complementar nº 88 de 23/12/1996", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 5", "art": "5", "acao": "alterou"}, {"dispositivo": "Art. 6", "art": "6", "acao": "alterou"}, {"dispositivo": "Art. 6, § 2", "art": "6", "acao": "alterou"}, {"dispositivo": "Art. 6, § 3", "art": "6", "acao": "alterou"}, {"dispositivo": "Art. 10", "art": "10", "acao": "alterou"}, {"dispositivo": "Art. 17", "art": "17", "acao": "alterou"}], "id": "federal/leis-complementares/1996/lcp-88-1996-12-23"},
+{"data": "2016-12-22", "nome": "Medida Provisória nº 759 de 22/12/2016", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 14, caput", "art": "14", "acao": "revogou"}, {"dispositivo": "Art. 15, caput", "art": "15", "acao": "revogou"}]},
+{"data": "2017-07-11", "nome": "Lei nº 13.465 de 11/07/2017", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 14, caput", "art": "14", "acao": "revogou"}, {"dispositivo": "Art. 15, caput", "art": "15", "acao": "revogou"}], "id": "federal/leis-ordinarias/2017/lei-13465-2017-07-11"}
+],
+"controle": [
+{"data": "2007-10-25", "nome": "Resolução do Senado Federal nº 19 de 25/10/2007", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 14", "art": "14", "efeito": "inconstitucional", "texto": "Declaração de Inconstitucionalidade"}]}
+]
+}

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1993/lei-8706-1993-09-14",
 "urn": "urn:lex:br:federal:lei:1993-09-14;8706",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "550582",
 "nome": "Lei nº 8.706 de 14/09/1993",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1993-09-15", "descricao": "Publicação Original [Diário Oficial da União de 15/09/1993] (p. 13717, col. 1)"}
+{"tipo": "PUB", "data": "1993-09-15", "descricao": "Publicação Original [Diário Oficial da União de 15/09/1993] (p. 13717, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1993-12-13", "nome": "Decreto nº 1.007 de 13/12/1993", "tipo": "Legislação Correlata", "dispositivos": []},

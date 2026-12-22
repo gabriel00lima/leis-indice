@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1992/lei-8437-1992-06-30",
 "urn": "urn:lex:br:federal:lei:1992-06-30;8437",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "550313",
 "nome": "Lei nº 8.437 de 30/06/1992",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1992-07-01", "descricao": "Publicação Original [Diário Oficial da União de 01/07/1992] (p. 8357, col. 1)"}
+{"tipo": "PUB", "data": "1992-07-01", "descricao": "Publicação Original [Diário Oficial da União de 01/07/1992] (p. 8357, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1996-12-26", "nome": "Decreto nº 2.110 de 26/12/1996", "tipo": "Legislação Correlata", "dispositivos": []},

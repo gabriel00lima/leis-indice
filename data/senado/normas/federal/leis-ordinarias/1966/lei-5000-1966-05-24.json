@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1966/lei-5000-1966-05-24",
 "urn": "urn:lex:br:federal:lei:1966-05-24;5000",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "546858",
 "nome": "Lei nº 5.000 de 24/05/1966",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1966-06-01", "descricao": "Retificação [Diário Oficial da União de 01/06/1966] (p. 5856, col. 1)"},
 {"tipo": "PUB", "data": "1966-05-26", "descricao": "Publicação Original [Diário Oficial da União de 26/05/1966] (p. 5611, col. 1)"}
 ],
 "alteracoes": [

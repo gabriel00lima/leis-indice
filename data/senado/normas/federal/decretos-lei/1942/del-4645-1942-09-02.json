@@ -1,0 +1,16 @@
+{
+"id": "federal/decretos-lei/1942/del-4645-1942-09-02",
+"urn": "urn:lex:br:federal:decreto.lei:1942-09-02;4645",
+"consultado_em": "2026-12-22",
+"codigo": "529732",
+"nome": "Decreto-Lei nº 4.645 de 02/09/1942",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "REP", "data": "1942-12-31", "descricao": "Republicação Integral [Coleção de Leis do Brasil de 31/12/1942 - vol. 005] (p. 181, col. 1)"},
+{"tipo": "PUB", "data": "1942-09-18", "descricao": "Publicação Original [Diário Oficial da União de 18/09/1942] (p. 14081, col. 1)"}
+],
+"alteracoes": [
+{"data": "1942-11-20", "nome": "Decreto-Lei nº 4.981 de 20/11/1942", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/decretos-lei/1942/del-4981-1942-11-20"}
+],
+"controle": []
+}

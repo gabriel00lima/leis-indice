@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1997/lei-9473-1997-07-22",
 "urn": "urn:lex:br:federal:lei:1997-07-22;9473",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "551349",
 "nome": "Lei nº 9.473 de 22/07/1997",
 "apelidos": [
 "Lei de Diretrizes Orçamentárias (LDO) (1998)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1997-07-23", "descricao": "Publicação Original [Diário Oficial da União de 23/07/1997] (p. 15801, col. 1)"}
+{"tipo": "PUB", "data": "1997-07-23", "descricao": "Publicação Original [Diário Oficial da União de 23/07/1997] (p. 15801, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1998-03-17", "nome": "Medida Provisória nº 1.643 de 17/03/1998", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 31", "art": "31", "acao": "alterou"}, {"dispositivo": "Art. 44", "art": "44", "acao": "alterou"}]},

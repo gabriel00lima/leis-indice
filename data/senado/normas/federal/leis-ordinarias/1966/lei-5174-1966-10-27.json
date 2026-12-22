@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1966/lei-5174-1966-10-27",
 "urn": "urn:lex:br:federal:lei:1966-10-27;5174",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "547036",
 "nome": "Lei nº 5.174 de 27/10/1966",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1966-10-31", "descricao": "Publicação Original [Diário Oficial da União de 31/10/1966] (p. 12566, col. 2)"}
+{"tipo": "RET", "data": "1966-12-09", "descricao": "Retificação [Diário Oficial da União de 09/12/1966] (p. 14284, col. 4)"},
+{"tipo": "PUB", "data": "1966-10-31", "descricao": "Publicação Original [Diário Oficial da União de 31/10/1966] (p. 12566, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1967-01-16", "nome": "Decreto nº 60.079 de 16/01/1967", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

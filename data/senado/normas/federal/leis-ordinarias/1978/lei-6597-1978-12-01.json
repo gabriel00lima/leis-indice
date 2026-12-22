@@ -1,13 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1978/lei-6597-1978-12-01",
 "urn": "urn:lex:br:federal:lei:1978-12-01;6597",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "548473",
 "nome": "Lei nº 6.597 de 01/12/1978",
 "apelidos": [
 "Lei Orçamentária Anual (LOA) (1979)"
 ],
 "publicacoes": [
+{"tipo": "REP", "data": "1978-12-29", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 29/12/1978] (p. 2, col. 6)"},
 {"tipo": "PUB", "data": "1978-12-06", "descricao": "Publicação Original [Diário Oficial da União de 06/12/1978] (p. 19553, col. 1)"}
 ],
 "alteracoes": [

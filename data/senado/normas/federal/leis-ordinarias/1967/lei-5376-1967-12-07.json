@@ -1,0 +1,17 @@
+{
+"id": "federal/leis-ordinarias/1967/lei-5376-1967-12-07",
+"urn": "urn:lex:br:federal:lei:1967-12-07;5376",
+"consultado_em": "2026-12-22",
+"codigo": "547240",
+"nome": "Lei nº 5.376 de 07/12/1967",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "RET", "data": "1967-12-18", "descricao": "Retificação [Diário Oficial da União de 18/12/1967] (p. 12668, col. 2)"},
+{"tipo": "PUB", "data": "1967-12-11", "descricao": "Publicação Original [Diário Oficial da União de 11/12/1967] (p. 12401, col. 1)"}
+],
+"alteracoes": [
+{"data": "1970-06-30", "nome": "Lei nº 5.585 de 30/06/1970", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1970/lei-5585-1970-06-30"},
+{"data": "1978-03-13", "nome": "Lei nº 6.516 de 13/03/1978", "tipo": "Revogação Permanente da Norma no Todo", "dispositivos": [], "id": "federal/leis-ordinarias/1978/lei-6516-1978-03-13"}
+],
+"controle": []
+}

@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1971/lei-5661-1971-06-16",
 "urn": "urn:lex:br:federal:lei:1971-06-16;5661",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "547534",
 "nome": "Lei nº 5.661 de 16/06/1971",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1971-07-09", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 09/07/1971] (p. 8, col. 5)"},
 {"tipo": "PUB", "data": "1971-06-17", "descricao": "Publicação Original [Diário Oficial da União de 17/06/1971] (p. 4625, col. 1)"}
 ],
 "alteracoes": [

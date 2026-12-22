@@ -1,0 +1,16 @@
+{
+"id": "federal/decretos-lei/1941/del-3581-1941-09-03",
+"urn": "urn:lex:br:federal:decreto.lei:1941-09-03;3581",
+"consultado_em": "2026-12-22",
+"codigo": "528668",
+"nome": "Decreto-Lei nº 3.581 de 03/09/1941",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "REP", "data": "1941-12-31", "descricao": "Republicação Integral [Coleção de Leis do Brasil de 31/12/1941 - vol. 005] (p. 273, col. 1)"},
+{"tipo": "PUB", "data": "1941-10-04", "descricao": "Publicação Original [Diário Oficial da União de 04/10/1941] (p. 19181, col. 1)"}
+],
+"alteracoes": [
+{"data": "1942-07-14", "nome": "Decreto-Lei nº 4.470 de 14/07/1942", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/decretos-lei/1942/del-4470-1942-07-14"}
+],
+"controle": []
+}

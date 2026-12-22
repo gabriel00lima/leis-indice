@@ -1,0 +1,16 @@
+{
+"id": "federal/leis-ordinarias/1964/lei-4402-1964-09-10",
+"urn": "urn:lex:br:federal:lei:1964-09-10;4402",
+"consultado_em": "2026-12-22",
+"codigo": "546252",
+"nome": "Lei nº 4.402 de 10/09/1964",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "PUB", "data": "1964-09-21", "descricao": "Publicação Original [Diário Oficial da União de 21/09/1964] (p. 8409, col. 1)"}
+],
+"alteracoes": [
+{"data": "1969-08-05", "nome": "Decreto-Lei nº 731 de 05/08/1969", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 6", "art": "6", "acao": "revogou"}], "id": "federal/decretos-lei/1969/del-731-1969-08-05"},
+{"data": "1969-09-05", "nome": "Decreto-Lei nº 827 de 05/09/1969", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/decretos-lei/1969/del-827-1969-09-05"}
+],
+"controle": []
+}

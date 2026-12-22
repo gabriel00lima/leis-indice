@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4457-1964-11-06",
 "urn": "urn:lex:br:federal:lei:1964-11-06;4457",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "546308",
 "nome": "Lei nº 4.457 de 06/11/1964",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1964-11-10", "descricao": "Publicação Original [Diário Oficial da União de 10/11/1964] (p. 10121, col. 3)"}
+{"tipo": "PUB", "data": "1964-11-10", "descricao": "Publicação Original [Diário Oficial da União de 10/11/1964] (p. 10121, col. 3)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1965-02-23", "nome": "Decreto nº 55.788 de 23/02/1965", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

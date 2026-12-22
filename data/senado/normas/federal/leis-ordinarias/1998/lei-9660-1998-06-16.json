@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1998/lei-9660-1998-06-16",
 "urn": "urn:lex:br:federal:lei:1998-06-16;9660",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "551536",
 "nome": "Lei nº 9.660 de 16/06/1998",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1998-06-17", "descricao": "Publicação Original [Diário Oficial da União de 17/06/1998] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "1998-06-17", "descricao": "Publicação Original [Diário Oficial da União de 17/06/1998] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1998-06-26", "nome": "Medida Provisória nº 1.640-4 de 26/06/1998", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1, § 2", "art": "1", "acao": "alterou"}]},

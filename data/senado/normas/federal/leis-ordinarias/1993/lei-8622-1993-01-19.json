@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1993/lei-8622-1993-01-19",
 "urn": "urn:lex:br:federal:lei:1993-01-19;8622",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "550498",
 "nome": "Lei nº 8.622 de 19/01/1993",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1993-01-20", "descricao": "Publicação Original [Diário Oficial da União de 20/01/1993] (p. 792, col. 2)"},
+{"tipo": "RET", "data": "1993-01-28", "descricao": "Retificação (Seq. 2) [Diário Oficial da União de 28/01/1993] (p. 1197, col. 1)"},
 {"tipo": "RET", "data": "1993-01-21", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 21/01/1993] (p. 853, col. 1)"},
-{"tipo": "RET", "data": "1993-01-28", "descricao": "Retificação (Seq. 2) [Diário Oficial da União de 28/01/1993] (p. 1197, col. 1)"}
+{"tipo": "PUB", "data": "1993-01-20", "descricao": "Publicação Original [Diário Oficial da União de 20/01/1993] (p. 792, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1993-02-19", "nome": "Lei nº 8.627 de 19/02/1993", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 4", "art": "4", "acao": "alterou"}, {"dispositivo": "Art. 6", "art": "6", "acao": "alterou"}, {"dispositivo": "Art. 7", "art": "7", "acao": "alterou"}, {"dispositivo": "Art. 23", "art": "23", "acao": "alterou"}, {"dispositivo": "Art. 24", "art": "24", "acao": "alterou"}, {"dispositivo": "Art. 26", "art": "26", "acao": "alterou"}, {"dispositivo": "Art. 27", "art": "27", "acao": "alterou"}], "id": "federal/leis-ordinarias/1993/lei-8627-1993-02-19"},

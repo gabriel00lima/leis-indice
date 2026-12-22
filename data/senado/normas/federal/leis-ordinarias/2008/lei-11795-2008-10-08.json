@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2008/lei-11795-2008-10-08",
 "urn": "urn:lex:br:federal:lei:2008-10-08;11795",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "582217",
 "nome": "Lei nº 11.795 de 08/10/2008",
 "apelidos": [
 "Lei do Consórcio (2008)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2008-10-09", "descricao": "Publicação Original [Diário Oficial da União de 09/10/2008] (p. 3, col. 1)"}
+{"tipo": "PUB", "data": "2008-10-09", "descricao": "Publicação Original [Diário Oficial da União de 09/10/2008] (p. 3, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2017-06-07", "nome": "Medida Provisória nº 784 de 07/06/2017", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 7, caput, Inciso 4", "art": "7", "acao": "revogou"}, {"dispositivo": "Art. 42, caput", "art": "42", "acao": "alterou"}, {"dispositivo": "Art. 43, caput", "art": "43", "acao": "revogou"}, {"dispositivo": "Art. 44, caput", "art": "44", "acao": "revogou"}]},

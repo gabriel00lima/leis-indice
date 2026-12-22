@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1999/lei-9808-1999-07-20",
 "urn": "urn:lex:br:federal:lei:1999-07-20;9808",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "551684",
 "nome": "Lei nº 9.808 de 20/07/1999",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1999-07-21", "descricao": "Publicação Original [Diário Oficial da União de 21/07/1999] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "1999-07-21", "descricao": "Publicação Original [Diário Oficial da União de 21/07/1999] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1999-09-24", "nome": "Medida Provisória nº 1.846-12 de 24/09/1999", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}]},

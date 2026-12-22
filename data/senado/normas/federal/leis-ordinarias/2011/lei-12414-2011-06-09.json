@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2011/lei-12414-2011-06-09",
 "urn": "urn:lex:br:federal:lei:2011-06-09;12414",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "585411",
 "nome": "Lei nº 12.414 de 09/06/2011",
 "apelidos": [
 "Lei do Cadastro Positivo (2011)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2011-06-10", "descricao": "Publicação Original [Diário Oficial da União de 10/06/2011] (p. 2, col. 2)"}
+{"tipo": "PUB", "data": "2011-06-10", "descricao": "Publicação Original [Diário Oficial da União de 10/06/2011] (p. 2, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2012-10-17", "nome": "Decreto nº 7.829 de 17/10/2012", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

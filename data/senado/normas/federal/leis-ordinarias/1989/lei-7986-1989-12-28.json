@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1989/lei-7986-1989-12-28",
 "urn": "urn:lex:br:federal:lei:1989-12-28;7986",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "549862",
 "nome": "Lei nº 7.986 de 28/12/1989",
 "apelidos": [
 "Lei do Seringueiro (1989)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1989-12-29", "descricao": "Publicação Original [Diário Oficial da União de 29/12/1989] (p. 24779, col. 1)"}
+{"tipo": "PUB", "data": "1989-12-29", "descricao": "Publicação Original [Diário Oficial da União de 29/12/1989] (p. 24779, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1998-05-28", "nome": "Medida Provisória nº 1.663-10 de 28/05/1998", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}]},

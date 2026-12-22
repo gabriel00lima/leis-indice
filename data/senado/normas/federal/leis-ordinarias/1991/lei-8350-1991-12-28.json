@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1991/lei-8350-1991-12-28",
 "urn": "urn:lex:br:federal:lei:1991-12-28;8350",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "550226",
 "nome": "Lei nº 8.350 de 28/12/1991",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1991-12-31", "descricao": "Publicação Original [Diário Oficial da União de 31/12/1991] (p. 31058, col. 1)"}
+{"tipo": "PUB", "data": "1991-12-31", "descricao": "Publicação Original [Diário Oficial da União de 31/12/1991] (p. 31058, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1994-04-14", "nome": "Lei nº 8.868 de 14/04/1994", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1994/lei-8868-1994-04-14"},

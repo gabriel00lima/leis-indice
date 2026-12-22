@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1972/lei-5810-1972-10-11",
 "urn": "urn:lex:br:federal:lei:1972-10-11;5810",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "547686",
 "nome": "Lei nº 5.810 de 11/10/1972",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1972-10-16", "descricao": "Publicação Original [Diário Oficial da União de 16/10/1972] (p. 9177, col. 1)"}
+{"tipo": "PUB", "data": "1972-10-16", "descricao": "Publicação Original [Diário Oficial da União de 16/10/1972] (p. 9177, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1973-05-03", "nome": "Lei nº 5.871 de 03/05/1973", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1973/lei-5871-1973-05-03"},

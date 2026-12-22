@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2003/lei-10667-2003-05-14",
 "urn": "urn:lex:br:federal:lei:2003-05-14;10667",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "552543",
 "nome": "Lei nº 10.667 de 14/05/2003",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2003-05-15", "descricao": "Publicação Original [Diário Oficial da União de 15/05/2003] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2003-05-15", "descricao": "Publicação Original [Diário Oficial da União de 15/05/2003] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2003-06-11", "nome": "Decreto nº 4.736 de 11/06/2003", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 15", "art": "15", "acao": "regulamentou"}]},

@@ -1,0 +1,24 @@
+{
+"id": "federal/decretos-lei/1946/del-9025-1946-02-27",
+"urn": "urn:lex:br:federal:decreto.lei:1946-02-27;9025",
+"consultado_em": "2026-12-22",
+"codigo": "534063",
+"nome": "Decreto-Lei nº 9.025 de 27/02/1946",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "PUB", "data": "1946-02-28", "descricao": "Publicação Original [Diário Oficial da União de 28/02/1946] (p. 3075, col. 3)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
+],
+"alteracoes": [
+{"data": "1946-07-26", "nome": "Decreto-Lei nº 9.522 de 26/07/1946", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/decretos-lei/1946/del-9522-1946-07-26"},
+{"data": "1946-08-16", "nome": "Decreto-Lei nº 9.602 de 16/08/1946", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/decretos-lei/1946/del-9602-1946-08-16"},
+{"data": "1947-11-27", "nome": "Lei nº 156 de 27/11/1947", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1947/lei-156-1947-11-27"},
+{"data": "1952-01-03", "nome": "Decreto nº 30.363 de 03/01/1952", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},
+{"data": "2017-06-07", "nome": "Medida Provisória nº 784 de 07/06/2017", "tipo": "Legislação Correlata", "dispositivos": []},
+{"data": "2017-06-07", "nome": "Medida Provisória nº 784 de 07/06/2017", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 10, caput", "art": "10", "acao": "alterou"}]},
+{"data": "2017-11-13", "nome": "Lei nº 13.506 de 13/11/2017", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2017/lei-13506-2017-11-13"},
+{"data": "2017-11-13", "nome": "Lei nº 13.506 de 13/11/2017", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 10, caput", "art": "10", "acao": "alterou"}], "id": "federal/leis-ordinarias/2017/lei-13506-2017-11-13"},
+{"data": "2021-12-29", "nome": "Lei nº 14.286 de 29/12/2021", "tipo": "Revogação Permanente da Norma no Todo", "dispositivos": [], "id": "federal/leis-ordinarias/2021/lei-14286-2021-12-29"}
+],
+"controle": []
+}

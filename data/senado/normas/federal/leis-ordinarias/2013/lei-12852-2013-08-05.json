@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2013/lei-12852-2013-08-05",
 "urn": "urn:lex:br:federal:lei:2013-08-05;12852",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "591300",
 "nome": "Lei nº 12.852 de 05/08/2013",
 "apelidos": [
 "Estatuto da Juventude (2013)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2013-08-06", "descricao": "Publicação Original [Diário Oficial da União de 06/08/2013] (p. 1, col. 2)"}
+{"tipo": "PUB", "data": "2013-08-06", "descricao": "Publicação Original [Diário Oficial da União de 06/08/2013] (p. 1, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2015-10-05", "nome": "Decreto nº 8.537 de 05/10/2015", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 23", "art": "23", "acao": "regulamentou"}, {"dispositivo": "Art. 32", "art": "32", "acao": "regulamentou"}]},

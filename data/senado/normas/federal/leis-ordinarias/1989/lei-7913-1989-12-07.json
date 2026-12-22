@@ -1,15 +1,16 @@
 {
 "id": "federal/leis-ordinarias/1989/lei-7913-1989-12-07",
 "urn": "urn:lex:br:federal:lei:1989-12-07;7913",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "549789",
 "nome": "Lei nº 7.913 de 07/12/1989",
 "apelidos": [
 "Lei dos Crimes contra Investidores (1989)"
 ],
 "publicacoes": [
+{"tipo": "REP", "data": "1989-12-12", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 12/12/1989] (p. 22802, col. 2)"},
 {"tipo": "PUB", "data": "1989-12-11", "descricao": "Publicação Original [Diário Oficial da União de 11/12/1989] (p. 22642, col. 2)"},
-{"tipo": "REP", "data": "1989-12-12", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 12/12/1989] (p. 22802, col. 2)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1994-10-31", "nome": "Medida Provisória nº 683 de 31/10/1994", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 2, § 2", "art": "2", "acao": "alterou"}]},

@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1963/lei-4213-1963-02-14",
 "urn": "urn:lex:br:federal:lei:1963-02-14;4213",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "546055",
 "nome": "Lei nº 4.213 de 14/02/1963",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1963-03-01", "descricao": "Retificação [Diário Oficial da União de 01/03/1963] (p. 2169, col. 1)"},
 {"tipo": "PUB", "data": "1963-02-21", "descricao": "Publicação Original [Diário Oficial da União de 21/02/1963] (p. 1953, col. 1)"}
 ],
 "alteracoes": [

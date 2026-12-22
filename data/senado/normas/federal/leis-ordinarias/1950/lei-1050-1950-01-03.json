@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1950/lei-1050-1950-01-03",
 "urn": "urn:lex:br:federal:lei:1950-01-03;1050",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "542656",
 "nome": "Lei nº 1.050 de 03/01/1950",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1950-01-13", "descricao": "Publicação Original [Diário Oficial da União de 13/01/1950] (p. 649, col. 1)"}
+{"tipo": "PUB", "data": "1950-01-13", "descricao": "Publicação Original [Diário Oficial da União de 13/01/1950] (p. 649, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1950-05-19", "nome": "Decreto nº 28.140 de 19/05/1950", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

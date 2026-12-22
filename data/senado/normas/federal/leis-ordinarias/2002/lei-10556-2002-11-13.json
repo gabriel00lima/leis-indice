@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2002/lei-10556-2002-11-13",
 "urn": "urn:lex:br:federal:lei:2002-11-13;10556",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "552432",
 "nome": "Lei nº 10.556 de 13/11/2002",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2002-11-14", "descricao": "Publicação Original [Diário Oficial da União de 14/11/2002] (p. 5, col. 1)"}
+{"tipo": "PUB", "data": "2002-11-14", "descricao": "Publicação Original [Diário Oficial da União de 14/11/2002] (p. 5, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2006-06-29", "nome": "Medida Provisória nº 301 de 29/06/2006", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1, § 2", "art": "1", "acao": "revogou"}]},

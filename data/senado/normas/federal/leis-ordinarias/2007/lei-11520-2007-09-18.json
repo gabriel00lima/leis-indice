@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2007/lei-11520-2007-09-18",
 "urn": "urn:lex:br:federal:lei:2007-09-18;11520",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "572672",
 "nome": "Lei nº 11.520 de 18/09/2007",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2007-09-19", "descricao": "Publicação Original [Diário Oficial da União de 19/09/2007] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2007-09-19", "descricao": "Publicação Original [Diário Oficial da União de 19/09/2007] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2023-11-24", "nome": "Lei nº 14.736 de 24/11/2023", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, caput", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1-A, caput", "art": "1-a", "acao": "acrescentou"}, {"dispositivo": "Art. 1-A, Parágrafo Único", "art": "1-a", "acao": "acrescentou"}], "id": "federal/leis-ordinarias/2023/lei-14736-2023-11-24"},

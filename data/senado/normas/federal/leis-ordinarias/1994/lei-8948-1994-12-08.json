@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1994/lei-8948-1994-12-08",
 "urn": "urn:lex:br:federal:lei:1994-12-08;8948",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "550824",
 "nome": "Lei nº 8.948 de 08/12/1994",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1994-12-09", "descricao": "Publicação Original [Diário Oficial da União de 09/12/1994] (p. 18882, col. 1)"}
+{"tipo": "PUB", "data": "1994-12-09", "descricao": "Publicação Original [Diário Oficial da União de 09/12/1994] (p. 18882, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1997-03-14", "nome": "Medida Provisória nº 1.549-28 de 14/03/1997", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 2", "art": "2", "acao": "alterou"}, {"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 9", "art": "9", "acao": "alterou"}]},

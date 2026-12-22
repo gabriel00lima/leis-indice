@@ -1,0 +1,15 @@
+{
+"id": "federal/decretos-lei/1940/del-2115-1940-04-05",
+"urn": "urn:lex:br:federal:decreto.lei:1940-04-05;2115",
+"consultado_em": "2026-12-22",
+"codigo": "526838",
+"nome": "Decreto-Lei nº 2.115 de 05/04/1940",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "REP", "data": "1940-12-31", "descricao": "Republicação Integral [Coleção de Leis do Brasil de 31/12/1940 - vol. 003] (p. 13, col. 1)"}
+],
+"alteracoes": [
+{"data": "1944-10-05", "nome": "Decreto-Lei nº 6.927 de 05/10/1944", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/decretos-lei/1944/del-6927-1944-10-05"}
+],
+"controle": []
+}

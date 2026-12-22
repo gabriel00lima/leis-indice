@@ -1,0 +1,15 @@
+{
+"id": "federal/leis-ordinarias/1937/lei-583-1937-11-09",
+"urn": "urn:lex:br:federal:lei:1937-11-09;583",
+"consultado_em": "2026-12-22",
+"codigo": "542097",
+"nome": "Lei nº 583 de 09/11/1937",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "PUB", "data": "1937-11-18", "descricao": "Publicação Original [Diário Oficial da União de 18/11/1937] (p. 22902, col. 2)"}
+],
+"alteracoes": [
+{"data": "1937-11-24", "nome": "Decreto-Lei nº 13 de 24/11/1937", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "revogou"}, {"dispositivo": "Art. 3", "art": "3", "acao": "revogou"}], "id": "federal/decretos-lei/1937/del-13-1937-11-24"}
+],
+"controle": []
+}

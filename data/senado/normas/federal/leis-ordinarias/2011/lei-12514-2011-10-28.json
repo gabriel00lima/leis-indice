@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2011/lei-12514-2011-10-28",
 "urn": "urn:lex:br:federal:lei:2011-10-28;12514",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "584370",
 "nome": "Lei nº 12.514 de 28/10/2011",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2011-10-31", "descricao": "Publicação Original [Diário Oficial da União de 31/10/2011] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2011-10-31", "descricao": "Publicação Original [Diário Oficial da União de 31/10/2011] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2021-03-29", "nome": "Medida Provisória nº 1.040 de 29/03/2021", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 8, Parágrafo Único", "art": "8", "acao": "alterou"}]},

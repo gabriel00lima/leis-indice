@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1991/lei-8183-1991-04-11",
 "urn": "urn:lex:br:federal:lei:1991-04-11;8183",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "550059",
 "nome": "Lei nº 8.183 de 11/04/1991",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1991-04-12", "descricao": "Publicação Original [Diário Oficial da União de 12/04/1991] (p. 6781, col. 1)"}
+{"tipo": "PUB", "data": "1991-04-12", "descricao": "Publicação Original [Diário Oficial da União de 12/04/1991] (p. 6781, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1993-08-12", "nome": "Decreto nº 893 de 12/08/1993", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

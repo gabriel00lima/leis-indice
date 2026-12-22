@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1954/lei-2266-1954-07-12",
 "urn": "urn:lex:br:federal:lei:1954-07-12;2266",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "544050",
 "nome": "Lei nº 2.266 de 12/07/1954",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1954-07-17", "descricao": "Publicação Original [Diário Oficial da União de 17/07/1954] (p. 12497, col. 4)"}
+{"tipo": "PUB", "data": "1954-07-17", "descricao": "Publicação Original [Diário Oficial da União de 17/07/1954] (p. 12497, col. 4)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1956-12-28", "nome": "Lei nº 3.083 de 28/12/1956", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1956/lei-3083-1956-12-28"},

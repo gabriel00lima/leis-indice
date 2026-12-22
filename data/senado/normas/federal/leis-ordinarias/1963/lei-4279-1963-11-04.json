@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1963/lei-4279-1963-11-04",
 "urn": "urn:lex:br:federal:lei:1963-11-04;4279",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "546128",
 "nome": "Lei nº 4.279 de 04/11/1963",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1963-11-18", "descricao": "Retificação [Diário Oficial da União de 18/11/1963] (p. 9658, col. 2)"},
 {"tipo": "PUB", "data": "1963-11-11", "descricao": "Publicação Original [Diário Oficial da União de 11/11/1963] (p. 9481, col. 1)"}
 ],
 "alteracoes": [

@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2008/lei-11794-2008-10-08",
 "urn": "urn:lex:br:federal:lei:2008-10-08;11794",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "582216",
 "nome": "Lei nº 11.794 de 08/10/2008",
 "apelidos": [
 "Lei Arouca (2008)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2008-10-09", "descricao": "Publicação Original [Diário Oficial da União de 09/10/2008] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2008-10-09", "descricao": "Publicação Original [Diário Oficial da União de 09/10/2008] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2009-07-15", "nome": "Decreto nº 6.899 de 15/07/2009", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

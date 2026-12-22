@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1965/lei-4725-1965-07-13",
 "urn": "urn:lex:br:federal:lei:1965-07-13;4725",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "546578",
 "nome": "Lei nº 4.725 de 13/07/1965",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1965-07-13", "descricao": "Publicação Original [Diário Oficial da União de 13/07/1965] (p. 6561, col. 3)"}
+{"tipo": "RET", "data": "1965-07-19", "descricao": "Retificação [Diário Oficial da União de 19/07/1965] (p. 6768, col. 1)"},
+{"tipo": "PUB", "data": "1965-07-13", "descricao": "Publicação Original [Diário Oficial da União de 13/07/1965] (p. 6561, col. 3)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1965-12-16", "nome": "Lei nº 4.903 de 16/12/1965", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1965/lei-4903-1965-12-16"},

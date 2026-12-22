@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1991/lei-8392-1991-12-30",
 "urn": "urn:lex:br:federal:lei:1991-12-30;8392",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "550268",
 "nome": "Lei nº 8.392 de 30/12/1991",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1991-12-31", "descricao": "Publicação Original [Diário Oficial da União de 31/12/1991] (p. 31181, col. 1)"}
+{"tipo": "PUB", "data": "1991-12-31", "descricao": "Publicação Original [Diário Oficial da União de 31/12/1991] (p. 31181, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1994-06-30", "nome": "Medida Provisória nº 542 de 30/06/1994", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}]},

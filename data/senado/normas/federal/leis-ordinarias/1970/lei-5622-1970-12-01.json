@@ -1,0 +1,18 @@
+{
+"id": "federal/leis-ordinarias/1970/lei-5622-1970-12-01",
+"urn": "urn:lex:br:federal:lei:1970-12-01;5622",
+"consultado_em": "2026-12-22",
+"codigo": "547494",
+"nome": "Lei nº 5.622 de 01/12/1970",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "RET", "data": "1970-12-11", "descricao": "Retificação [Diário Oficial da União de 11/12/1970] (p. 10539, col. 3)"},
+{"tipo": "REP", "data": "1970-12-25", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 25/12/1970] (p. 2, col. 8)"},
+{"tipo": "PUB", "data": "1970-12-02", "descricao": "Publicação Original [Diário Oficial da União de 02/12/1970] (p. 10257, col. 1)"}
+],
+"alteracoes": [
+{"data": "1979-05-16", "nome": "Lei nº 6.646 de 16/05/1979", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1979/lei-6646-1979-05-16"},
+{"data": "1982-04-13", "nome": "Lei nº 6.983 de 13/04/1982", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1982/lei-6983-1982-04-13"}
+],
+"controle": []
+}

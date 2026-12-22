@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1972/lei-5824-1972-11-14",
 "urn": "urn:lex:br:federal:lei:1972-11-14;5824",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "547700",
 "nome": "Lei nº 5.824 de 14/11/1972",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1972-11-21", "descricao": "Retificação [Diário Oficial da União de 21/11/1972] (p. 10353, col. 4)"},
 {"tipo": "PUB", "data": "1972-11-17", "descricao": "Publicação Original [Diário Oficial da União de 17/11/1972] (p. 10241, col. 2)"}
 ],
 "alteracoes": [

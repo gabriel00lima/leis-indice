@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1978/lei-6583-1978-10-20",
 "urn": "urn:lex:br:federal:lei:1978-10-20;6583",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "548459",
 "nome": "Lei nº 6.583 de 20/10/1978",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1978-10-24", "descricao": "Publicação Original [Diário Oficial da União de 24/10/1978] (p. 17129, col. 2)"}
+{"tipo": "RET", "data": "1978-10-31", "descricao": "Retificação [Diário Oficial da União de 31/10/1978] (p. 17505, col. 1)"},
+{"tipo": "PUB", "data": "1978-10-24", "descricao": "Publicação Original [Diário Oficial da União de 24/10/1978] (p. 17129, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1980-01-30", "nome": "Decreto nº 84.444 de 30/01/1980", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1995/lei-9131-1995-11-24",
 "urn": "urn:lex:br:federal:lei:1995-11-24;9131",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "551007",
 "nome": "Lei nº 9.131 de 24/11/1995",
 "apelidos": [
 "Lei do Provão (1995)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1995-11-25", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 25/11/1995 - nº 225-A] (p. 19257, col. 1)"}
+{"tipo": "PUB", "data": "1995-11-25", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 25/11/1995 - nº 225-A] (p. 19257, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1995-12-07", "nome": "Decreto nº 1.734 de 07/12/1995", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 7", "art": "7", "acao": "regulamentou"}]},

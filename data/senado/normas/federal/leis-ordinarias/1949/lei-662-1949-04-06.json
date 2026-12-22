@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1949/lei-662-1949-04-06",
 "urn": "urn:lex:br:federal:lei:1949-04-06;662",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "542212",
 "nome": "Lei nº 662 de 06/04/1949",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1949-04-13", "descricao": "Publicação Original [Diário Oficial da União de 13/04/1949] (p. 5545, col. 2)"}
+{"tipo": "PUB", "data": "1949-04-13", "descricao": "Publicação Original [Diário Oficial da União de 13/04/1949] (p. 5545, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1950-12-08", "nome": "Lei nº 1.266 de 08/12/1950", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1950/lei-1266-1950-12-08"},

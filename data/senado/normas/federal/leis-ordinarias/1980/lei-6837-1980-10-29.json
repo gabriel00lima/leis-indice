@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1980/lei-6837-1980-10-29",
 "urn": "urn:lex:br:federal:lei:1980-10-29;6837",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "548713",
 "nome": "Lei nº 6.837 de 29/10/1980",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1980-10-31", "descricao": "Retificação [Diário Oficial da União de 31/10/1980] (p. 21761, col. 1)"},
 {"tipo": "PUB", "data": "1980-10-30", "descricao": "Publicação Original [Diário Oficial da União de 30/10/1980] (p. 21649, col. 1)"}
 ],
 "alteracoes": [

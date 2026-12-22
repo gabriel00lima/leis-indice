@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1959/lei-3643-1959-10-14",
 "urn": "urn:lex:br:federal:lei:1959-10-14;3643",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "545459",
 "nome": "Lei nº 3.643 de 14/10/1959",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1959-10-16", "descricao": "Publicação Original [Diário Oficial da União de 16/10/1959] (p. 22025, col. 1)"}
+{"tipo": "RET", "data": "1959-10-19", "descricao": "Retificação [Diário Oficial da União de 19/10/1959] (p. 22161, col. 1)"},
+{"tipo": "PUB", "data": "1959-10-16", "descricao": "Publicação Original [Diário Oficial da União de 16/10/1959] (p. 22025, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1961-01-30", "nome": "Lei nº 3.879 de 30/01/1961", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1961/lei-3879-1961-01-30"},

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2008/lei-11732-2008-06-30",
 "urn": "urn:lex:br:federal:lei:2008-06-30;11732",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "582154",
 "nome": "Lei nº 11.732 de 30/06/2008",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2008-07-01", "descricao": "Publicação Original [Diário Oficial da União de 01/07/2008] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2008-07-01", "descricao": "Publicação Original [Diário Oficial da União de 01/07/2008] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2008-12-18", "nome": "Decreto nº 6.702 de 18/12/2008", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "regulamentou"}]},

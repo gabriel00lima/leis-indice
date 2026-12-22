@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/2015/lei-13155-2015-08-04",
 "urn": "urn:lex:br:federal:lei:2015-08-04;13155",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-22",
 "codigo": "584967",
 "nome": "Lei nº 13.155 de 04/08/2015",
 "apelidos": [
 "Lei de Responsabilidade Fiscal do Esporte (LRFE)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2015-08-05", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 05/08/2015] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "2015-08-05", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 05/08/2015] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2015-10-02", "nome": "Medida Provisória nº 695 de 02/10/2015", "tipo": "Legislação Correlata", "dispositivos": []},
