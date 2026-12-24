@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1966/del-18-1966-08-24",
 "urn": "urn:lex:br:federal:decreto.lei:1966-08-24;18",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "522678",
 "nome": "Decreto-Lei nº 18 de 24/08/1966",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1966-09-05", "descricao": "Retificação [Diário Oficial da União de 05/09/1966] (p. 10205, col. 1)"},
 {"tipo": "PUB", "data": "1966-08-25", "descricao": "Publicação Original [Diário Oficial da União de 25/08/1966] (p. 9780, col. 2)"}
 ],
 "alteracoes": [

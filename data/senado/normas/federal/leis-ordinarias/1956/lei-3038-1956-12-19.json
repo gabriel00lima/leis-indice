@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1956/lei-3038-1956-12-19",
 "urn": "urn:lex:br:federal:lei:1956-12-19;3038",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "544891",
 "nome": "Lei nº 3.038 de 19/12/1956",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1956-12-20", "descricao": "Retificação [Diário Oficial da União de 20/12/1956] (p. 24201, col. 4)"},
 {"tipo": "PUB", "data": "1956-12-19", "descricao": "Publicação Original [Diário Oficial da União de 19/12/1956] (p. 24104, col. 2)"}
 ],
 "alteracoes": [

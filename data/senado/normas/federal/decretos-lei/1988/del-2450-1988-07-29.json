@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1988/del-2450-1988-07-29",
 "urn": "urn:lex:br:federal:decreto.lei:1988-07-29;2450",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "527513",
 "nome": "Decreto-Lei nº 2.450 de 29/07/1988",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1988-07-30", "descricao": "Publicação Original [Diário Oficial da União de 30/07/1988] (p. 14313, col. 1)"}
+{"tipo": "PUB", "data": "1988-07-30", "descricao": "Publicação Original [Diário Oficial da União de 30/07/1988] (p. 14313, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1988-09-01", "nome": "Decreto-Lei nº 2.470 de 01/09/1988", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}], "id": "federal/decretos-lei/1988/del-2470-1988-09-01"},

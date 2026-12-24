@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1979/lei-6703-1979-10-26",
 "urn": "urn:lex:br:federal:lei:1979-10-26;6703",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "548579",
 "nome": "Lei nº 6.703 de 26/10/1979",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1979-11-02", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 02/11/1979] (p. 4, col. 6)"},
 {"tipo": "PUB", "data": "1979-10-29", "descricao": "Publicação Original [Diário Oficial da União de 29/10/1979] (p. 15881, col. 1)"}
 ],
 "alteracoes": [

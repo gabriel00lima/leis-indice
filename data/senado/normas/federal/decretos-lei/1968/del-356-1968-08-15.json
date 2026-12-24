@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1968/del-356-1968-08-15",
 "urn": "urn:lex:br:federal:decreto.lei:1968-08-15;356",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "523348",
 "nome": "Decreto-Lei nº 356 de 15/08/1968",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1968-08-16", "descricao": "Publicação Original [Diário Oficial da União de 16/08/1968] (p. 7257, col. 1)"}
+{"tipo": "PUB", "data": "1968-08-16", "descricao": "Publicação Original [Diário Oficial da União de 16/08/1968] (p. 7257, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1968-10-15", "nome": "Decreto Legislativo nº 46 de 15/10/1968", "tipo": "Aprovação de Texto", "dispositivos": []},

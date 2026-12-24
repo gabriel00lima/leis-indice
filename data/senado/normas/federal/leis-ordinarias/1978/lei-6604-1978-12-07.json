@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1978/lei-6604-1978-12-07",
 "urn": "urn:lex:br:federal:lei:1978-12-07;6604",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "548480",
 "nome": "Lei nº 6.604 de 07/12/1978",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1978-12-12", "descricao": "Publicação Original [Diário Oficial da União de 12/12/1978] (p. 19909, col. 1)"}
+{"tipo": "PUB", "data": "1978-12-12", "descricao": "Publicação Original [Diário Oficial da União de 12/12/1978] (p. 19909, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1982-12-06", "nome": "Lei nº 7.060 de 06/12/1982", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 9", "art": "9", "acao": "alterou"}], "id": "federal/leis-ordinarias/1982/lei-7060-1982-12-06"},

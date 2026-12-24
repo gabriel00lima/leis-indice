@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1979/del-1680-1979-03-28",
 "urn": "urn:lex:br:federal:decreto.lei:1979-03-28;1680",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "525981",
 "nome": "Decreto-Lei nº 1.680 de 28/03/1979",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1979-03-29", "descricao": "Publicação Original [Diário Oficial da União de 29/03/1979] (p. 4617, col. 1)"}
+{"tipo": "PUB", "data": "1979-03-29", "descricao": "Publicação Original [Diário Oficial da União de 29/03/1979] (p. 4617, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1979-06-19", "nome": "Decreto Legislativo nº 46 de 19/06/1979", "tipo": "Aprovação de Texto", "dispositivos": []},

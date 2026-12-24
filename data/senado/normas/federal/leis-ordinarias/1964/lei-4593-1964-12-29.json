@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4593-1964-12-29",
 "urn": "urn:lex:br:federal:lei:1964-12-29;4593",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "546446",
 "nome": "Lei nº 4.593 de 29/12/1964",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1965-01-05", "descricao": "Publicação Original [Diário Oficial da União de 05/01/1965] (p. 33, col. 1)"}
+{"tipo": "RET", "data": "1965-01-20", "descricao": "Retificação [Diário Oficial da União de 20/01/1965] (p. 681, col. 1)"},
+{"tipo": "PUB", "data": "1965-01-05", "descricao": "Publicação Original [Diário Oficial da União de 05/01/1965] (p. 33, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1965-12-13", "nome": "Decreto nº 57.419 de 13/12/1965", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

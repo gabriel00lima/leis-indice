@@ -1,13 +1,14 @@
 {
 "id": "federal/leis-complementares/2015/lcp-151-2015-08-05",
 "urn": "urn:lex:br:federal:lei.complementar:2015-08-05;151",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "572906",
 "nome": "Lei Complementar nº 151 de 05/08/2015",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "VET", "data": "2015-11-26", "descricao": "Publicação de Veto Rejeitado [Diário Oficial da União de 26/11/2015] (p. 1, col. 1)"},
 {"tipo": "PUB", "data": "2015-08-06", "descricao": "Publicação Original [Diário Oficial da União de 06/08/2015] (p. 1, col. 1)"},
-{"tipo": "VET", "data": "2015-11-26", "descricao": "Publicação de Veto Rejeitado [Diário Oficial da União de 26/11/2015] (p. 1, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [],
 "controle": [

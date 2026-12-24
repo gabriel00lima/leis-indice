@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1983/del-2067-1983-11-09",
 "urn": "urn:lex:br:federal:decreto.lei:1983-11-09;2067",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "526743",
 "nome": "Decreto-Lei nº 2.067 de 09/11/1983",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1983-11-10", "descricao": "Publicação Original [Diário Oficial da União de 10/11/1983] (p. 19001, col. 1)"}
+{"tipo": "PUB", "data": "1983-11-10", "descricao": "Publicação Original [Diário Oficial da União de 10/11/1983] (p. 19001, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1984-05-02", "nome": "Decreto Legislativo nº 7 de 02/05/1984", "tipo": "Aprovação de Texto", "dispositivos": []},

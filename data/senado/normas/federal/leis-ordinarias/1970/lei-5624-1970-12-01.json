@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1970/lei-5624-1970-12-01",
 "urn": "urn:lex:br:federal:lei:1970-12-01;5624",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "547496",
 "nome": "Lei nº 5.624 de 01/12/1970",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1970-12-04", "descricao": "Retificação [Diário Oficial da União de 04/12/1970] (p. 10331, col. 2)"},
 {"tipo": "PUB", "data": "1970-12-02", "descricao": "Publicação Original [Diário Oficial da União de 02/12/1970] (p. 10257, col. 3)"}
 ],
 "alteracoes": [

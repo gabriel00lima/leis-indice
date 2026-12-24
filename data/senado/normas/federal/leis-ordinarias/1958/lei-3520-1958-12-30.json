@@ -1,12 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1958/lei-3520-1958-12-30",
 "urn": "urn:lex:br:federal:lei:1958-12-30;3520",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "545336",
 "nome": "Lei nº 3.520 de 30/12/1958",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1958-12-30", "descricao": "Publicação Original [Diário Oficial da União de 30/12/1958] (p. 27496, col. 4)"}
+{"tipo": "RET", "data": "1959-06-30", "descricao": "Retificação [Diário Oficial da União de 30/06/1959] (p. 14945, col. 1)"},
+{"tipo": "RET", "data": "1959-06-22", "descricao": "Retificação [Diário Oficial da União de 22/06/1959] (p. 14209, col. 3)"},
+{"tipo": "PUB", "data": "1958-12-30", "descricao": "Publicação Original [Diário Oficial da União de 30/12/1958] (p. 27496, col. 4)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1961-05-20", "nome": "Decreto nº 50.642 de 20/05/1961", "tipo": "Legislação Correlata", "dispositivos": []},

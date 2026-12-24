@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1966/del-2-1966-01-14",
 "urn": "urn:lex:br:federal:decreto.lei:1966-01-14;2",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "522647",
 "nome": "Decreto-Lei nº 2 de 14/01/1966",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1966-02-11", "descricao": "Retificação (Seq. 0) [Diário Oficial da União de 11/02/1966] (p. 1696, col. 1)"},
 {"tipo": "PUB", "data": "1966-01-17", "descricao": "Publicação Original [Diário Oficial da União de 17/01/1966] (p. 523, col. 1)"}
 ],
 "alteracoes": [

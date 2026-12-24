@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1960/lei-3835-1960-12-13",
 "urn": "urn:lex:br:federal:lei:1960-12-13;3835",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "545661",
 "nome": "Lei nº 3.835 de 13/12/1960",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1960-12-13", "descricao": "Publicação Original [Diário Oficial da União de 13/12/1960] (p. 15869, col. 1)"}
+{"tipo": "RET", "data": "1960-12-19", "descricao": "Retificação (Seq. 0) [Diário Oficial da União de 19/12/1960] (p. 16077, col. 4)"},
+{"tipo": "PUB", "data": "1960-12-13", "descricao": "Publicação Original [Diário Oficial da União de 13/12/1960] (p. 15869, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1961-01-27", "nome": "Decreto nº 50.148 de 27/01/1961", "tipo": "Aprovação de Estatuto", "dispositivos": []},

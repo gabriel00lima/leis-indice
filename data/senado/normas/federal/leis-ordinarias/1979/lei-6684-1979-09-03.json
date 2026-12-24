@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1979/lei-6684-1979-09-03",
 "urn": "urn:lex:br:federal:lei:1979-09-03;6684",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "548560",
 "nome": "Lei nº 6.684 de 03/09/1979",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1979-09-04", "descricao": "Publicação Original [Diário Oficial da União de 04/09/1979] (p. 12761, col. 1)"}
+{"tipo": "PUB", "data": "1979-09-04", "descricao": "Publicação Original [Diário Oficial da União de 04/09/1979] (p. 12761, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1980-08-06", "nome": "Decreto nº 85.005 de 06/08/1980", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

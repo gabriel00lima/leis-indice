@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1968/lei-5414-1968-04-10",
 "urn": "urn:lex:br:federal:lei:1968-04-10;5414",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "547278",
 "nome": "Lei nº 5.414 de 10/04/1968",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1968-04-16", "descricao": "Retificação [Diário Oficial da União de 16/04/1968] (p. 2977, col. 4)"},
 {"tipo": "PUB", "data": "1968-04-10", "descricao": "Publicação Original [Diário Oficial da União de 10/04/1968] (p. 2891, col. 2)"}
 ],
 "alteracoes": [

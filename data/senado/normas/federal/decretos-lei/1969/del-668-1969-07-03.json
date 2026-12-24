@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1969/del-668-1969-07-03",
 "urn": "urn:lex:br:federal:decreto.lei:1969-07-03;668",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "523963",
 "nome": "Decreto-Lei nº 668 de 03/07/1969",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1969-07-08", "descricao": "Retificação [Diário Oficial da União de 08/07/1969] (p. 5762, col. 1)"},
 {"tipo": "PUB", "data": "1969-07-04", "descricao": "Publicação Original [Diário Oficial da União de 04/07/1969] (p. 5649, col. 1)"}
 ],
 "alteracoes": [

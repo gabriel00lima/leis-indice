@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1979/del-1722-1979-12-03",
 "urn": "urn:lex:br:federal:decreto.lei:1979-12-03;1722",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "526054",
 "nome": "Decreto-Lei nº 1.722 de 03/12/1979",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1979-12-04", "descricao": "Publicação Original [Diário Oficial da União de 04/12/1979] (p. 18140, col. 1)"}
+{"tipo": "PUB", "data": "1979-12-04", "descricao": "Publicação Original [Diário Oficial da União de 04/12/1979] (p. 18140, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1980-05-15", "nome": "Decreto Legislativo nº 34 de 15/05/1980", "tipo": "Aprovação de Texto", "dispositivos": []},

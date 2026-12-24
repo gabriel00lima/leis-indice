@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1993/lei-8748-1993-12-09",
 "urn": "urn:lex:br:federal:lei:1993-12-09;8748",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "550624",
 "nome": "Lei nº 8.748 de 09/12/1993",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1993-12-10", "descricao": "Publicação Original [Diário Oficial da União de 10/12/1993] (p. 18939, col. 2)"}
+{"tipo": "PUB", "data": "1993-12-10", "descricao": "Publicação Original [Diário Oficial da União de 10/12/1993] (p. 18939, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1996-12-18", "nome": "Medida Provisória nº 1.542 de 18/12/1996", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3, caput, Item 2", "art": "3", "acao": "alterou"}]},

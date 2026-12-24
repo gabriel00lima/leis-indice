@@ -1,14 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1999/lei-9883-1999-12-07",
 "urn": "urn:lex:br:federal:lei:1999-12-07;9883",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "551759",
 "nome": "Lei nº 9.883 de 07/12/1999",
 "apelidos": [
 "Lei da Agência Brasileira de Inteligência (ABIN) (1999)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "1999-12-08", "descricao": "Publicação Original [Diário Oficial da União de 08/12/1999] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "1999-12-08", "descricao": "Publicação Original [Diário Oficial da União de 08/12/1999] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2000-01-13", "nome": "Medida Provisória nº 1.999-14 de 13/01/2000", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}]},
@@ -47,7 +48,8 @@
 {"data": "2016-11-17", "nome": "Decreto nº 8.905 de 17/11/2016", "tipo": "Legislação Correlata", "dispositivos": []},
 {"data": "2021-08-24", "nome": "Decreto nº 10.778 de 24/08/2021", "tipo": "Legislação Correlata", "dispositivos": []},
 {"data": "2023-09-06", "nome": "Decreto nº 11.693 de 06/09/2023", "tipo": "Legislação Correlata", "dispositivos": []},
-{"data": "2023-12-06", "nome": "Decreto nº 11.816 de 06/12/2023", "tipo": "Delegação de Competência", "dispositivos": [{"dispositivo": "Art. 8, § 2", "art": "8", "acao": "dispositivo com competência delegada"}]}
+{"data": "2023-12-06", "nome": "Decreto nº 11.816 de 06/12/2023", "tipo": "Delegação de Competência", "dispositivos": [{"dispositivo": "Art. 8, § 2", "art": "8", "acao": "dispositivo com competência delegada"}]},
+{"data": "2026-12-03", "nome": "Medida Provisória nº 1.405 de 03/12/2026", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3, caput", "art": "3", "acao": "alterou"}, {"dispositivo": "Art. 5, caput", "art": "5", "acao": "alterou"}, {"dispositivo": "Art. 8, § 2", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 9-A, caput", "art": "9-a", "acao": "alterou"}, {"dispositivo": "Art. 9-A, § 1", "art": "9-a", "acao": "alterou"}, {"dispositivo": "Art. 14, caput", "art": "14", "acao": "alterou"}]}
 ],
 "controle": [
 {"data": "2020-08-13", "nome": "Acórdão da Ação Direta de Inconstitucionalidade nº 6.529 de 13/08/2020", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 4, Parágrafo Único", "art": "4", "efeito": "interpretacao-conforme", "texto": "Declaração de Interpretação conforme a Constituição"}], "decisao": {"classe": "ADI", "numero": "6529"}}

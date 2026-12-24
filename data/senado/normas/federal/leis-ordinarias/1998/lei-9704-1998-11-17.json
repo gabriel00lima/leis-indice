@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1998/lei-9704-1998-11-17",
 "urn": "urn:lex:br:federal:lei:1998-11-17;9704",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "551580",
 "nome": "Lei nº 9.704 de 17/11/1998",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1998-11-18", "descricao": "Publicação Original [Diário Oficial da União de 18/11/1998] (p. 3, col. 1)"}
+{"tipo": "PUB", "data": "1998-11-18", "descricao": "Publicação Original [Diário Oficial da União de 18/11/1998] (p. 3, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2000-04-06", "nome": "Medida Provisória nº 1.984-16 de 06/04/2000", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1, § 2", "art": "1", "acao": "alterou"}]},

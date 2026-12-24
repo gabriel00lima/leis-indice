@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1962/lei-4170-1962-12-05",
 "urn": "urn:lex:br:federal:lei:1962-12-05;4170",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "546012",
 "nome": "Lei nº 4.170 de 05/12/1962",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1963-01-03", "descricao": "Retificação [Diário Oficial da União de 03/01/1963] (p. 37, col. 1)"},
 {"tipo": "PUB", "data": "1962-12-24", "descricao": "Publicação Original [Diário Oficial da União de 24/12/1962] (p. 13157, col. 1)"}
 ],
 "alteracoes": [

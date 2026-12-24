@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1973/lei-5914-1973-08-31",
 "urn": "urn:lex:br:federal:lei:1973-08-31;5914",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "547790",
 "nome": "Lei nº 5.914 de 31/08/1973",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1973-09-28", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 28/09/1973] (p. 9, col. 8)"},
 {"tipo": "PUB", "data": "1973-09-03", "descricao": "Publicação Original [Diário Oficial da União de 03/09/1973] (p. 8793, col. 1)"}
 ],
 "alteracoes": [

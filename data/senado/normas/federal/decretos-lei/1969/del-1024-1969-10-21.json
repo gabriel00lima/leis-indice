@@ -1,11 +1,13 @@
 {
 "id": "federal/decretos-lei/1969/del-1024-1969-10-21",
 "urn": "urn:lex:br:federal:decreto.lei:1969-10-21;1024",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "524671",
 "nome": "Decreto-Lei nº 1.024 de 21/10/1969",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1969-11-19", "descricao": "Retificação [Diário Oficial da União de 19/11/1969] (p. 9970, col. 2)"},
+{"tipo": "RET", "data": "1969-11-11", "descricao": "Retificação [Diário Oficial da União de 11/11/1969] (p. 9737, col. 3)"},
 {"tipo": "PUB", "data": "1969-10-21", "descricao": "Publicação Original [Diário Oficial da União de 21/10/1969] (p. 8944, col. 1)"}
 ],
 "alteracoes": [

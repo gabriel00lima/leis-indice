@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1987/del-2396-1987-12-21",
 "urn": "urn:lex:br:federal:decreto.lei:1987-12-21;2396",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "527405",
 "nome": "Decreto-Lei nº 2.396 de 21/12/1987",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1987-12-22", "descricao": "Publicação Original [Diário Oficial da União de 22/12/1987] (p. 22228, col. 1)"}
+{"tipo": "PUB", "data": "1987-12-22", "descricao": "Publicação Original [Diário Oficial da União de 22/12/1987] (p. 22228, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1988-02-10", "nome": "Decreto-Lei nº 2.413 de 10/02/1988", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 5", "art": "5", "acao": "revogou"}, {"dispositivo": "Art. 10, caput", "art": "10", "acao": "revogou"}, {"dispositivo": "Art. 10, § 1", "art": "10", "acao": "revogou"}, {"dispositivo": "Art. 10, § 2", "art": "10", "acao": "revogou"}], "id": "federal/decretos-lei/1988/del-2413-1988-02-10"},

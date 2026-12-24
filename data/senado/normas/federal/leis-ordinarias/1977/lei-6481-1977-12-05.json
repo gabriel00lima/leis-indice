@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1977/lei-6481-1977-12-05",
 "urn": "urn:lex:br:federal:lei:1977-12-05;6481",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "548357",
 "nome": "Lei nº 6.481 de 05/12/1977",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1977-12-06", "descricao": "Publicação Original [Diário Oficial da União de 06/12/1977] (p. 16705, col. 1)"}
+{"tipo": "PUB", "data": "1977-12-06", "descricao": "Publicação Original [Diário Oficial da União de 06/12/1977] (p. 16705, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1979-12-04", "nome": "Lei nº 6.732 de 04/12/1979", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1979/lei-6732-1979-12-04"},

@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1969/del-815-1969-09-04",
 "urn": "urn:lex:br:federal:decreto.lei:1969-09-04;815",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "524256",
 "nome": "Decreto-Lei nº 815 de 04/09/1969",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1969-09-18", "descricao": "Retificação [Diário Oficial da União de 18/09/1969] (p. 7885, col. 3)"},
 {"tipo": "PUB", "data": "1969-09-05", "descricao": "Publicação Original [Diário Oficial da União de 05/09/1969] (p. 7524, col. 1)"}
 ],
 "alteracoes": [

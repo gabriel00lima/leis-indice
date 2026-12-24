@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1973/del-1264-1973-03-01",
 "urn": "urn:lex:br:federal:decreto.lei:1973-03-01;1264",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "525149",
 "nome": "Decreto-Lei nº 1.264 de 01/03/1973",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1973-03-15", "descricao": "Retificação [Diário Oficial da União de 15/03/1973] (p. 2606, col. 1)"},
 {"tipo": "PUB", "data": "1973-03-02", "descricao": "Publicação Original [Diário Oficial da União de 02/03/1973] (p. 2217, col. 2)"}
 ],
 "alteracoes": [

@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1981/del-1866-1981-03-09",
 "urn": "urn:lex:br:federal:decreto.lei:1981-03-09;1866",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "526341",
 "nome": "Decreto-Lei nº 1.866 de 09/03/1981",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1981-03-10", "descricao": "Publicação Original [Diário Oficial da União de 10/03/1981] (p. 4685, col. 1)"}
+{"tipo": "PUB", "data": "1981-03-10", "descricao": "Publicação Original [Diário Oficial da União de 10/03/1981] (p. 4685, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1981-04-29", "nome": "Decreto nº 85.952 de 29/04/1981", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

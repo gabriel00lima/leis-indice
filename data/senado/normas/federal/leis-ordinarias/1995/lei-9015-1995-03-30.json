@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1995/lei-9015-1995-03-30",
 "urn": "urn:lex:br:federal:lei:1995-03-30;9015",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "550891",
 "nome": "Lei nº 9.015 de 30/03/1995",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1995-03-31", "descricao": "Publicação Original [Diário Oficial da União de 31/03/1995] (p. 4574, col. 2)"}
+{"tipo": "PUB", "data": "1995-03-31", "descricao": "Publicação Original [Diário Oficial da União de 31/03/1995] (p. 4574, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1995-04-12", "nome": "Medida Provisória nº 968 de 12/04/1995", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 3", "art": "3", "acao": "alterou"}]},

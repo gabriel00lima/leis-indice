@@ -1,13 +1,14 @@
 {
 "id": "federal/leis-ordinarias/2010/lei-12191-2010-01-13",
 "urn": "urn:lex:br:federal:lei:2010-01-13;12191",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "575833",
 "nome": "Lei nº 12.191 de 13/01/2010",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "2010-01-15", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 15/01/2010] (p. 4, col. 2)"},
 {"tipo": "PUB", "data": "2010-01-14", "descricao": "Publicação Original [Diário Oficial da União de 14/01/2010] (p. 1, col. 2)"},
-{"tipo": "RET", "data": "2010-01-15", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 15/01/2010] (p. 4, col. 2)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [],
 "controle": [

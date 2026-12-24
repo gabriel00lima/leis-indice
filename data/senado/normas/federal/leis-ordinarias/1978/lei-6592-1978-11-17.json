@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1978/lei-6592-1978-11-17",
 "urn": "urn:lex:br:federal:lei:1978-11-17;6592",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "548468",
 "nome": "Lei nº 6.592 de 17/11/1978",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1978-12-22", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 22/12/1978] (p. 1, col. 5)"},
 {"tipo": "PUB", "data": "1978-11-21", "descricao": "Publicação Original [Diário Oficial da União de 21/11/1978] (p. 18633, col. 1)"}
 ],
 "alteracoes": [

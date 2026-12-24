@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1975/lei-6282-1975-12-09",
 "urn": "urn:lex:br:federal:lei:1975-12-09;6282",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "548158",
 "nome": "Lei nº 6.282 de 09/12/1975",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1975-12-10", "descricao": "Publicação Original [Diário Oficial da União de 10/12/1975] (p. 16398, col. 1)"}
+{"tipo": "PUB", "data": "1975-12-10", "descricao": "Publicação Original [Diário Oficial da União de 10/12/1975] (p. 16398, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1978-10-24", "nome": "Lei nº 6.584 de 24/10/1978", "tipo": "Permanente de Prorrogação de Prazo da Norma no Todo", "dispositivos": [], "id": "federal/leis-ordinarias/1978/lei-6584-1978-10-24"},

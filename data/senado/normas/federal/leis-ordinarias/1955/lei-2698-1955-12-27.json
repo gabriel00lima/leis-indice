@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1955/lei-2698-1955-12-27",
 "urn": "urn:lex:br:federal:lei:1955-12-27;2698",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "544514",
 "nome": "Lei nº 2.698 de 27/12/1955",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1955-12-30", "descricao": "Publicação Original [Diário Oficial da União de 30/12/1955] (p. 23873, col. 1)"}
+{"tipo": "PUB", "data": "1955-12-30", "descricao": "Publicação Original [Diário Oficial da União de 30/12/1955] (p. 23873, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1956-04-03", "nome": "Decreto nº 38.963 de 03/04/1956", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

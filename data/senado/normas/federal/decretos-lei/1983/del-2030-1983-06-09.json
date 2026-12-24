@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1983/del-2030-1983-06-09",
 "urn": "urn:lex:br:federal:decreto.lei:1983-06-09;2030",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "526669",
 "nome": "Decreto-Lei nº 2.030 de 09/06/1983",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1983-06-10", "descricao": "Publicação Original [Diário Oficial da União de 10/06/1983] (p. 9930, col. 2)"}
+{"tipo": "PUB", "data": "1983-06-10", "descricao": "Publicação Original [Diário Oficial da União de 10/06/1983] (p. 9930, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1983-09-05", "nome": "Decreto Legislativo nº 63 de 05/09/1983", "tipo": "Aprovação de Texto", "dispositivos": []},

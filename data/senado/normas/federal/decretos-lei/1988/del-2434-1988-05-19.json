@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1988/del-2434-1988-05-19",
 "urn": "urn:lex:br:federal:decreto.lei:1988-05-19;2434",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "527481",
 "nome": "Decreto-Lei nº 2.434 de 19/05/1988",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1988-05-20", "descricao": "Publicação Original [Diário Oficial da União de 20/05/1988] (p. 8852, col. 2)"}
+{"tipo": "PUB", "data": "1988-05-20", "descricao": "Publicação Original [Diário Oficial da União de 20/05/1988] (p. 8852, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1989-06-06", "nome": "Decreto Legislativo nº 9 de 06/06/1989", "tipo": "Aprovação de Texto", "dispositivos": []},

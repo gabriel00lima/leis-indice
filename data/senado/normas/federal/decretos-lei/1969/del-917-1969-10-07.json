@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1969/del-917-1969-10-07",
 "urn": "urn:lex:br:federal:decreto.lei:1969-10-07;917",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "524459",
 "nome": "Decreto-Lei nº 917 de 07/10/1969",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1969-10-08", "descricao": "Publicação Original [Diário Oficial da União de 08/10/1969] (p. 8489, col. 4)"}
+{"tipo": "PUB", "data": "1969-10-08", "descricao": "Publicação Original [Diário Oficial da União de 08/10/1969] (p. 8489, col. 4)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1981-12-22", "nome": "Decreto nº 86.765 de 22/12/1981", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

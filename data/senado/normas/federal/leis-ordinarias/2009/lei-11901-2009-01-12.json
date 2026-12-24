@@ -1,0 +1,15 @@
+{
+"id": "federal/leis-ordinarias/2009/lei-11901-2009-01-12",
+"urn": "urn:lex:br:federal:lei:2009-01-12;11901",
+"consultado_em": "2026-12-24",
+"codigo": "583526",
+"nome": "Lei nº 11.901 de 12/01/2009",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "PUB", "data": "2009-01-13", "descricao": "Publicação Original [Diário Oficial da União de 13/01/2009] (p. 1, col. 1)"}
+],
+"alteracoes": [
+{"data": "2016-07-29", "nome": "Lei nº 13.328 de 29/07/2016", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/2016/lei-13328-2016-07-29"}
+],
+"controle": []
+}

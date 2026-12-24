@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1995/lei-9192-1995-12-21",
 "urn": "urn:lex:br:federal:lei:1995-12-21;9192",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "551068",
 "nome": "Lei nº 9.192 de 21/12/1995",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1995-12-22", "descricao": "Publicação Original [Diário Oficial da União de 22/12/1995] (p. 21817, col. 1)"}
+{"tipo": "PUB", "data": "1995-12-22", "descricao": "Publicação Original [Diário Oficial da União de 22/12/1995] (p. 21817, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1996-05-23", "nome": "Decreto nº 1.916 de 23/05/1996", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

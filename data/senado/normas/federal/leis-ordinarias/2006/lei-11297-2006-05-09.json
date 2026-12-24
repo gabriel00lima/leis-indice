@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/2006/lei-11297-2006-05-09",
 "urn": "urn:lex:br:federal:lei:2006-05-09;11297",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "572082",
 "nome": "Lei nº 11.297 de 09/05/2006",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "2006-05-10", "descricao": "Publicação Original [Diário Oficial da União de 10/05/2006] (p. 1, col. 2)"}
+{"tipo": "PUB", "data": "2006-05-10", "descricao": "Publicação Original [Diário Oficial da União de 10/05/2006] (p. 1, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2008-05-09", "nome": "Medida Provisória nº 427 de 09/05/2008", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 4", "art": "4", "acao": "alterou"}, {"dispositivo": "Art. 5", "art": "5", "acao": "alterou"}, {"dispositivo": "Art. 6", "art": "6", "acao": "alterou"}, {"dispositivo": "Art. 8", "art": "8", "acao": "alterou"}, {"dispositivo": "Art. 8, Parágrafo Único", "art": "8", "acao": "alterou"}]},

@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1982/del-1984-1982-12-28",
 "urn": "urn:lex:br:federal:decreto.lei:1982-12-28;1984",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "526577",
 "nome": "Decreto-Lei nº 1.984 de 28/12/1982",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1982-12-30", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 30/12/1982] (p. 2, col. 2)"},
 {"tipo": "PUB", "data": "1982-12-29", "descricao": "Publicação Original [Diário Oficial da União de 29/12/1982] (p. 24554, col. 2)"}
 ],
 "alteracoes": [

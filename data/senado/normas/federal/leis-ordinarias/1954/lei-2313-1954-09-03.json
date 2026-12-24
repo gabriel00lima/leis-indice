@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1954/lei-2313-1954-09-03",
 "urn": "urn:lex:br:federal:lei:1954-09-03;2313",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "544100",
 "nome": "Lei nº 2.313 de 03/09/1954",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1954-09-13", "descricao": "Publicação Original [Diário Oficial da União de 13/09/1954] (p. 15337, col. 1)"}
+{"tipo": "PUB", "data": "1954-09-13", "descricao": "Publicação Original [Diário Oficial da União de 13/09/1954] (p. 15337, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1956-11-21", "nome": "Decreto nº 40.395 de 21/11/1956", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

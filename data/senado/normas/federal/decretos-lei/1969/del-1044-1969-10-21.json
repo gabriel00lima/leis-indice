@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1969/del-1044-1969-10-21",
 "urn": "urn:lex:br:federal:decreto.lei:1969-10-21;1044",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "524711",
 "nome": "Decreto-Lei nº 1.044 de 21/10/1969",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1969-11-11", "descricao": "Retificação [Diário Oficial da União de 11/11/1969] (p. 9738, col. 3)"},
 {"tipo": "PUB", "data": "1969-10-21", "descricao": "Publicação Original [Diário Oficial da União de 21/10/1969] (p. 8956, col. 3)"}
 ],
 "alteracoes": [

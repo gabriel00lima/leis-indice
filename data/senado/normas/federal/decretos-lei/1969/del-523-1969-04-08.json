@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1969/del-523-1969-04-08",
 "urn": "urn:lex:br:federal:decreto.lei:1969-04-08;523",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "523681",
 "nome": "Decreto-Lei nº 523 de 08/04/1969",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1969-04-11", "descricao": "Retificação [Diário Oficial da União de 11/04/1969] (p. 3082, col. 4)"},
 {"tipo": "PUB", "data": "1969-04-09", "descricao": "Publicação Original [Diário Oficial da União de 09/04/1969] (p. 2993, col. 1)"}
 ],
 "alteracoes": [

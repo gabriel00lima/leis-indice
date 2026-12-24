@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1995/lei-9094-1995-09-14",
 "urn": "urn:lex:br:federal:lei:1995-09-14;9094",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "550970",
 "nome": "Lei nº 9.094 de 14/09/1995",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1995-09-15", "descricao": "Publicação Original [Diário Oficial da União de 15/09/1995] (p. 14277, col. 1)"}
+{"tipo": "PUB", "data": "1995-09-15", "descricao": "Publicação Original [Diário Oficial da União de 15/09/1995] (p. 14277, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1996-11-29", "nome": "Medida Provisória nº 1.504-9 de 29/11/1996", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 2", "art": "2", "acao": "alterou"}]},

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1998/lei-9701-1998-11-17",
 "urn": "urn:lex:br:federal:lei:1998-11-17;9701",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "551577",
 "nome": "Lei nº 9.701 de 17/11/1998",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1998-11-18", "descricao": "Publicação Original [Diário Oficial da União de 18/11/1998] (p. 1, col. 1)"}
+{"tipo": "PUB", "data": "1998-11-18", "descricao": "Publicação Original [Diário Oficial da União de 18/11/1998] (p. 1, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1999-01-28", "nome": "Medida Provisória nº 1.807 de 28/01/1999", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1, caput, Inciso 2", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 1, § 2", "art": "1", "acao": "alterou"}]},

@@ -1,13 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1968/lei-5536-1968-11-21",
 "urn": "urn:lex:br:federal:lei:1968-11-21;5536",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "547405",
 "nome": "Lei nº 5.536 de 21/11/1968",
 "apelidos": [
 "Lei da Censura (1968)"
 ],
 "publicacoes": [
+{"tipo": "RET", "data": "1968-11-27", "descricao": "Retificação [Diário Oficial da União de 27/11/1968] (p. 10291, col. 3)"},
 {"tipo": "PUB", "data": "1968-11-22", "descricao": "Publicação Original [Diário Oficial da União de 22/11/1968] (p. 10177, col. 1)"}
 ],
 "alteracoes": [

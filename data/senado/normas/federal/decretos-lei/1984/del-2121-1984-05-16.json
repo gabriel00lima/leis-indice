@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1984/del-2121-1984-05-16",
 "urn": "urn:lex:br:federal:decreto.lei:1984-05-16;2121",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "526851",
 "nome": "Decreto-Lei nº 2.121 de 16/05/1984",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1984-05-17", "descricao": "Publicação Original [Diário Oficial da União de 17/05/1984] (p. 6961, col. 1)"}
+{"tipo": "PUB", "data": "1984-05-17", "descricao": "Publicação Original [Diário Oficial da União de 17/05/1984] (p. 6961, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1984-06-05", "nome": "Decreto-Lei nº 2.123 de 05/06/1984", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}, {"dispositivo": "Art. 2", "art": "2", "acao": "alterou"}], "id": "federal/decretos-lei/1984/del-2123-1984-06-05"},

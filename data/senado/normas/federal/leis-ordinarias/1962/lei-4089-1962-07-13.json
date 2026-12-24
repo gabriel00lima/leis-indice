@@ -1,11 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1962/lei-4089-1962-07-13",
 "urn": "urn:lex:br:federal:lei:1962-07-13;4089",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "545927",
 "nome": "Lei nº 4.089 de 13/07/1962",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1962-07-24", "descricao": "Retificação [Diário Oficial da União de 24/07/1962] (p. 7837, col. 2)"},
+{"tipo": "VET", "data": "1962-11-20", "descricao": "Publicação de Veto Rejeitado [Diário Oficial da União de 20/11/1962] (p. 11973, col. 1)"},
 {"tipo": "PUB", "data": "1962-07-20", "descricao": "Publicação Original [Diário Oficial da União de 20/07/1962] (p. 7735, col. 1)"}
 ],
 "alteracoes": [

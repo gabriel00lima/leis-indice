@@ -1,0 +1,17 @@
+{
+"id": "federal/leis-complementares/2020/lcp-176-2020-12-29",
+"urn": "urn:lex:br:federal:lei.complementar:2020-12-29;176",
+"consultado_em": "2026-12-24",
+"codigo": "33037478",
+"nome": "Lei Complementar nº 176 de 29/12/2020",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "ANX", "data": "2020-12-29", "descricao": "Publicação Original de Anexo (002 - Anexo II) [Diário Oficial da União - Edição Extra de 29/12/2020 - nº 248-B] (p. 1, col. 2)"},
+{"tipo": "ANX", "data": "2020-12-29", "descricao": "Publicação Original de Anexo (001 - Anexo I) [Diário Oficial da União - Edição Extra de 29/12/2020 - nº 248-B] (p. 1, col. 2)"},
+{"tipo": "PUB", "data": "2020-12-29", "descricao": "Publicação Original [Diário Oficial da União - Edição Extra de 29/12/2020 - nº 248-B] (p. 1, col. 1)"}
+],
+"alteracoes": [
+{"data": "2026-11-24", "nome": "Lei Complementar nº 239 de 24/11/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, § 6", "art": "1", "acao": "acrescentou"}]}
+],
+"controle": []
+}

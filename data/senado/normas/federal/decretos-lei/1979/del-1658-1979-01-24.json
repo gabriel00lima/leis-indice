@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1979/del-1658-1979-01-24",
 "urn": "urn:lex:br:federal:decreto.lei:1979-01-24;1658",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "525937",
 "nome": "Decreto-Lei nº 1.658 de 24/01/1979",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1979-01-24", "descricao": "Publicação Original [Diário Oficial da União de 24/01/1979] (p. 1169, col. 1)"}
+{"tipo": "PUB", "data": "1979-01-24", "descricao": "Publicação Original [Diário Oficial da União de 24/01/1979] (p. 1169, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1979-12-03", "nome": "Decreto-Lei nº 1.722 de 03/12/1979", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1, § 2", "art": "1", "acao": "alterou"}], "id": "federal/decretos-lei/1979/del-1722-1979-12-03"}

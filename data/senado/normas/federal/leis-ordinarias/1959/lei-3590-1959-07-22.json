@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1959/lei-3590-1959-07-22",
 "urn": "urn:lex:br:federal:lei:1959-07-22;3590",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-24",
 "codigo": "545406",
 "nome": "Lei nº 3.590 de 22/07/1959",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1959-07-31", "descricao": "Retificação [Diário Oficial da União de 31/07/1959] (p. 16889, col. 4)"},
 {"tipo": "PUB", "data": "1959-07-23", "descricao": "Publicação Original [Diário Oficial da União de 23/07/1959] (p. 16305, col. 1)"}
 ],
 "alteracoes": [

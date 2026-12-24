@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1969/del-432-1969-01-23",
 "urn": "urn:lex:br:federal:decreto.lei:1969-01-23;432",
-"consultado_em": "2026-11-06",
+"consultado_em": "2026-12-24",
 "codigo": "523500",
 "nome": "Decreto-Lei nº 432 de 23/01/1969",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1969-01-29", "descricao": "Retificação [Diário Oficial da União de 29/01/1969] (p. 1001, col. 4)"},
 {"tipo": "PUB", "data": "1969-01-24", "descricao": "Publicação Original [Diário Oficial da União de 24/01/1969] (p. 857, col. 1)"}
 ],
 "alteracoes": [

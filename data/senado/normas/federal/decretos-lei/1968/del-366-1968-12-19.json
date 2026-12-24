@@ -1,0 +1,16 @@
+{
+"id": "federal/decretos-lei/1968/del-366-1968-12-19",
+"urn": "urn:lex:br:federal:decreto.lei:1968-12-19;366",
+"consultado_em": "2026-12-24",
+"codigo": "523368",
+"nome": "Decreto-Lei nº 366 de 19/12/1968",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "PUB", "data": "1968-12-19", "descricao": "Publicação Original [Diário Oficial da União de 19/12/1968] (p. 10953, col. 2)"}
+],
+"alteracoes": [
+{"data": "1969-01-10", "nome": "Decreto-Lei nº 416 de 10/01/1969", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/decretos-lei/1969/del-416-1969-01-10"},
+{"data": "1978-09-18", "nome": "Lei nº 6.562 de 18/09/1978", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "revogou"}, {"dispositivo": "Art. 4", "art": "4", "acao": "revogou"}], "id": "federal/leis-ordinarias/1978/lei-6562-1978-09-18"}
+],
+"controle": []
+}
