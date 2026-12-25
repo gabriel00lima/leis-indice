@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1961/lei-3868-1961-01-30",
 "urn": "urn:lex:br:federal:lei:1961-01-30;3868",
-"consultado_em": "2026-11-08",
+"consultado_em": "2026-12-25",
 "codigo": "545699",
 "nome": "Lei nº 3.868 de 30/01/1961",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1961-02-10", "descricao": "Retificação [Diário Oficial da União de 10/02/1961] (p. 1193, col. 3)"},
 {"tipo": "PUB", "data": "1961-01-30", "descricao": "Publicação Original [Diário Oficial da União de 30/01/1961] (p. 833, col. 1)"}
 ],
 "alteracoes": [

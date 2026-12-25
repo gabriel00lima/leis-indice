@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1965/lei-4621-1965-04-30",
 "urn": "urn:lex:br:federal:lei:1965-04-30;4621",
-"consultado_em": "2026-11-08",
+"consultado_em": "2026-12-25",
 "codigo": "546474",
 "nome": "Lei nº 4.621 de 30/04/1965",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1965-04-30", "descricao": "Publicação Original [Diário Oficial da União de 30/04/1965] (p. 4193, col. 3)"}
+{"tipo": "RET", "data": "1965-05-05", "descricao": "Retificação [Diário Oficial da União de 05/05/1965] (p. 4341, col. 2)"},
+{"tipo": "PUB", "data": "1965-04-30", "descricao": "Publicação Original [Diário Oficial da União de 30/04/1965] (p. 4193, col. 3)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1965-05-14", "nome": "Decreto nº 56.284 de 14/05/1965", "tipo": "Legislação Correlata", "dispositivos": []},

@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1988/del-2442-1988-06-23",
 "urn": "urn:lex:br:federal:decreto.lei:1988-06-23;2442",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-25",
 "codigo": "527497",
 "nome": "Decreto-Lei nº 2.442 de 23/06/1988",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1988-06-24", "descricao": "Publicação Original [Diário Oficial da União de 24/06/1988] (p. 11593, col. 1)"}
+{"tipo": "PUB", "data": "1988-06-24", "descricao": "Publicação Original [Diário Oficial da União de 24/06/1988] (p. 11593, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1988-10-03", "nome": "Decreto-Lei nº 2.480 de 03/10/1988", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}], "id": "federal/decretos-lei/1988/del-2480-1988-10-03"},

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1956/lei-3039-1956-12-20",
 "urn": "urn:lex:br:federal:lei:1956-12-20;3039",
-"consultado_em": "2026-11-08",
+"consultado_em": "2026-12-25",
 "codigo": "544892",
 "nome": "Lei nº 3.039 de 20/12/1956",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1956-12-20", "descricao": "Publicação Original [Diário Oficial da União de 20/12/1956] (p. 24201, col. 2)"}
+{"tipo": "PUB", "data": "1956-12-20", "descricao": "Publicação Original [Diário Oficial da União de 20/12/1956] (p. 24201, col. 2)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1957-09-03", "nome": "Decreto nº 42.218 de 03/09/1957", "tipo": "Legislação Correlata", "dispositivos": []},

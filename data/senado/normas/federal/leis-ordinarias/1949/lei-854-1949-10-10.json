@@ -1,13 +1,15 @@
 {
 "id": "federal/leis-ordinarias/1949/lei-854-1949-10-10",
 "urn": "urn:lex:br:federal:lei:1949-10-10;854",
-"consultado_em": "2026-11-08",
+"consultado_em": "2026-12-25",
 "codigo": "542434",
 "nome": "Lei nº 854 de 10/10/1949",
 "apelidos": [
 "Lei Baleeiro (1949)"
 ],
 "publicacoes": [
+{"tipo": "RET", "data": "1949-10-22", "descricao": "Retificação [Diário Oficial da União de 22/10/1949] (p. 15041, col. 1)"},
+{"tipo": "RET", "data": "1949-10-17", "descricao": "Retificação [Diário Oficial da União de 17/10/1949] (p. 14745, col. 1)"},
 {"tipo": "PUB", "data": "1949-10-15", "descricao": "Publicação Original [Diário Oficial da União de 15/10/1949] (p. 14697, col. 4)"}
 ],
 "alteracoes": [

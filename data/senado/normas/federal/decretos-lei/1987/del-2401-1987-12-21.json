@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1987/del-2401-1987-12-21",
 "urn": "urn:lex:br:federal:decreto.lei:1987-12-21;2401",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-25",
 "codigo": "527415",
 "nome": "Decreto-Lei nº 2.401 de 21/12/1987",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1987-12-22", "descricao": "Publicação Original [Diário Oficial da União de 22/12/1987] (p. 22233, col. 1)"}
+{"tipo": "PUB", "data": "1987-12-22", "descricao": "Publicação Original [Diário Oficial da União de 22/12/1987] (p. 22233, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1988-05-24", "nome": "Decreto-Lei nº 2.437 de 24/05/1988", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}], "id": "federal/decretos-lei/1988/del-2437-1988-05-24"},

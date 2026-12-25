@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1984/del-2111-1984-04-04",
 "urn": "urn:lex:br:federal:decreto.lei:1984-04-04;2111",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-25",
 "codigo": "526831",
 "nome": "Decreto-Lei nº 2.111 de 04/04/1984",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1984-04-05", "descricao": "Publicação Original [Diário Oficial da União de 05/04/1984] (p. 4865, col. 1)"}
+{"tipo": "PUB", "data": "1984-04-05", "descricao": "Publicação Original [Diário Oficial da União de 05/04/1984] (p. 4865, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1984-04-04", "nome": "Decreto nº 89.522 de 04/04/1984", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

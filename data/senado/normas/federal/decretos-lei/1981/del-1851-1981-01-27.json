@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1981/del-1851-1981-01-27",
 "urn": "urn:lex:br:federal:decreto.lei:1981-01-27;1851",
-"consultado_em": "2026-11-07",
+"consultado_em": "2026-12-25",
 "codigo": "526311",
 "nome": "Decreto-Lei nº 1.851 de 27/01/1981",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1981-01-29", "descricao": "Publicação Original [Diário Oficial da União de 29/01/1981] (p. 1865, col. 1)"}
+{"tipo": "PUB", "data": "1981-01-29", "descricao": "Publicação Original [Diário Oficial da União de 29/01/1981] (p. 1865, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1981-08-17", "nome": "Decreto Legislativo nº 37 de 17/08/1981", "tipo": "Aprovação de Texto", "dispositivos": []},

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1949/lei-794-1949-08-29",
 "urn": "urn:lex:br:federal:lei:1949-08-29;794",
-"consultado_em": "2026-11-08",
+"consultado_em": "2026-12-25",
 "codigo": "542365",
 "nome": "Lei nº 794 de 29/08/1949",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1949-09-02", "descricao": "Publicação Original [Diário Oficial da União de 02/09/1949] (p. 12745, col. 1)"}
+{"tipo": "PUB", "data": "1949-09-02", "descricao": "Publicação Original [Diário Oficial da União de 02/09/1949] (p. 12745, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1952-03-20", "nome": "Lei nº 1.580 de 20/03/1952", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1952/lei-1580-1952-03-20"},

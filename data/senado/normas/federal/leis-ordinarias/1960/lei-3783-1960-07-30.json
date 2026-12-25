@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1960/lei-3783-1960-07-30",
 "urn": "urn:lex:br:federal:lei:1960-07-30;3783",
-"consultado_em": "2026-11-08",
+"consultado_em": "2026-12-25",
 "codigo": "545605",
 "nome": "Lei nº 3.783 de 30/07/1960",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1960-08-18", "descricao": "Retificação [Diário Oficial da União de 18/08/1960] (p. 11509, col. 1)"},
 {"tipo": "PUB", "data": "1960-08-01", "descricao": "Publicação Original [Diário Oficial da União de 01/08/1960] (p. 10877, col. 1)"}
 ],
 "alteracoes": [
