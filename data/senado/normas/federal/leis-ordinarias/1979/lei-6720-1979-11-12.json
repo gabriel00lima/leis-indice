@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1979/lei-6720-1979-11-12",
 "urn": "urn:lex:br:federal:lei:1979-11-12;6720",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "548596",
 "nome": "Lei nº 6.720 de 12/11/1979",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1979-11-23", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 23/11/1979] (p. 7, col. 0)"},
 {"tipo": "PUB", "data": "1979-11-13", "descricao": "Publicação Original [Diário Oficial da União de 13/11/1979] (p. 16787, col. 2)"}
 ],
 "alteracoes": [

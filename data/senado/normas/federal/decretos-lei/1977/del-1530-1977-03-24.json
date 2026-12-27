@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1977/del-1530-1977-03-24",
 "urn": "urn:lex:br:federal:decreto.lei:1977-03-24;1530",
-"consultado_em": "2026-11-08",
+"consultado_em": "2026-12-27",
 "codigo": "525681",
 "nome": "Decreto-Lei nº 1.530 de 24/03/1977",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1977-03-25", "descricao": "Publicação Original [Diário Oficial da União de 25/03/1977] (p. 3475, col. 1)"}
+{"tipo": "PUB", "data": "1977-03-25", "descricao": "Publicação Original [Diário Oficial da União de 25/03/1977] (p. 3475, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1977-05-26", "nome": "Decreto Legislativo nº 45 de 26/05/1977", "tipo": "Aprovação de Texto", "dispositivos": []},

@@ -1,12 +1,13 @@
 {
 "id": "federal/decretos-lei/1987/del-2347-1987-07-23",
 "urn": "urn:lex:br:federal:decreto.lei:1987-07-23;2347",
-"consultado_em": "2026-11-08",
+"consultado_em": "2026-12-27",
 "codigo": "527307",
 "nome": "Decreto-Lei nº 2.347 de 23/07/1987",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1987-07-24", "descricao": "Publicação Original [Diário Oficial da União de 24/07/1987] (p. 11767, col. 1)"}
+{"tipo": "PUB", "data": "1987-07-24", "descricao": "Publicação Original [Diário Oficial da União de 24/07/1987] (p. 11767, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1987-10-22", "nome": "Decreto nº 95.077 de 22/10/1987", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

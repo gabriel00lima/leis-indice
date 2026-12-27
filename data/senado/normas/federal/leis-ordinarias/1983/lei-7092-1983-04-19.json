@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1983/lei-7092-1983-04-19",
 "urn": "urn:lex:br:federal:lei:1983-04-19;7092",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "548968",
 "nome": "Lei nº 7.092 de 19/04/1983",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1983-05-20", "descricao": "Retificação [Diário Oficial da União de 20/05/1983] (p. 8509, col. 1)"},
 {"tipo": "PUB", "data": "1983-04-20", "descricao": "Publicação Original [Diário Oficial da União de 20/04/1983] (p. 6401, col. 1)"}
 ],
 "alteracoes": [

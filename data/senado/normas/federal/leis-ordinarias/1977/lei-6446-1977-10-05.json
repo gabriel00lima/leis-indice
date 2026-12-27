@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1977/lei-6446-1977-10-05",
 "urn": "urn:lex:br:federal:lei:1977-10-05;6446",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "548322",
 "nome": "Lei nº 6.446 de 05/10/1977",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1977-10-07", "descricao": "Publicação Original [Diário Oficial da União de 07/10/1977] (p. 13473, col. 1)"}
+{"tipo": "PUB", "data": "1977-10-07", "descricao": "Publicação Original [Diário Oficial da União de 07/10/1977] (p. 13473, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1981-12-21", "nome": "Decreto-Lei nº 1.899 de 21/12/1981", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 5", "art": "5", "acao": "alterou"}], "id": "federal/decretos-lei/1981/del-1899-1981-12-21"},

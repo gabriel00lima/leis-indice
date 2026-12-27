@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1972/lei-5832-1972-12-01",
 "urn": "urn:lex:br:federal:lei:1972-12-01;5832",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "547708",
 "nome": "Lei nº 5.832 de 01/12/1972",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1972-12-22", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 22/12/1972] (p. 1, col. 5)"},
 {"tipo": "PUB", "data": "1972-12-04", "descricao": "Publicação Original [Diário Oficial da União de 04/12/1972] (p. 10769, col. 3)"}
 ],
 "alteracoes": [

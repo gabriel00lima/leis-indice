@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1967/lei-5343-1967-10-28",
 "urn": "urn:lex:br:federal:lei:1967-10-28;5343",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "547206",
 "nome": "Lei nº 5.343 de 28/10/1967",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1967-11-07", "descricao": "Retificação [Diário Oficial da União de 07/11/1967] (p. 11271, col. 4)"},
 {"tipo": "PUB", "data": "1967-10-31", "descricao": "Publicação Original [Diário Oficial da União de 31/10/1967] (p. 11031, col. 3)"}
 ],
 "alteracoes": [

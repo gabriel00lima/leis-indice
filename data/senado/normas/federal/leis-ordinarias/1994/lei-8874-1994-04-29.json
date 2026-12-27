@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1994/lei-8874-1994-04-29",
 "urn": "urn:lex:br:federal:lei:1994-04-29;8874",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "550750",
 "nome": "Lei nº 8.874 de 29/04/1994",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1994-04-30", "descricao": "Publicação Original [Diário Oficial da União de 30/04/1994] (p. 6453, col. 1)"}
+{"tipo": "PUB", "data": "1994-04-30", "descricao": "Publicação Original [Diário Oficial da União de 30/04/1994] (p. 6453, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1996-12-19", "nome": "Medida Provisória nº 1.562 de 19/12/1996", "tipo": "Alteração Provisória", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "alterou"}]},

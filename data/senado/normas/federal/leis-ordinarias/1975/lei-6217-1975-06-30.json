@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1975/lei-6217-1975-06-30",
 "urn": "urn:lex:br:federal:lei:1975-06-30;6217",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "548093",
 "nome": "Lei nº 6.217 de 30/06/1975",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1975-07-02", "descricao": "Publicação Original [Diário Oficial da União de 02/07/1975] (p. 7993, col. 1)"}
+{"tipo": "PUB", "data": "1975-07-02", "descricao": "Publicação Original [Diário Oficial da União de 02/07/1975] (p. 7993, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1979-06-07", "nome": "Lei nº 6.658 de 07/06/1979", "tipo": "Alteração Permanente", "dispositivos": [], "id": "federal/leis-ordinarias/1979/lei-6658-1979-06-07"},

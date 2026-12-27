@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1973/lei-5934-1973-11-08",
 "urn": "urn:lex:br:federal:lei:1973-11-08;5934",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "547810",
 "nome": "Lei nº 5.934 de 08/11/1973",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1973-12-07", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 07/12/1973] (p. 9, col. 0)"},
 {"tipo": "PUB", "data": "1973-11-09", "descricao": "Publicação Original [Diário Oficial da União de 09/11/1973] (p. 11441, col. 1)"}
 ],
 "alteracoes": [

@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1975/lei-6270-1975-11-26",
 "urn": "urn:lex:br:federal:lei:1975-11-26;6270",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "548146",
 "nome": "Lei nº 6.270 de 26/11/1975",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1975-12-26", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 26/12/1975] (p. 2, col. 5)"},
 {"tipo": "PUB", "data": "1975-11-27", "descricao": "Publicação Original [Diário Oficial da União de 27/11/1975] (p. 15881, col. 1)"}
 ],
 "alteracoes": [

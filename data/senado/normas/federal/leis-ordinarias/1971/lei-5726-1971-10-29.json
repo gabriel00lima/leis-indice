@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1971/lei-5726-1971-10-29",
 "urn": "urn:lex:br:federal:lei:1971-10-29;5726",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "547599",
 "nome": "Lei nº 5.726 de 29/10/1971",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1971-11-01", "descricao": "Publicação Original [Diário Oficial da União de 01/11/1971] (p. 8769, col. 1)"}
+{"tipo": "REP", "data": "1971-11-26", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 26/11/1971] (p. 8, col. 0)"},
+{"tipo": "PUB", "data": "1971-11-01", "descricao": "Publicação Original [Diário Oficial da União de 01/11/1971] (p. 8769, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1971-12-27", "nome": "Decreto nº 69.845 de 27/12/1971", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

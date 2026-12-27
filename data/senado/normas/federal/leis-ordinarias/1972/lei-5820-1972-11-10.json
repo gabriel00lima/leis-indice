@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1972/lei-5820-1972-11-10",
 "urn": "urn:lex:br:federal:lei:1972-11-10;5820",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "547696",
 "nome": "Lei nº 5.820 de 10/11/1972",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1972-12-01", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 01/12/1972] (p. 8, col. 3)"},
 {"tipo": "PUB", "data": "1972-11-10", "descricao": "Publicação Original [Diário Oficial da União de 10/11/1972] (p. 10009, col. 1)"}
 ],
 "alteracoes": [

@@ -1,12 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1974/lei-6198-1974-12-26",
 "urn": "urn:lex:br:federal:lei:1974-12-26;6198",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "548074",
 "nome": "Lei nº 6.198 de 26/12/1974",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1974-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1974] (p. 15013, col. 1)"}
+{"tipo": "PUB", "data": "1974-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1974] (p. 15013, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1976-01-06", "nome": "Decreto nº 76.986 de 06/01/1976", "tipo": "Regulamentação Permanente de Norma", "dispositivos": []},

@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1971/del-1188-1971-09-21",
 "urn": "urn:lex:br:federal:decreto.lei:1971-09-21;1188",
-"consultado_em": "2026-11-08",
+"consultado_em": "2026-12-27",
 "codigo": "524997",
 "nome": "Decreto-Lei nº 1.188 de 21/09/1971",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1971-10-15", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 15/10/1971] (p. 2, col. 5)"},
 {"tipo": "PUB", "data": "1971-09-22", "descricao": "Publicação Original [Diário Oficial da União de 22/09/1971] (p. 7681, col. 1)"}
 ],
 "alteracoes": [

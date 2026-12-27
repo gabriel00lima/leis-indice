@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1966/del-4-1966-02-07",
 "urn": "urn:lex:br:federal:decreto.lei:1966-02-07;4",
-"consultado_em": "2026-11-08",
+"consultado_em": "2026-12-27",
 "codigo": "522651",
 "nome": "Decreto-Lei nº 4 de 07/02/1966",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1966-02-11", "descricao": "Republicação Integral [Diário Oficial da União de 11/02/1966] (p. 1691, col. 1)"},
 {"tipo": "PUB", "data": "1966-02-07", "descricao": "Publicação Original [Diário Oficial da União de 07/02/1966] (p. 1435, col. 1)"}
 ],
 "alteracoes": [

@@ -1,11 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1973/lei-5958-1973-12-10",
 "urn": "urn:lex:br:federal:lei:1973-12-10;5958",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "547834",
 "nome": "Lei nº 5.958 de 10/12/1973",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1973-12-31", "descricao": "Retificação [Diário Oficial da União de 31/12/1973] (p. 13548, col. 2)"},
+{"tipo": "REP", "data": "1974-01-04", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 04/01/1974] (p. 1, col. 2)"},
 {"tipo": "PUB", "data": "1973-12-11", "descricao": "Publicação Original [Diário Oficial da União de 11/12/1973] (p. 12649, col. 1)"}
 ],
 "alteracoes": [

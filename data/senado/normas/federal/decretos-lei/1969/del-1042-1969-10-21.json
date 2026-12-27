@@ -1,11 +1,12 @@
 {
 "id": "federal/decretos-lei/1969/del-1042-1969-10-21",
 "urn": "urn:lex:br:federal:decreto.lei:1969-10-21;1042",
-"consultado_em": "2026-11-08",
+"consultado_em": "2026-12-27",
 "codigo": "524707",
 "nome": "Decreto-Lei nº 1.042 de 21/10/1969",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1969-10-29", "descricao": "Retificação [Diário Oficial da União de 29/10/1969] (p. 9226, col. 1)"},
 {"tipo": "PUB", "data": "1969-10-21", "descricao": "Publicação Original [Diário Oficial da União de 21/10/1969] (p. 8955, col. 4)"}
 ],
 "alteracoes": [

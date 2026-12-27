@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1971/lei-5727-1971-11-04",
 "urn": "urn:lex:br:federal:lei:1971-11-04;5727",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "547600",
 "nome": "Lei nº 5.727 de 04/11/1971",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1971-11-26", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 26/11/1971] (p. 8, col. 9)"},
 {"tipo": "PUB", "data": "1971-11-08", "descricao": "Publicação Original [Diário Oficial da União de 08/11/1971] (p. 8969, col. 1)"}
 ],
 "alteracoes": [

@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1972/lei-5844-1972-12-06",
 "urn": "urn:lex:br:federal:lei:1972-12-06;5844",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "547720",
 "nome": "Lei nº 5.844 de 06/12/1972",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1972-12-29", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 29/12/1972] (p. 2, col. 4)"},
 {"tipo": "PUB", "data": "1972-12-06", "descricao": "Publicação Original [Diário Oficial da União de 06/12/1972] (p. 10892, col. 4)"}
 ],
 "alteracoes": [

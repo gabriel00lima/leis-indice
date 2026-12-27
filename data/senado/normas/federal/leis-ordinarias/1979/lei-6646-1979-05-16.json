@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1979/lei-6646-1979-05-16",
 "urn": "urn:lex:br:federal:lei:1979-05-16;6646",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "548522",
 "nome": "Lei nº 6.646 de 16/05/1979",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1979-05-25", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 25/05/1979] (p. 1, col. 6)"},
 {"tipo": "PUB", "data": "1979-05-17", "descricao": "Publicação Original [Diário Oficial da União de 17/05/1979] (p. 6905, col. 1)"}
 ],
 "alteracoes": [

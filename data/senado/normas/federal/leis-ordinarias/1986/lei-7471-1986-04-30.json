@@ -1,11 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1986/lei-7471-1986-04-30",
 "urn": "urn:lex:br:federal:lei:1986-04-30;7471",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "549347",
 "nome": "Lei nº 7.471 de 30/04/1986",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1986-05-07", "descricao": "Retificação [Diário Oficial da União de 07/05/1986] (p. 6565, col. 2)"},
+{"tipo": "REP", "data": "1986-05-05", "descricao": "Republicação Integral [Diário Oficial da União de 05/05/1986] (p. 6373, col. 1)"},
 {"tipo": "PUB", "data": "1986-05-02", "descricao": "Publicação Original [Diário Oficial da União de 02/05/1986] (p. 6293, col. 2)"}
 ],
 "alteracoes": [

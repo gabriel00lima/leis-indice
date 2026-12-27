@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1979/lei-6678-1979-08-14",
 "urn": "urn:lex:br:federal:lei:1979-08-14;6678",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-27",
 "codigo": "548554",
 "nome": "Lei nº 6.678 de 14/08/1979",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1979-08-24", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 24/08/1979] (p. 4, col. 1)"},
 {"tipo": "PUB", "data": "1979-08-15", "descricao": "Publicação Original [Diário Oficial da União de 15/08/1979] (p. 11545, col. 1)"}
 ],
 "alteracoes": [
