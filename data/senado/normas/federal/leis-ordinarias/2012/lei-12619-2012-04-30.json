@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-ordinarias/2012/lei-12619-2012-04-30",
 "urn": "urn:lex:br:federal:lei:2012-04-30;12619",
-"consultado_em": "2026-11-09",
+"consultado_em": "2026-12-28",
 "codigo": "589542",
 "nome": "Lei nº 12.619 de 30/04/2012",
 "apelidos": [
@@ -10,7 +10,8 @@
 "Estatuto do Motorista (2012)"
 ],
 "publicacoes": [
-{"tipo": "PUB", "data": "2012-05-02", "descricao": "Publicação Original [Diário Oficial da União de 02/05/2012] (p. 5, col. 1)"}
+{"tipo": "PUB", "data": "2012-05-02", "descricao": "Publicação Original [Diário Oficial da União de 02/05/2012] (p. 5, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "2015-03-02", "nome": "Lei nº 13.103 de 02/03/2015", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "revogou"}, {"dispositivo": "Art. 2", "art": "2", "acao": "revogou"}, {"dispositivo": "Art. 9", "art": "9", "acao": "revogou"}], "id": "federal/leis-ordinarias/2015/lei-13103-2015-03-02"},

@@ -1,0 +1,16 @@
+{
+"id": "federal/decretos-lei/1942/del-4146-1942-03-04",
+"urn": "urn:lex:br:federal:decreto.lei:1942-03-04;4146",
+"consultado_em": "2026-12-28",
+"codigo": "529232",
+"nome": "Decreto-Lei nº 4.146 de 04/03/1942",
+"apelidos": [],
+"publicacoes": [
+{"tipo": "REP", "data": "1942-12-31", "descricao": "Republicação Integral [Coleção de Leis do Brasil de 31/12/1942 - vol. 001] (p. 253, col. 1)"},
+{"tipo": "PUB", "data": "1942-03-06", "descricao": "Publicação Original [Diário Oficial da União de 06/03/1942] (p. 3533, col. 1)"}
+],
+"alteracoes": [
+{"data": "2017-12-26", "nome": "Lei nº 13.575 de 26/12/2017", "tipo": "Novo Tratamento Permanente da Matéria", "dispositivos": [{"dispositivo": "Art. 1", "art": "1", "acao": "com novo tratamento da matéria"}], "id": "federal/leis-ordinarias/2017/lei-13575-2017-12-26"}
+],
+"controle": []
+}
