@@ -1,13 +1,13 @@
 {
 "id": "federal/decretos-lei/1979/del-1716-1979-11-21",
 "urn": "urn:lex:br:federal:decreto.lei:1979-11-21;1716",
-"consultado_em": "2026-11-10",
+"consultado_em": "2026-12-29",
 "codigo": "526042",
 "nome": "Decreto-Lei nº 1.716 de 21/11/1979",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1979-11-22", "descricao": "Publicação Original [Diário Oficial da União de 22/11/1979] (p. 17381, col. 1)"},
-{"tipo": "RET", "data": "1979-11-28", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 28/11/1979] (p. 17769, col. 2)"}
+{"tipo": "RET", "data": "1979-11-28", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 28/11/1979] (p. 17769, col. 2)"},
+{"tipo": "PUB", "data": "1979-11-22", "descricao": "Publicação Original [Diário Oficial da União de 22/11/1979] (p. 17381, col. 1)"}
 ],
 "alteracoes": [
 {"data": "1980-05-06", "nome": "Decreto Legislativo nº 21 de 06/05/1980", "tipo": "Aprovação de Texto", "dispositivos": []},

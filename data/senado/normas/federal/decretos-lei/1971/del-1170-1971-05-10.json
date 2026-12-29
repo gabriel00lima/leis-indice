@@ -1,12 +1,14 @@
 {
 "id": "federal/decretos-lei/1971/del-1170-1971-05-10",
 "urn": "urn:lex:br:federal:decreto.lei:1971-05-10;1170",
-"consultado_em": "2026-11-10",
+"consultado_em": "2026-12-29",
 "codigo": "524961",
 "nome": "Decreto-Lei nº 1.170 de 10/05/1971",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1971-05-11", "descricao": "Publicação Original [Diário Oficial da União de 11/05/1971] (p. 3521, col. 1)"}
+{"tipo": "REP", "data": "1971-05-28", "descricao": "Republicação Integral [Boletim do Ministério do Exército de 28/05/1971] (p. 2, col. 3)"},
+{"tipo": "PUB", "data": "1971-05-11", "descricao": "Publicação Original [Diário Oficial da União de 11/05/1971] (p. 3521, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1971-06-18", "nome": "Decreto Legislativo nº 42 de 18/06/1971", "tipo": "Aprovação de Texto", "dispositivos": []},

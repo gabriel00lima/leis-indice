@@ -1,13 +1,14 @@
 {
 "id": "federal/decretos-lei/1988/del-2446-1988-06-30",
 "urn": "urn:lex:br:federal:decreto.lei:1988-06-30;2446",
-"consultado_em": "2026-11-10",
+"consultado_em": "2026-12-29",
 "codigo": "527505",
 "nome": "Decreto-Lei nº 2.446 de 30/06/1988",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1988-07-05", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 05/07/1988] (p. 12321, col. 1)"},
 {"tipo": "PUB", "data": "1988-07-01", "descricao": "Publicação Original [Diário Oficial da União de 01/07/1988] (p. 12100, col. 2)"},
-{"tipo": "RET", "data": "1988-07-05", "descricao": "Retificação (Seq. 1) [Diário Oficial da União de 05/07/1988] (p. 12321, col. 1)"}
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1988-08-25", "nome": "Decreto-Lei nº 2.457 de 25/08/1988", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 2", "art": "2", "acao": "prorrogação de prazo"}], "id": "federal/decretos-lei/1988/del-2457-1988-08-25"},

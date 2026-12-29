@@ -1,7 +1,7 @@
 {
 "id": "federal/leis-complementares/2026/lcp-235-2026-08-27",
 "urn": "urn:lex:br:federal:lei.complementar:2026-08-27;235",
-"consultado_em": "2026-11-11",
+"consultado_em": "2026-12-29",
 "codigo": "43717839",
 "nome": "Lei Complementar nº 235 de 27/08/2026",
 "apelidos": [],
@@ -10,7 +10,8 @@
 ],
 "alteracoes": [
 {"data": "2026-09-16", "nome": "Decreto nº 13.119 de 16/09/2026", "tipo": "Regulamentação Permanente de Norma", "dispositivos": [{"dispositivo": "Art. 2, § 5", "art": "2", "acao": "regulamentou"}, {"dispositivo": "Art. 2, § 6", "art": "2", "acao": "regulamentou"}]},
-{"data": "2026-09-23", "nome": "Decreto nº 13.127 de 23/09/2026", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 2, § 7", "art": "2", "acao": "correlato"}]}
+{"data": "2026-09-23", "nome": "Decreto nº 13.127 de 23/09/2026", "tipo": "Legislação Correlata", "dispositivos": [{"dispositivo": "Art. 2, § 7", "art": "2", "acao": "correlato"}]},
+{"data": "2026-11-24", "nome": "Lei Complementar nº 239 de 24/11/2026", "tipo": "Alteração Permanente", "dispositivos": [{"dispositivo": "Art. 14, caput, Inciso 3", "art": "14", "acao": "acrescentou"}, {"dispositivo": "Art. 14, § 1", "art": "14", "acao": "acrescentou"}, {"dispositivo": "Art. 14, § 2", "art": "14", "acao": "acrescentou"}, {"dispositivo": "Art. 14, § 3", "art": "14", "acao": "acrescentou"}]}
 ],
 "controle": []
 }
