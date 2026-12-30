@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1947/lei-14-1947-02-07",
 "urn": "urn:lex:br:federal:lei:1947-02-07;14",
-"consultado_em": "2026-11-11",
+"consultado_em": "2026-12-30",
 "codigo": "540829",
 "nome": "Lei nº 14 de 07/02/1947",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1947-02-10", "descricao": "Retificação [Diário Oficial da União de 10/02/1947] (p. 1785, col. 1)"},
 {"tipo": "PUB", "data": "1947-02-08", "descricao": "Publicação Original [Diário Oficial da União de 08/02/1947] (p. 1753, col. 1)"}
 ],
 "alteracoes": [
