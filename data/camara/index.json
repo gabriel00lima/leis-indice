@@ -3,12 +3,12 @@
   "fonte": "https://dadosabertos.camara.leg.br/arquivos/proposicoes/json/",
   "anos": [
     1946,
-    2026
+    2027
   ],
-  "proposicoes_ligadas": 57459,
+  "proposicoes_ligadas": 57460,
   "proposicoes_tramitando": 24153,
   "normas_com_projetos": 1554,
   "normas_com_origem": 756,
   "arquivo": "camara/normas/<id>.json",
-  "gerado_em": "2026-12-31T16:39:33+00:00"
+  "gerado_em": "2027-01-01T16:53:04+00:00"
 }
