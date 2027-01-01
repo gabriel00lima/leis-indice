@@ -1,11 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4463-1964-11-07",
 "urn": "urn:lex:br:federal:lei:1964-11-07;4463",
-"consultado_em": "2026-11-14",
+"consultado_em": "2027-01-01",
 "codigo": "546314",
 "nome": "Lei nº 4.463 de 07/11/1964",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1964-11-19", "descricao": "Retificação [Diário Oficial da União de 19/11/1964] (p. 10521, col. 4)"},
+{"tipo": "REP", "data": "1964-11-12", "descricao": "Republicação Integral [Diário Oficial da União de 12/11/1964] (p. 10225, col. 1)"},
 {"tipo": "PUB", "data": "1964-11-10", "descricao": "Publicação Original [Diário Oficial da União de 10/11/1964] (p. 10122, col. 1)"}
 ],
 "alteracoes": [

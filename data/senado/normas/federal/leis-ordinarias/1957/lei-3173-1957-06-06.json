@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1957/lei-3173-1957-06-06",
 "urn": "urn:lex:br:federal:lei:1957-06-06;3173",
-"consultado_em": "2026-11-13",
+"consultado_em": "2027-01-01",
 "codigo": "544930",
 "nome": "Lei nº 3.173 de 06/06/1957",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1957-07-02", "descricao": "Retificação [Diário Oficial da União de 02/07/1957] (p. 16646, col. 2)"},
 {"tipo": "PUB", "data": "1957-06-12", "descricao": "Publicação Original [Diário Oficial da União de 12/06/1957] (p. 15285, col. 1)"}
 ],
 "alteracoes": [

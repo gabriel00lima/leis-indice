@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1963/lei-4292-1963-12-12",
 "urn": "urn:lex:br:federal:lei:1963-12-12;4292",
-"consultado_em": "2026-11-14",
+"consultado_em": "2027-01-01",
 "codigo": "546141",
 "nome": "Lei nº 4.292 de 12/12/1963",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1964-01-06", "descricao": "Retificação [Diário Oficial da União de 06/01/1964] (p. 65, col. 2)"},
 {"tipo": "PUB", "data": "1963-12-27", "descricao": "Publicação Original [Diário Oficial da União de 27/12/1963] (p. 10956, col. 3)"}
 ],
 "alteracoes": [

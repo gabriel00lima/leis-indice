@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1963/lei-4315-1963-12-23",
 "urn": "urn:lex:br:federal:lei:1963-12-23;4315",
-"consultado_em": "2026-11-14",
+"consultado_em": "2027-01-01",
 "codigo": "546164",
 "nome": "Lei nº 4.315 de 23/12/1963",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "REP", "data": "1964-01-16", "descricao": "Republicação Integral (Seq. 1) [Diário Oficial da União de 16/01/1964] (p. 433, col. 1)"},
 {"tipo": "PUB", "data": "1964-01-10", "descricao": "Publicação Original [Diário Oficial da União de 10/01/1964] (p. 234, col. 2)"}
 ],
 "alteracoes": [

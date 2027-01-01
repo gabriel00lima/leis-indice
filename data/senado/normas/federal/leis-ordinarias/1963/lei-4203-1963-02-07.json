@@ -1,12 +1,14 @@
 {
 "id": "federal/leis-ordinarias/1963/lei-4203-1963-02-07",
 "urn": "urn:lex:br:federal:lei:1963-02-07;4203",
-"consultado_em": "2026-11-14",
+"consultado_em": "2027-01-01",
 "codigo": "546045",
 "nome": "Lei nº 4.203 de 07/02/1963",
 "apelidos": [],
 "publicacoes": [
-{"tipo": "PUB", "data": "1963-02-08", "descricao": "Publicação Original [Diário Oficial da União de 08/02/1963] (p. 1393, col. 1)"}
+{"tipo": "RET", "data": "1963-02-11", "descricao": "Retificação [Diário Oficial da União de 11/02/1963] (p. 1441, col. 1)"},
+{"tipo": "PUB", "data": "1963-02-08", "descricao": "Publicação Original [Diário Oficial da União de 08/02/1963] (p. 1393, col. 1)"},
+{"tipo": "ATMVACD", "data": null, "descricao": "Compilação Monovigente na CD"}
 ],
 "alteracoes": [
 {"data": "1964-06-26", "nome": "Lei nº 4.345 de 26/06/1964", "tipo": "Legislação Correlata", "dispositivos": [], "id": "federal/leis-ordinarias/1964/lei-4345-1964-06-26"},

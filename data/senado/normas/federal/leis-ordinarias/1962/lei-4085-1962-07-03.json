@@ -1,11 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1962/lei-4085-1962-07-03",
 "urn": "urn:lex:br:federal:lei:1962-07-03;4085",
-"consultado_em": "2026-11-14",
+"consultado_em": "2027-01-01",
 "codigo": "545923",
 "nome": "Lei nº 4.085 de 03/07/1962",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1962-07-05", "descricao": "Retificação [Diário Oficial da União de 05/07/1962] (p. 7285, col. 1)"},
+{"tipo": "RET", "data": "1962-07-04", "descricao": "Retificação [Diário Oficial da União de 04/07/1962] (p. 7237, col. 1)"},
 {"tipo": "PUB", "data": "1962-07-03", "descricao": "Publicação Original [Diário Oficial da União de 03/07/1962] (p. 7189, col. 1)"}
 ],
 "alteracoes": [

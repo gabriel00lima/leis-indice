@@ -1,11 +1,12 @@
 {
 "id": "federal/leis-ordinarias/1963/lei-4240-1963-06-28",
 "urn": "urn:lex:br:federal:lei:1963-06-28;4240",
-"consultado_em": "2026-11-14",
+"consultado_em": "2027-01-01",
 "codigo": "546085",
 "nome": "Lei nº 4.240 de 28/06/1963",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1963-07-03", "descricao": "Retificação [Diário Oficial da União de 03/07/1963] (p. 5745, col. 2)"},
 {"tipo": "PUB", "data": "1963-06-28", "descricao": "Publicação Original [Diário Oficial da União de 28/06/1963] (p. 5602, col. 1)"}
 ],
 "alteracoes": [

@@ -1,11 +1,13 @@
 {
 "id": "federal/leis-ordinarias/1964/lei-4473-1964-11-12",
 "urn": "urn:lex:br:federal:lei:1964-11-12;4473",
-"consultado_em": "2026-11-14",
+"consultado_em": "2027-01-01",
 "codigo": "546324",
 "nome": "Lei nº 4.473 de 12/11/1964",
 "apelidos": [],
 "publicacoes": [
+{"tipo": "RET", "data": "1965-02-03", "descricao": "Retificação [Diário Oficial da União de 03/02/1965] (p. 1321, col. 1)"},
+{"tipo": "RET", "data": "1964-12-02", "descricao": "Retificação [Diário Oficial da União de 02/12/1964] (p. 10980, col. 3)"},
 {"tipo": "PUB", "data": "1964-11-17", "descricao": "Publicação Original [Diário Oficial da União de 17/11/1964] (p. 10393, col. 2)"}
 ],
 "alteracoes": [
